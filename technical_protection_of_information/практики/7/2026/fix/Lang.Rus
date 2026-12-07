@@ -1,0 +1,453 @@
+TabbedNotebook1:
+ 0 Задание
+ 1 Каталоги
+ 2 Файлы
+ 3 Гл.Отчет
+ 4 Отчет1
+ 5 Отчет2
+ 6 Сообщения
+ 7 Настройки
+----------
+StatusBar2
+ Caption=Изменены#Добавлены
+ Hint=
+StatusBar1
+ Caption=^Отсутствуют^#^Дубли^
+ Hint=
+SpeedButton6
+ Hint=О программе
+SpeedButton1
+ Hint=Помощь
+SpeedButton8
+ Hint=Сдернуть с режима ПАУЗА
+Button1
+ Caption=Пуск
+ Hint=Начать обработку задания
+Label7
+ Caption=Для  ОТЧЕТОВ
+ Hint=Отчеты записываются в  подкаталог Rep_X, создаваемый внутри самого нижнего раскрытого каталога
+Label8
+ Caption=Контролируемые файлы
+ Hint=Контролируются все файлы, находящиеся в последнем раскрытом каталоге и ниже
+Label13
+ Caption=Версия 12.02.2000  
+ Hint=Версия данной программы
+Label15
+ Caption=Выбор файлов
+ Hint=
+Label16
+ Caption=производится после
+ Hint=
+Label17
+ Caption=нажатия кнопки "ПУСК"
+ Hint=
+DriveComboBox1
+ Hint=Выбор дисковода
+DirectoryListBox1
+ Hint=Основной способ задания файлов
+CheckBox1
+ Caption=Трассировка
+ Hint=
+DriveComboBox2
+ Hint=Выбор дисковода
+DirectoryListBox2
+ Hint=Выбор каталога для создания подкаталога и записи файлов Отчетов
+GroupBox1
+ Caption=Комплекс
+ Hint=Статус комплекса, подлежащего фиксации
+RadioButton1
+ Caption=Old
+ Hint=
+RadioButton2
+ Caption=New
+ Hint=
+GroupBox2
+ Caption=Подрежим 
+ Hint=
+CheckBox2
+ Caption=Фиксация
+ Hint=Контрольное суммирование и запись результатов в файл $.$
+CheckBox4
+ Caption=Контроль
+ Hint=Контрольное суммирование и сравнение результатов с записанными ранее в файле $.$
+CheckBox3
+ Caption=Pas
+ Hint=Сравнение Отчетов после PAS-анализатора
+CheckBox5
+ Caption=С учетом каталогов
+ Hint=При сравнении имен файлов учитывать имя каталога, в котором он находится
+StaticText1
+ Hint=Таймер
+RadioGroup1
+ Caption=Режим
+ Hint=
+RadioButton4
+ Caption=Фиксация версии
+ Hint=Фиксация версии комплекса, записанной в заданном каталоге
+RadioButton5
+ Caption=Сравнение версий
+ Hint=Сравнение зафиксированных ранее версий комплекса, 
+RadioButton3
+ Caption=Фикс./Конт. ктлг.
+ Hint=Фиксация/Контроль каталогов с записью в них файла "$.$" с результатами
+GroupBox3
+ Caption=Код
+ Hint=Способ задания начального КОДА для формирования КС
+RadioButton6
+ Caption=Const
+ Hint=Значение КОДА используется из программы
+RadioButton7
+ Caption=Задать
+ Hint=Значение КОДА задается оператором
+GroupBox4
+ Caption=Алгоритм КС
+ Hint=Алгоритм контрольного суммирования
+RadioButton8
+ Caption=Уровень-1
+ Hint=Аналог формирования имитовставки
+RadioButton9
+ Caption=ВКС
+ Hint=Взвешенное контрольное суммирование
+RadioButton10
+ Caption=Уровень-2
+ Hint=Аналог алгоритма системы "Аккорд"
+RadioButton11
+ Caption=Уровень-3
+ Hint=Резерв
+ComboBox1
+ Hint=Уникальный символ X для задания имени \_X# подкаталога с Отчетами
+CheckBox7
+ Caption=с подкаталогами
+ Hint=Включить все подкаталоги нижнего уровня
+CheckBox10
+ Caption=По Гл.Отчету
+ Hint=Для сравнения версий необходимо задать Главные отчеты этих версий
+CheckBox11
+ Caption=Поиск дублей
+ Hint=Поиск файлов с одинаковыми именами,  контрольными суммами
+CheckBox12
+ Caption=Семантика
+ Hint=Выполнять синтаксически-независимое контрольное суммирование 
+CheckBox13
+ Caption=Уточнение
+ Hint=Уточнение списка файлов и задание фрагментов для избирательного контрольного суммирования информации внутри выбранных файлов
+GroupBox5
+ Caption=К выбору файлов
+ Hint=Способ ввода дополнительных файлов 
+GroupBox6
+ Caption=Список
+ Hint=Выбор файлов из списка
+RadioButton12
+ Caption=+
+ Hint=Добавить к основному списку
+RadioButton13
+ Caption=Только
+ Hint=Контролировать  только эти файлы
+RadioButton14
+ Caption=Нет
+ Hint=Не использовать дополнительный ввод списком
+GroupBox7
+ Caption=Вручную
+ Hint=Выбор файлов в диалоге
+RadioButton15
+ Caption=+
+ Hint=Добавить к основному списку
+RadioButton16
+ Caption=Только
+ Hint=Контролировать  только эти файлы
+RadioButton17
+ Caption=Нет
+ Hint=Не использовать дополнительный ввод вручную
+CheckBox14
+ Caption=Выбор файлов
+ Hint=Дополнительный способ задания контролируемых файлов 
+RadioButton18
+ Caption=Сравнение  файлов
+ Hint=Режим сравнения двух файлов
+GroupBox11
+ Caption=Код
+ Hint=
+RadioButton19
+ Caption=Рас...
+ Hint=РАСкодирование закодированных файлов в заданных каталогах
+RadioButton20
+ Caption=За...
+ Hint=ЗАкодирование незакодированных файлов в заданных каталогов
+CheckBox15
+ Caption=Кодир.
+ Hint=Кодирование/раскодирование файлов
+RadioButton25
+ Caption=Генерация паролей
+ Hint=
+RadioButton30
+ Caption=Кнтр.целостности
+ Hint=Контроль целостности файлов из списка Основного отчета, полученного ранее
+CheckBox38
+ Caption=!
+ Hint=В списке файлов отмечать одинаковые файлы символом "!"
+CheckBox37
+ Caption=Sorted
+ Hint=Сортировать каталоги и файлы внутри каталогов
+CheckBox19
+ Caption=+Анализатор
+ Hint=Подготовить исходные данные для Анализатора исходных текстов программ
+CheckBox40
+ Caption=Строка
+ Hint=Возможность выделения строки по повторному клику на ListBox
+CheckBox41
+ Caption=Сокр.Ктлг
+ Hint=Допускается сокращать имя каталога в основном отчете
+CheckBox32
+ Caption=По умолч.
+ Hint=Задание списков стандартных  расширений
+GroupBox16
+ Caption=[+/-]
+ Hint=Добавляемые (исключаемые) расширения
+CheckBox33
+ Caption=pas
+ Hint=Для Паскаля
+CheckBox34
+ Caption=c(c++)
+ Hint=Для C(C++)
+CheckBox35
+ Caption=asm
+ Hint=Для Ассемблера
+CheckBox36
+ Caption=txt
+ Hint=Прочие текстовые файлы
+SpinEdit2
+ Hint=Максимальная длина имени файла без разрыва
+CheckBox16
+ Caption=Формат Unix
+ Hint=Формат имени файлов в главном отчете представлять как в Unix
+CheckBox18
+ Caption=Префикс
+ Hint=Способ формирования каталога для записи результатов (_X#)
+CheckBox19
+ Caption=+ Анализатор
+ Hint=Подготовить исходные данные для Анализатора исходных текстов программ
+CheckBox20
+ Caption=Многотомный
+ Hint=Каталоги можно задавать несколько раз
+CheckBox21
+ Caption=aux.*
+ Hint=Фильтрация файлов на запрещенные в PC имена (AUX.*, CON.*, PRN.*)
+CheckBox26
+ Caption=ZIP
+ Hint=Раскрывать оглавление ZIP и ARJ-файлов
+CheckBox31
+ Caption=Сумма
+ Hint=Показывать суммарную длину обработанных файлов
+CheckBox39
+ Caption=Из Основного отчета
+ Hint=Производится контрольное суммирование файлов, указанных в заданном отчете и контроль их целостности
+Label2
+ Caption=Кол.Файлов Длина файлов                  Каталог
+ Hint=
+Label3
+ Caption=
+ Hint= Количество файлов с измененными контрольными суммами
+Label4
+ Caption=
+ Hint=Общее число файлов для проверки целостности
+Label5
+ Caption=.
+ Hint=Количество отсутствующих файлов
+Label9
+ Caption=
+ Hint=Количество не нормально прочитанных файлов
+Panel9
+ Caption=Расширения
+ Hint=
+Label2
+ Caption=.
+ Hint=
+Panel13
+ Caption=Файлы без изменений
+ Hint=
+Label14
+ Caption=Label14
+ Hint=
+Label10
+ Caption=Отсутствуют
+ Hint=
+Label11
+ Caption=Добавлены
+ Hint=
+Label12
+ Caption=Дубль
+ Hint=
+Label1
+ Caption=Label1
+ Hint=
+Label23
+ Caption=Label23
+ Hint=
+Label24
+ Caption=Label24
+ Hint=
+Label25
+ Caption=Label25
+ Hint=
+Label26
+ Caption=Label26
+ Hint=
+Label27
+ Caption=Label27
+ Hint=
+Label28
+ Caption=Label28
+ Hint=
+Label29
+ Caption=Label29
+ Hint=
+Label30
+ Caption=Label30
+ Hint=
+Label31
+ Caption=Label31
+ Hint=
+Label32
+ Caption=Label32
+ Hint=
+Label33
+ Caption=Label33
+ Hint=
+Label34
+ Caption=Label34
+ Hint=
+Label35
+ Caption=Внимание! Отчет не полный!
+ Hint=Полный отчет находится в файле
+Label36
+ Caption=Ширина
+ Hint=
+GroupBox8
+ Caption=Расширения файлов
+ Hint=Для этих файлов в основной отчет дополнительно выдается длина в СТРОКАХ
+SpeedButton2
+ Hint=Убрать выделенное расширение
+SpeedButton3
+ Hint=Добавить расширение
+SpeedButton4
+ Hint=Прочитать файл со списком расширений
+SpeedButton5
+ Hint=Записать список расширений в файл
+RadioButton21
+ Caption=для полного учета
+ Hint=Задание масок для выбора файлов,  участвующих в работе и Отчетах
+RadioButton22
+ Caption=для счета строк
+ Hint=Для этих файлов в основной отчет дополнительно выдается длина в СТРОКАХ
+GroupBox13
+ Caption=Доп.
+ Hint=Способ выбора файлов по маске
+RadioButton23
+ Caption=Т.
+ Hint=В работу брать ТОЛЬКО те файлы, которые удовлетворяют маске
+RadioButton24
+ Caption=К.
+ Hint=В работу брать все файлы, КРОМЕ  тех, которые удовлетворяют маске
+RadioButton26
+ Caption=1
+ Hint=Учитывается только имя каталога самого нижнего уровня 
+RadioButton27
+ Caption=2
+ Hint=Учитывается весь путь доступа НИЖЕ ОБЩЕЙ ЧАСТИ КАТАЛОГОВ
+GroupBox9
+ Caption=Листы отчета
+ Hint=Задание количества строк на странице в ОСНОВНОМ ОТЧЕТЕ
+SpinEdit1
+ Hint=Количество строк отчета на лист
+CheckBox17
+ Caption=Полистно
+ Hint=Основной отчет делить на листы
+GroupBox10
+ Caption=Подсказка
+ Hint=
+CheckBox6
+ Caption=Включена
+ Hint=
+CheckBox25
+ Caption=Без эксперта
+ Hint=Сообщения оператору не выдавать
+GroupBox12
+ Caption=Шрифт
+ Hint=Настройка шрифта для печати окон на принтере
+SpeedButton7
+ Hint=Настройка шрифта для печати окон на принтере
+Label18
+ Caption=Настройка шрифта 
+ Hint=Настройка шрифта для печати окон на принтере
+Label19
+ Caption=Размер -
+ Hint=Размер текущего шрифта
+Label20
+ Caption=Тип - 
+ Hint=Тип текущего шрифта
+Label21
+ Caption=Courier New
+ Hint=Тип текущего шрифта
+Label22
+ Caption=6
+ Hint=Размер текущего шрифта
+Memo1
+ Hint=Образец отображения в текущем шрифте
+CheckBox22
+ Caption=Вкл 
+ Hint=
+GroupBox14
+ Caption=Повтор
+ Hint=Оработка без повторного построения дерева каталогов и списка файлов
+CheckBox24
+ Caption=Каталоги есть
+ Hint=
+CheckBox23
+ Caption=Файлы есть
+ Hint=
+CheckBox30
+ Caption=EXCEL
+ Hint=Готовить главный отчет для MS EXCEL (файл с расширением *.csv)
+Button3
+ Caption=Engl-1
+ Hint=Change Language
+Button2
+ Caption=Стоп
+ Hint=Прекратить  работу
+CheckBox8
+ Caption=По длине
+ Hint=Работа диаграммы прогресса: по общей длине ИЛИ количеству файлов
+CheckBox9
+ Caption=Полные пути
+ Hint=Показ в строке полных путей файлов ИЛИ только имен
+a11
+ Caption=Напечатать
+ Hint=
+a21
+ Caption=Сохранить
+ Hint=
+a31
+ Caption=Прокрутка
+ Hint=
+Font1
+ Caption=Шрифт
+ Hint=
+N1
+ Caption=Упорядочить
+ Hint=
+Font2
+ Caption=Шрифт надписей
+ Hint=
+N2
+ Caption=Шрифт Окон
+ Hint=
+N3
+ Caption=Найти
+ Hint=
+N5
+ Caption=Настроить
+ Hint=
+N6
+ Caption=Печатать
+ Hint=
+

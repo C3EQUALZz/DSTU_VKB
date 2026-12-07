@@ -1,0 +1,11 @@
+*.dpr
+*.pas
+*.inc
+*.c
+*.h
+*.cpp
+*.hpp
+*.asm
+*.txt
+*.bat
+*.ini
