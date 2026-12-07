@@ -1,0 +1,12 @@
+FILETYPE = VARYING
+CHARSET = ascii
+DELIMITER = "
+SEPARATOR = ,
+Field1 = Ktlg,CHAR,1024,0,0
+Field2 = NameFile,CHAR,255,0,0
+Field3 = Date,CHAR,14,0,0
+Field4 = Dlina_b,LONGINT,9,0,0
+Field5 = Dlina_S,LONGINT,6,0,0
+Field6 = CRC,CHAR,35,0,0
+Field7 = Typ_CRC,NUMBER,1,0,0
+Field8 = ID_CRC,CHAR,8,0,0
