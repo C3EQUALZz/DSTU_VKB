@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Электронное голосование · Лабораторная № 4</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div><p>Криптографические протоколы · Лабораторная № 4</p><h1>Электронное голосование</h1></div>
+    <button id="shutdown" class="quiet" type="button">Завершить работу</button>
+  </header>
+  <div class="workspace">
+    <nav class="stages" aria-label="Этапы протокола">
+      <button type="button" data-panel="setup" aria-current="step"><span>1</span>Подготовка</button>
+      <button type="button" data-panel="voting" disabled><span>2</span>Голосование</button>
+      <button type="button" data-panel="tally" disabled><span>3</span>Подсчёт</button>
+      <button type="button" data-panel="verify"><span>4</span>Проверка</button>
+    </nav>
+    <main>
+      <p id="notice" role="status" hidden></p>
+      <p id="error" role="alert" hidden></p>
+      <section id="setup" class="panel" aria-labelledby="setup-title">
+        <h2 id="setup-title">Подготовка голосования</h2>
+        <div class="demo-block">
+          <div><h3>Готовый пример</h3><p>Три избирателя покажут все варианты ответа. Для сверки вручную используются небольшие параметры RSA.</p></div>
+          <button type="button" id="demo" class="primary">Открыть пример</button>
+        </div>
+        <form id="setup-form">
+          <h3>Своё голосование</h3>
+          <label for="names">Имена избирателей</label>
+          <textarea id="names" rows="4" placeholder="Елена Белова&#10;Дмитрий Кузнецов" required></textarea>
+          <small>Одно имя на строку, от 1 до 32 участников.</small>
+          <details>
+            <summary>Параметры RSA Центра</summary>
+            <label class="inline"><input id="manual" type="checkbox"> Ввести параметры вручную</label>
+            <fieldset id="manual-fields" disabled>
+              <legend>Десятичные числа</legend>
+              <div class="fields">
+                <label>Множитель p<input id="prime-p" inputmode="numeric" pattern="[0-9]+" maxlength="320" placeholder="257" required></label>
+                <label>Множитель q<input id="prime-q" inputmode="numeric" pattern="[0-9]+" maxlength="320" placeholder="263" required></label>
+                <label>Показатель e<input id="exponent" inputmode="numeric" pattern="[0-9]+" maxlength="650" placeholder="17" required></label>
+                <label>Верхняя граница qᵢ<input id="mask-max" type="number" min="5" max="4294967295" value="13" required></label>
+              </div>
+              <small>Центр проверит, что модуль m больше максимального произведения затенённых бюллетеней.</small>
+            </fieldset>
+          </details>
+          <button class="primary" type="submit">Подготовить голосование</button>
+        </form>
+      </section>
+
+      <section id="voting" class="panel" aria-labelledby="voting-title" hidden>
+        <h2 id="voting-title">Голосование</h2>
+        <p id="voting-summary"></p>
+        <details>
+          <summary>Открытый ключ Центра</summary>
+          <dl id="voting-key" class="values"></dl>
+        </details>
+        <div class="voter-layout">
+          <div>
+            <h3>Избиратели</h3>
+            <ul id="voters" class="voters"></ul>
+          </div>
+          <div class="voter-action">
+            <h3 id="selected-name"></h3>
+            <button type="button" id="authenticate" class="secondary">Пройти аутентификацию</button>
+            <details id="proof-block" hidden>
+              <summary>Обмен сообщениями RSA</summary>
+              <p>Центр отправил случайный вызов s. Избиратель вычислил ответ g закрытым ключом. Центр проверил ответ по открытому ключу избирателя.</p>
+              <dl class="values" id="proof"></dl>
+            </details>
+            <form id="vote-form">
+              <fieldset id="choice-fields" disabled>
+                <legend>Отметьте выбор</legend>
+                <div class="choices">
+                  <label><input type="radio" name="choice" value="for" required> За</label>
+                  <label><input type="radio" name="choice" value="against"> Против</label>
+                  <label><input type="radio" name="choice" value="abstain"> Воздержался</label>
+                </div>
+                <details id="mask-details">
+                  <summary>Затеняющий множитель qᵢ</summary>
+                  <label for="mask">Простое число от 5 до <span id="mask-bound"></span></label>
+                  <input id="mask" type="number" min="5" placeholder="Автоматически">
+                </details>
+                <button type="submit" class="primary">Подать бюллетень</button>
+              </fieldset>
+            </form>
+            <details id="receipt-block" hidden>
+              <summary>Личная квитанция избирателя</summary>
+              <dl class="values" id="receipt"></dl>
+            </details>
+          </div>
+        </div>
+        <button id="to-tally" class="secondary" type="button">Перейти к подсчёту</button>
+      </section>
+
+      <section id="tally" class="panel" aria-labelledby="tally-title" hidden>
+        <h2 id="tally-title">Подсчёт и публикация</h2>
+        <div id="before-close">
+          <p id="close-summary"></p>
+          <button id="close-voting" class="primary" type="button">Завершить голосование и опубликовать итог</button>
+        </div>
+        <div id="published" hidden>
+          <div id="counts" class="counts" aria-label="Распределение голосов"></div>
+          <details open>
+            <summary>Как Центр получил результат</summary>
+            <p>Центр перемножил зашифрованные бюллетени по модулю m и расшифровал произведение. Степени 2 и 3 в числе Q дают число голосов «за» и «против». Остаток после деления на эти степени — контрольное число R.</p>
+            <dl class="values" id="tally-calculations"></dl>
+          </details>
+          <h3>Опубликованный реестр</h3>
+          <div class="table-wrap">
+            <table><thead><tr><th scope="col">№</th><th scope="col">Избиратель</th><th scope="col">Зашифрованный бюллетень fᵢ</th></tr></thead><tbody id="ballots"></tbody></table>
+          </div>
+          <div class="actions">
+            <button id="to-verify" class="primary" type="button">Проверить публикацию</button>
+            <button id="download" class="secondary" type="button">Скачать JSON</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="verify" class="panel" aria-labelledby="verify-title" hidden>
+        <h2 id="verify-title">Публичная проверка</h2>
+        <p>Проверяющему достаточно открытого ключа Центра, зашифрованных бюллетеней и опубликованных итогов.</p>
+        <form id="verify-form">
+          <label for="publication">Публикация JSON</label>
+          <textarea id="publication" spellcheck="false" rows="8" required></textarea>
+          <label class="file-label">Или откройте файл JSON <input type="file" id="import" accept=".json,application/json"></label>
+          <div class="actions">
+            <button class="primary" type="submit">Сверить итог</button>
+            <button id="use-publication" class="secondary" type="button" disabled>Подставить итог Центра</button>
+            <button id="tamper" class="secondary" type="button" disabled>Изменить один голос в итоге</button>
+          </div>
+        </form>
+        <div id="verification" hidden>
+          <h3 id="verdict" aria-live="polite"></h3>
+          <ul id="checks" class="checks"></ul>
+          <dl class="values" id="verification-values"></dl>
+        </div>
+      </section>
+    </main>
+    <footer>Учебная демонстрация протокола RSA · § 2.3 и § 2.7</footer>
+  </div>
+</body>
+</html>

@@ -9,6 +9,7 @@ members = [
     "crates/lab_05_xor",
     "crates/lab_06_crt_sharing",
     "crates/shamir_blakley",
+    "crates/electronic_voting",
 ]
 
 [workspace.package]

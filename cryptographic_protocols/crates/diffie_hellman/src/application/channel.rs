@@ -245,7 +245,9 @@ pub fn serve_messages<T: Transport>(session: &mut SecureSession<T>) -> Result<()
                 session.send(&Message::Bye)?;
                 return Ok(());
             }
-            Message::Bye => bail!("сервер получил неожиданный ответ bye"),
+            Message::Bye => {
+                bail!("сервер получил неожиданный ответ bye");
+            }
         }
     }
 }
@@ -258,7 +260,9 @@ pub fn send_text<T: Transport>(session: &mut SecureSession<T>, text: String) -> 
             info!(response = %value, "клиент получил обработанный ответ");
             Ok(value)
         }
-        _ => bail!("ожидался текстовый ответ сервера"),
+        _ => {
+            bail!("ожидался текстовый ответ сервера");
+        }
     }
 }
 

@@ -61,5 +61,8 @@ lab-05 *args="":
 lab-06 *args="":
     cargo run -p lab_06_crt_sharing -- {{args}}
 
+electronic-voting *args="":
+    cargo run -p electronic_voting -- {{args}}
+
 docs:
     cargo doc --workspace --no-deps --open
