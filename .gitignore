@@ -2028,3 +2028,136 @@ protection_of_computer_networks/*/artifacts/
 /technical_protection_of_information/практики/5/2026/report_assets/versions/ПЗ5_ТП_СЗИ_Ковалев_Данил_ВКБ53_2026_исправленный.docx
 /technical_protection_of_information/практики/5/2026/report_assets/versions/ПЗ5_ТП_СЗИ_Ковалев_Данил_ВКБ53_2026_исправленный.pdf
 !/development_of_secure_web_resources/2026/4/aiagent/.local.env
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/1_Dop.old
+/technical_protection_of_information/лабораторные/ЛР 7/fix/4.new
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/4.old
+/technical_protection_of_information/лабораторные/ЛР 7/fix/4.old
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/088 — Версия агента и локальный режим управления.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/089 — Действующий интервал блокировки экрана.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/090 — Проект блокировки после трёх ошибок входа.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/091 — Усиленная аутентификация до отмены изменений.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/092 — Проект ограничения длины и срока действия пароля.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/093 — Размер и порядок перезаписи журнала.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/094 — Права просмотра и управления журналом.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/095 — Сроки действия ключей и оповещение о тревогах.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/096 — Правила перенаправления устройств по RDP.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/097 — Самозащита и полномочия администраторов.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/098 — Привилегия управления правами доступа.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/099 — Число циклов затирания данных.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/100 — Правила персонального межсетевого экрана.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/101 — Разрешённый сетевой протокол.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/102 — Контроль соединений и режим обучения.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/103 — Получение эхо-ответа и сообщения о недоступности.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/104 — Направления ICMP и запрет остальных типов.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/105 — Действующее правило USB и наследование.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/106 — Проект запрета подключения USB-устройств.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/107 — Устройства хранения.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/108 — Печать по умолчанию.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/109 — Профиль постоянной защиты.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/110 — Проверка подключаемых носителей.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/111 — Вложенность архивов, типы файлов и карантин.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/112 — Расписание быстрой проверки.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/113 — Блокировка атакующего узла.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/114 — Контроль сканирования портов, ARP-spoofing и SYN-FLOOD.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/115 — Выявление аномального трафика, DDoS и DoS.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/116 — Анализ обоих направлений HTTP-трафика.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/117 — Блокировка фишинговых адресов и ботнетов.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/118 — Сохранение конфигурации и изменение политик.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/119 — Применение политик антивируса и обнаружения вторжений.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/120 — Идентификатор User1.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/121 — Допуск User1.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/122 — Проект строгой ЗПС.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/123 — Сохранённый режим ЗПС.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/124 — Действующие исключения из правил ЗПС.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/125 — Параметры КЦ СЗИ.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/126 — Расписание КЦ СЗИ.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/127 — Контроль файлов ОС.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/128 — Контроль реестра.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/129 — Расписание для файлов.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/130 — Расписание для реестра.png
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Скриншоты/131 — Сохранённые расписания контроля целостности.png
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/___Old.isx
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/___Old.tre
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/__ListDobav.tre
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/__ListOtsut.tre
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/__ListPary.tre
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Add.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_All_Var.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Const.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Const_KS_Old.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Const_Ktlg.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Const_Nam_Old.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_DirOld.cfg
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Dubl.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Ext_Var.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Extension_Old.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Message.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_No.rep
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/_Var.rep
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/Additional Tools.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/Admin Guide - Install and Management.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/Admin Guide - Setting.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/boot/bootia32.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/boot/bootx64.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/ClearMSSQL/clear.sql
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/ClearMSSQL/deletejob.sql
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdedrv_x64.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdedrv_x64.sig
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdedrv_x86.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdedrv_x86.sig
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdegui_x64.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdegui_x64.sig
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdegui_x86.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdegui_x86.sig
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdeldr_x64.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdeldr_x64.sig
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdeldr_x86.efi
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/efi/SecurityCode/fdeldr_x86.sig
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/G.old
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/Getting Started Guide.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/System Volume Information/IndexerVolumeGuid
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/Patches/sns811bp001/Info.xml
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Info.xml
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/Migration/TAtoSNS/Move-RuleFromTAtoAS.ps1
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/GetEventLog/ReadMe.en-US.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnDeviceAd/ReadMe.en-US.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnDSTool/ReadMe.en-US.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnetPol/ReadMe.en-US.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnMCUtil/ReadMe.en-US.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnUserImport/ReadMe.en-US.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnMCUtil/ReadMe.es-ES.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnMCUtil/ReadMe.ru-RU.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnUserImport/ReadMe.ru-RU.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/GetEventLog/ReadMe.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnDeviceAd/ReadMe.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnDSTool/ReadMe.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnetPol/ReadMe.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnFCUtil/ReadMe.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnSessionLevel/ReadMe.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/Patches/sns811bp001/ReadMe_20851_1.txt
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/ClearMSSQL/rebuild_index.sql
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/Release Notes.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/Report_Old.csv
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/Report_Old.isx
+/technical_protection_of_information/лабораторные/ЛР 7/_1#/Report_Old.isx_
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/ClearMSSQL/runjob.sql
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnDeviceAd/SnDeviceAd.csv
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/en-US/SnRescue.exe.mui
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/ru-RU/SnRescue.exe.mui
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/en-US/SnRescue32.exe.mui
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/SecurityCode/SnRescue/ru-RU/SnRescue32.exe.mui
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/User Guide.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/Windows6.1-KB2462317-v2-x64.msu
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/Windows6.1-KB3033929-x64.msu
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/Windows6.1-KB3033929-x86.msu
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/windows6.1-kb4474419-v3-x64.msu
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/windows6.1-kb4474419-v3-x86.msu
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/windows6.1-kb4490628-x64.msu
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Tools/Microsoft/Prerequisites/windows6.1-kb4490628-x86.msu
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Задание 34 — ЕБС-2.pdf
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Памятка.md
+/technical_protection_of_information/практики/7/2026/ПЗ7_КовалевДП_ВКБ53.docx
+/technical_protection_of_information/практики/7/2026/Приложения_ПЗ7_КовалевДП_ВКБ53.docx
+/technical_protection_of_information/лабораторные/ЛР 7/Задание 34 — ЕБС-2/Резервная копия до правки.docx
+/technical_protection_of_information/лабораторные/ЛР 7/8_11_20851_0/Documentation/Сведения о совместимости с другим ПО.pdf
+/technical_protection_of_information/практики/6/2026/Таблица2.html
