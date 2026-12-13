@@ -1,9 +1,46 @@
 use electronic_voting::{
     application::{ManualKey, VotingError, VotingSession},
-    domain::ballot::{self, BallotError, Choice, Counts, EncryptedBallot, Tally},
+    domain::ballot::{self, BallotError, Choice, Counts, EncryptedBallot, MAX_VOTERS, Tally},
 };
 use num_bigint::BigUint;
 use rand::{SeedableRng, rngs::StdRng};
+
+#[test]
+fn simulates_and_verifies_every_ballot_at_the_roster_limits() {
+    let mut rng = StdRng::seed_from_u64(2026);
+    for total in [1, MAX_VOTERS] {
+        let session = VotingSession::simulate(total, &mut rng).unwrap();
+        let election = session.election();
+        let tally = election.tally().unwrap();
+        let mut votes = [0; 3];
+        assert_eq!(session.simulation().len(), total as usize);
+        assert_eq!(election.ballots().len(), total as usize);
+        for (vote, ballot) in session.simulation().iter().zip(election.ballots()) {
+            assert_eq!(vote.voter_id, ballot.voter_id);
+            assert_eq!(vote.proof.challenge, vote.proof.recovered);
+            assert_eq!(vote.receipt.encrypted, ballot.ciphertext);
+            votes[(vote.receipt.code - 1) as usize] += 1;
+        }
+        assert_eq!(tally.counts.abstained, votes[0]);
+        assert_eq!(tally.counts.votes_for, votes[1]);
+        assert_eq!(tally.counts.against, votes[2]);
+        assert!(
+            election
+                .verify()
+                .unwrap()
+                .checks
+                .iter()
+                .all(|check| check.passed)
+        );
+    }
+
+    for total in [0, MAX_VOTERS + 1] {
+        assert!(matches!(
+            VotingSession::simulate(total, &mut rng),
+            Err(VotingError::RosterSize)
+        ));
+    }
+}
 
 #[test]
 fn counts_the_example_and_rejects_a_modified_publication() {

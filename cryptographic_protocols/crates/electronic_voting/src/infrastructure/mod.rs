@@ -1,5 +1,7 @@
 use std::{io, process::Command};
 
+pub mod tls;
+
 pub fn open_browser(url: &str) -> io::Result<()> {
     #[cfg(target_os = "windows")]
     let command = ("rundll32.exe", &["url.dll,FileProtocolHandler", url][..]);

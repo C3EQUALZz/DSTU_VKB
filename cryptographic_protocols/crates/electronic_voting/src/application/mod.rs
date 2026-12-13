@@ -5,9 +5,13 @@ use rand::Rng;
 use thiserror::Error;
 
 use crate::domain::{
-    ballot::{self, BallotError, Choice, EncryptedBallot, MAX_VOTERS, Receipt, Tally},
+    ballot::{
+        self, BallotError, Choice, EncryptedBallot, MAX_VOTERS, Receipt, Tally, Verification,
+    },
     rsa::{KeyError, PrivateKey, PublicKey},
 };
+
+pub mod tls;
 
 pub const DEFAULT_MASK_MAX: u32 = u32::MAX;
 pub const DEMO_MASK_MAX: u32 = 13;
@@ -30,6 +34,12 @@ pub struct Authentication {
     pub challenge: BigUint,
     pub answer: BigUint,
     pub recovered: BigUint,
+}
+
+pub struct SimulatedVote {
+    pub voter_id: u32,
+    pub proof: Authentication,
+    pub receipt: Receipt,
 }
 
 pub struct ManualKey {
@@ -73,6 +83,7 @@ pub struct Election {
 pub struct VotingSession {
     election: Election,
     voter_keys: Vec<PrivateKey>,
+    simulation: Vec<SimulatedVote>,
 }
 
 impl VotingSession {
@@ -101,6 +112,29 @@ impl VotingSession {
         rng: &mut impl Rng,
     ) -> Result<Self, VotingError> {
         Self::prepare(names, manual, mask_max, false, rng)
+    }
+
+    pub fn simulate(total: u32, rng: &mut impl Rng) -> Result<Self, VotingError> {
+        if !(1..=MAX_VOTERS).contains(&total) {
+            return Err(VotingError::RosterSize);
+        }
+        let names = (1..=total)
+            .map(|id| format!("Участник {id}"))
+            .collect::<Vec<_>>();
+        let mut session = Self::new(&names, None, DEFAULT_MASK_MAX, rng)?;
+        let choices = [Choice::For, Choice::Against, Choice::Abstain];
+        for voter_id in 1..=total {
+            let proof = session.authenticate(voter_id, rng)?;
+            let choice = choices[rng.gen_range(0..choices.len())];
+            let receipt = session.cast(voter_id, choice, None, rng)?;
+            session.simulation.push(SimulatedVote {
+                voter_id,
+                proof,
+                receipt,
+            });
+        }
+        session.close()?;
+        Ok(session)
     }
 
     fn prepare(
@@ -169,11 +203,16 @@ impl VotingSession {
                 demo,
             },
             voter_keys,
+            simulation: Vec::new(),
         })
     }
 
     pub fn election(&self) -> &Election {
         &self.election
+    }
+
+    pub fn simulation(&self) -> &[SimulatedVote] {
+        &self.simulation
     }
 
     pub fn authenticate(
@@ -269,6 +308,11 @@ impl Election {
 
     pub fn tally(&self) -> Option<&Tally> {
         self.tally.as_ref()
+    }
+
+    pub fn verify(&self) -> Option<Verification> {
+        self.tally()
+            .map(|tally| ballot::verify(self.public_key(), self.ballots(), tally))
     }
 
     pub fn mask_max(&self) -> u32 {

@@ -5,7 +5,7 @@ edition.workspace = true
 authors.workspace = true
 license.workspace = true
 rust-version.workspace = true
-description = "Учебный протокол электронного голосования на RSA"
+description = "Учебные протоколы электронного голосования на RSA и TLS 1.3"
 
 [dependencies]
 shared = { workspace = true }
@@ -20,6 +20,11 @@ num-traits = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 tiny_http = "0.12"
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std"] }
+rcgen = { version = "0.13.2", default-features = false, features = ["ring"] }
+sha2 = { workspace = true }
+# Keep rcgen's time dependency compatible with the workspace MSRV.
+time = { version = "=0.3.45", default-features = false, features = ["std"] }
 
 [lints]
 workspace = true

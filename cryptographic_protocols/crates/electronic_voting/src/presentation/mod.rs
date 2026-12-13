@@ -13,11 +13,15 @@ use protocol::{Command, Lab};
 const HTML: &str = include_str!("web/index.html");
 const CSS: &str = include_str!("web/app.css");
 const JS: &str = include_str!("web/app.js");
+const THEORY: &str = include_str!("../../../../docs/explanations/electronic_voting/THEORY.md");
 const MAX_BODY_BYTES: u64 = 128 * 1024;
 const CSP: &str = "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'";
 
 #[derive(Parser)]
-#[command(version, about = "Учебный протокол электронного голосования на RSA")]
+#[command(
+    version,
+    about = "Учебные протоколы электронного голосования и TLS 1.3"
+)]
 struct Args {
     /// Использовать заданный локальный порт.
     #[arg(long, default_value_t = 0)]
@@ -76,6 +80,7 @@ fn route(
         (&Method::Get, "/") => reply(200, "text/html; charset=utf-8", HTML),
         (&Method::Get, "/app.css") => reply(200, "text/css; charset=utf-8", CSS),
         (&Method::Get, "/app.js") => reply(200, "text/javascript; charset=utf-8", JS),
+        (&Method::Get, "/theory.md") => reply(200, "text/plain; charset=utf-8", THEORY),
         (&Method::Post, "/api") => {
             if header(request, "Origin") != Some(origin) {
                 return json_error(403, "Откройте интерфейс по локальному адресу программы.");

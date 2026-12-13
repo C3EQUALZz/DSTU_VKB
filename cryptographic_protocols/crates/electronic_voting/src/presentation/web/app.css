@@ -47,6 +47,13 @@ button:disabled { cursor: default; opacity: .53; }
 .stages button[aria-current] { background: var(--ink); color: var(--paper); }
 .stages button[aria-current] span { border-color: #b6c8dc; }
 .stages button:hover:not(:disabled):not([aria-current]) { background: #dce5ef; }
+.lab-links { display: flex; flex-direction: column; gap: .2rem; border-top: 1px solid var(--line); margin-top: .75rem; padding-top: .65rem; }
+.lab-links button, .lab-links a {
+  color: var(--blue); background: transparent; padding: .5rem .75rem; text-align: left;
+  border: 0; border-radius: .4rem; font-weight: 640;
+}
+.lab-links button:hover, .lab-links a:hover { background: #dce5ef; }
+.lab-links button[aria-current] { background: var(--ink); color: var(--paper); }
 .panel { background: var(--paper); border: 1px solid var(--line); border-radius: .65rem; padding: clamp(1.1rem, 4vw, 2rem); }
 .panel > p { color: var(--muted); }
 footer { grid-column: 2; color: var(--muted); font-size: .84rem; padding-bottom: 1.5rem; }
@@ -58,6 +65,10 @@ footer { grid-column: 2; color: var(--muted); font-size: .84rem; padding-bottom:
 }
 .demo-block p { margin: 0; }
 .demo-block button { flex-shrink: 0; }
+.simulation-controls { flex-shrink: 0; }
+.simulation-controls label, .tls-messages label { display: block; font-weight: 620; }
+.simulation-controls input { max-width: 9rem; }
+.simulation-controls button { margin-top: .6rem; }
 .primary, .secondary, .quiet { padding: .58rem .9rem; border: 1px solid transparent; border-radius: .36rem; font-weight: 640; }
 .primary { background: var(--blue); color: var(--paper); }
 .primary:hover:enabled { background: #153762; }
@@ -105,10 +116,10 @@ input[type="file"] { display: block; max-width: 100%; font-size: .9rem; }
 .count progress { width: 100%; accent-color: var(--teal); }
 .count:nth-child(2) progress { accent-color: var(--rust); }
 .count:nth-child(3) progress { accent-color: var(--blue); }
-.table-wrap { overflow: auto; margin-bottom: 1rem; }
+.table-wrap { overflow: auto; max-height: 30rem; margin-bottom: 1rem; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: .45rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { background: #edf2f7; }
+th { background: #edf2f7; position: sticky; top: 0; }
 td:last-child { overflow-wrap: anywhere; font-family: ui-monospace, Consolas, monospace; }
 .checks li { display: grid; grid-template-columns: 1.2rem minmax(0, 1fr); gap: .35rem; padding: .22rem 0; }
 .passed { color: var(--teal); }
@@ -117,11 +128,22 @@ td:last-child { overflow-wrap: anywhere; font-family: ui-monospace, Consolas, mo
 #notice { color: var(--teal); background: #e6f4ec; }
 #error { color: #772b19; background: #ffede6; }
 #verification { margin-top: 1rem; }
+.tls-messages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+#tls-form .inline { display: flex; margin-bottom: .75rem; }
+#tls-rejected, #tls-report { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.tls-steps { padding-left: 1.5rem; }
+.tls-steps > li { padding: .6rem 0; }
+.tls-steps > li::marker { color: var(--blue); font-weight: 650; }
+.tls-steps h3 { font-size: 1.05rem; }
+.received-messages dd { white-space: pre-wrap; }
+#simulation-voters details { border-top: 0; margin: 0; }
+#simulation-voters details:last-child { border-bottom: 0; }
 
 @media (max-width: 750px) {
   .workspace { grid-template-columns: 1fr; gap: .8rem; margin-top: 1rem; width: 94%; }
   .stages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .stages button { flex-direction: column; font-size: .8rem; gap: .15rem; padding: .45rem .15rem; }
+  .lab-links { flex-direction: row; flex-wrap: wrap; margin-top: .35rem; padding-top: .35rem; }
   footer { grid-column: 1; }
 }
 @media (max-width: 490px) {
@@ -131,4 +153,5 @@ td:last-child { overflow-wrap: anywhere; font-family: ui-monospace, Consolas, mo
   .values { grid-template-columns: 1fr; gap: .25rem; }
   .values dd { margin-bottom: .3rem; }
   .counts { grid-template-columns: 1fr; }
+  .tls-messages { grid-template-columns: 1fr; }
 }
