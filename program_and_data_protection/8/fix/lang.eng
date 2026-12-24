@@ -1,0 +1,453 @@
+TabbedNotebook1:
+ 0 Task
+ 1 Directories
+ 2 Files
+ 3 Main Reports
+ 4 Reports 1
+ 5 Reports 2
+ 6 Messages
+ 7 Adjustments
+ ----------
+StatusBar2
+ Caption=Changed#Added
+ Hint=
+StatusBar1
+ Caption=^Absent^#^Double^
+ Hint=
+SpeedButton6
+ Hint=About the program
+SpeedButton1
+ Hint= Help
+SpeedButton8
+ Hint=To move from a PAUSE mode 
+Button1
+ Caption=Start-up
+ Hint=To begin processing the task
+Label7
+ Caption=For the REPORTS
+ Hint=the Reports are written down in subdirectory Rep_X, created inside the lowermost opened directory
+Label8
+ Caption=Checked files
+ Hint=all files which are taking place in last opened directory and lower Are Checked
+Label13
+ Caption=Version 12.02.2000 
+ Hint=the Version of the given program
+Label15
+ Caption=The Choice of files
+ Hint=
+Label16
+ Caption=is made after
+ Hint=
+Label17
+ Caption=pressing  the button "START-UP"
+ Hint=
+DriveComboBox1
+ Hint=The Choice of the disk drive
+DirectoryListBox1
+ Hint=the Basic way of the file definition 
+CheckBox1
+ Caption=Trace
+ Hint=
+DriveComboBox2
+ Hint=The Choice of the disk drive
+DirectoryListBox2
+ Hint=The Choice of the directory for creation of subdirectory  with files of the Reports
+GroupBox1
+ Caption=The Complex
+ Hint=The status of the complex, which condition is fixed
+RadioButton1
+ Caption=Old
+ Hint=
+RadioButton30
+ Caption=Integrity Check
+ Hint=Integrity Check files on list Report
+CheckBox38
+ Caption=!
+ Hint=To mark  equal files by  character "!"  in the list of files.
+CheckBox37
+ Caption=Sorted
+ Hint=To sort folders and files within the folders
+CheckBox19
+ Caption=+Analyzer
+ Hint=Подготовить исходные данные для Анализатора исходных текстов программ
+CheckBox39
+ Caption=From General Report
+ Hint=Check Integrity files from General Report
+CheckBox40
+ Caption=String
+ Hint=Ability  to display string by repeat of clicking on ListBox
+CheckBox41
+ Caption=Abbr.Folder
+ Hint=To admit  abbreviation of the name of folder in the base report
+CheckBox32
+ Caption=By default
+ Hint=Query of the lists of standard expansions
+GroupBox16
+ Caption=[+/-]
+ Hint=Expansions which may add (or excludable expansions)
+CheckBox33
+ Caption=pas
+ Hint=for Pascal
+CheckBox34
+ Caption=c(c++)
+ Hint=for C(C++)
+CheckBox35
+ Caption=asm
+ Hint=for Assembler
+CheckBox36
+ Caption=txt
+ Hint=for Text
+SpinEdit2
+ Hint=Greatest length of file's name without spaces
+RadioButton2
+ Caption=New
+ Hint=
+GroupBox2
+ Caption=Submode 
+ Hint=
+CheckBox2
+ Caption=Fixing
+ Hint=Account of  the Checking sum and write down of results in the file $. $
+CheckBox4
+ Caption=the Control
+ Hint=Account of  the Checking sum and comparison of results with written down one earlier in a file $. $
+CheckBox3
+ Caption=Pas
+ Hint=Comparison of the Reports after processing by the PAS-analyzer
+CheckBox5
+ Caption=Taking into account the directories
+ Hint=To compare names of files, taking into account  names of the directories, in which they are
+StaticText1
+ Hint=Timer
+RadioGroup1
+ Caption= Mode
+ Hint=
+RadioButton4
+ Caption=Fixing of the version
+ Hint=Fixing of the version of the complex which has been written down in the given directory
+RadioButton5
+ Caption=Comparison of the versions
+ Hint=Comparison of the versions of a complex fixed earlier 
+RadioButton3
+ Caption=Fixing / Сhecking of the directories
+ Hint=Fixing / Сhecking of the directories, writing down in them a file " $. $ " with results
+GroupBox3
+ Caption= Code
+ Hint=The Way of assignment of an initial CODE for formation of the CS
+RadioButton6
+ Caption=Const
+ Hint=The Meaning of a CODE is set by the program
+RadioButton7
+ Caption=To set
+ Hint=the Meaning of a CODE is set by the operator
+GroupBox4
+ Caption=Algorithm of CS
+ Hint=Algorithm of checking summation
+RadioButton8
+ Caption=Level - 1
+ Hint=Analogue of construction of a simulating insert
+RadioButton9
+ Caption=WСS
+ Hint= Weighed checking summation
+RadioButton10
+ Caption=Level - 2
+ Hint=Analogue of algorithm of system "Akkord"
+RadioButton11
+ Caption= Level - 3
+ Hint= Reserve
+ComboBox1
+ Hint=The Unique symbol X for the indication of a Subdirectory name \_X# containing the Reports
+CheckBox7
+ Caption=with subdirectories
+ Hint=To include all subdirectories of the bottom level
+CheckBox10
+ Caption=from REPORT
+ Hint=work from BASIC REPORT
+CheckBox11
+ Caption=Search of doubles
+ Hint=Search of files with identical names, checking sums
+CheckBox12
+ Caption=Semantics
+ Hint=To run syntax-independent checking summation
+CheckBox13
+ Caption=Specification
+ Hint=Specification of the file list and Definition of fragments for selective checking summation of the information inside the chosen files
+GroupBox5
+ Caption=To a choice of files
+ Hint=a Way of input of additional files
+GroupBox6
+ Caption=List
+ Hint=a Choice of files from the list
+RadioButton12
+ Caption=+
+ Hint=To add to the basic list
+RadioButton13
+ Caption=Only
+ Hint=To supervise only these files
+RadioButton14
+ Caption=Is not present
+ Hint=to not use additional input by the list
+GroupBox7
+ Caption=Manually
+ Hint=a Choice of files in dialogue
+RadioButton15
+ Caption=+
+ Hint=To add to the basic list
+RadioButton16
+ Caption=Only
+ Hint=To supervise only these files
+RadioButton17
+ Caption=Is not present
+ Hint=to not use additional input manually
+CheckBox14
+ Caption=a Choice of files
+ Hint=an Additional way of the Definition of checking files 
+RadioButton18
+ Caption=Comparison of files
+ Hint=a Mode of comparison of two files
+GroupBox11
+ Caption= Code
+ Hint=
+RadioButton19
+ Caption=Off...
+ Hint=Uncoding of the coded files in the given directories
+RadioButton20
+ Caption=On...
+ Hint=Coding of the not coded files in the given directories
+CheckBox15
+ Caption=Cod.
+ Hint=of Codings / Uncoding of files
+RadioButton25
+ Caption=Generation of the passwords
+ Hint=
+CheckBox16
+ Caption=a Unix Format
+ Hint=to represent the file names in the main report like a Unix Format
+CheckBox18
+ Caption=Prefix
+ Hint=a Way of formation of the directory for writing down the results (_X#)
+CheckBox19
+ Caption=+ Analyzer
+ Hint=To prepare the initial data for the source program text's Analyzer
+CheckBox20
+ Caption=Multivolume
+ Hint=it is possible to set the Directories some times
+CheckBox21
+ Caption=aux.*
+ Hint=a Filtration of files on forbidden names in PC (AUX. *, CON. *, PRN. *)
+CheckBox26
+ Caption=ZIP
+ Hint=Show listFiles of ZIP and ARJ-files
+CheckBox31
+ Caption=Summa
+ Hint=Show Summ length file
+Label2
+ Caption=Num. of Files Length of files                        Directory
+ Hint=
+Label3
+ Caption=
+ Hint=Quantity of files with control sums, which were modify
+Label4
+ Caption=
+ Hint=Common number of files for integrity check
+Label5
+ Caption=
+ Hint=Quantity of absent files
+Label9
+ Caption=
+ Hint=Quantity of files which were misread
+Panel9
+ Caption=Extension
+ Hint=
+Label2
+ Caption=
+ Hint=
+Panel13
+ Caption=Files without changes
+ Hint=
+Label14
+ Caption=Label14
+ Hint=
+Label10
+ Caption=Are absent
+ Hint=
+Label11
+ Caption=Are added
+ Hint=
+Label12
+ Caption=a Double
+ Hint=
+Label1
+ Caption=Label1
+ Hint=
+Label23
+ Caption=Label23
+ Hint=
+Label24
+ Caption=Label24
+ Hint=
+Label25
+ Caption=Label25
+ Hint=
+Label26
+ Caption=Label26
+ Hint=
+Label27
+ Caption=Label27
+ Hint=
+Label28
+ Caption=Label28
+ Hint=
+Label29
+ Caption=Label29
+ Hint=
+Label30
+ Caption=Label30
+ Hint=
+Label31
+ Caption=Label31
+ Hint=
+Label32
+ Caption=Label32
+ Hint=
+Label33
+ Caption=Label33
+ Hint=
+Label34
+ Caption=Label34
+ Hint=
+GroupBox8
+ Caption=Expansions of files
+ Hint=For these files in the basic report length in LINES is given out in addition
+SpeedButton2
+ Hint=To remove the allocated expansion
+SpeedButton3
+ Hint=To add expansion
+SpeedButton4
+ Hint=To read a file with the list of expansions
+SpeedButton5
+ Hint=To write down the list of expansions in a file
+RadioButton21
+ Caption=for the complete account
+ Hint=the Defenition of masks what to choose files for processing and Reports
+RadioButton22
+ Caption=for the accounts of lines
+ Hint=For  these files in the basic report length in LINES is given out in addition
+GroupBox13
+ Caption=Add.
+ Hint=a Way of a choice of files on a mask
+RadioButton23
+ Caption=O.
+ Hint=In processing  to take ONLY those files, which satisfy  to a mask
+RadioButton24
+ Caption=E.
+ Hint=In processing to take all files, EXCEPT FOR what satisfy to a mask
+RadioButton26
+ Caption=1
+ Hint=Only the name of  lowest level catalog consider 
+RadioButton27
+ Caption=2
+ Hint=All access path consider which lays lower than common part of catalogs
+GroupBox9
+ Caption=Sheets of the report
+ Hint=the Defenition of quantity of lines on page in the BASIC REPORT
+SpinEdit1
+ Hint=Quantity of lines on  sheet in the report 
+CheckBox17
+ Caption=On a sheet
+ Hint=to divide the Basic report into sheets
+GroupBox10
+ Caption= Help
+ Hint=
+CheckBox6
+ Caption=Is included
+ Hint=
+CheckBox25
+ Caption=Without the expert
+ Hint=the Messages to the operator to not give out
+GroupBox12
+ Caption=a Font
+ Hint=Adjustment of a font to type the windows on the printer
+SpeedButton7
+ Hint=Adjustment of a font to type the windows on the printer
+Label18
+ Caption=Adjustment of a font 
+ Hint=Adjustment of a font to type the windows on the printer
+Label19
+ Caption=Size -
+ Hint=the Size of the current font
+Label20
+ Caption=Type - 
+ Hint=a Type of the current font
+Label21
+ Caption=Courier New
+ Hint=a Type of the current font
+Label22
+ Caption=6
+ Hint=the Size of the current font
+Label35
+ Caption=Warning! Report is not Complet
+ Hint=Complet Report in file
+Label36
+ Caption=Width
+ Hint=
+Memo1
+ Hint=a Sample of display in the current font
+CheckBox22
+ Caption=On
+ Hint=
+GroupBox14
+ Caption=Repetition
+ Hint=Process without repeated construction of a directory tree and list of files
+CheckBox24
+ Caption=Directories exist
+ Hint=
+CheckBox23
+ Caption=Files exist
+ Hint=
+CheckBox30
+ Caption=EXCEL
+ Hint=Create MainReport for MS EXCEL
+Button3
+ Caption=Rus
+ Hint=Change Language
+Button2
+ Caption=Stop
+ Hint=To stop the processing
+CheckBox8
+ Caption=On length
+ Hint=To process the diagram of progress: on common length OR quantity of files
+CheckBox9
+ Caption=Complete ways
+ Hint=Display in a line of complete ways of files OR only of names
+a11
+ Caption=Print
+ Hint=
+a21
+ Caption=Keep
+ Hint=
+a31
+ Caption=Scrolling
+ Hint=
+Font1
+ Caption= Font
+ Hint=
+N1
+ Caption=To order
+ Hint=
+Font2
+ Caption=a Font of inscriptions
+ Hint=
+N2
+ Caption=a Font of Windows
+ Hint=
+N3
+ Caption=Find
+ Hint=
+N5
+ Caption=Setup
+ Hint=
+N6
+ Caption=Print!
+ Hint=
+
