@@ -1,11 +1,13 @@
 """Создание 30 отчётов DOCX из результатов двух собранных программ."""
 
 from functools import partial
+from pathlib import Path
 from textwrap import wrap
 from zipfile import ZipFile
 
 from check import ROOT, SEED, experiment
 from docx import Document
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT, WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH as Align
 from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
 from docx.oxml import OxmlElement
@@ -14,6 +16,7 @@ from docx.shared import Mm, Pt
 from snippets import PARTS, render
 
 OUT = ROOT / "Отчеты"
+TEMPLATE = Path(__file__).parent / "templates" / "dstu.docx"
 AUTHOR = "Ковалев Данил Петрович"
 TEACHER = "Скляров Алексей Викторович"
 GROUP = "ВКБ53"
@@ -46,32 +49,26 @@ def hx(bits):
     return f"0x{int(bits, 2):0{(len(bits) + 3) // 4}X}"
 
 
-def init_doc(n):
-    doc = Document()
+def init_doc(n, name):
+    """Титул и основной текст разделены разрывом раздела в шаблоне ДГТУ."""
+    doc = Document(TEMPLATE)
     meta = doc.core_properties
     meta.title = f"Лабораторная работа № 6. Вариант № {n}. {TOPIC}"
     meta.author = AUTHOR
-    meta.comments = ""
-    meta.subject = "Защита программ и данных"
-    section = doc.sections[0]
-    section.page_width, section.page_height = Mm(210), Mm(297)
-    section.left_margin, section.right_margin = Mm(30), Mm(10)
-    section.top_margin = section.bottom_margin = Mm(20)
-    section.footer_distance = Mm(10)
-    section.different_first_page_header_footer = True
-    style = doc.styles["Normal"]
-    style.font.name = "Times New Roman"
-    style.font.size = Pt(14)
-    fmt = style.paragraph_format
-    fmt.space_after = fmt.space_before = Pt(0)
-    fmt.line_spacing = 1.15
-    fmt.alignment = Align.JUSTIFY
-    fmt.first_line_indent = Mm(1.25)
-    footer = section.footer.paragraphs[0]
-    footer.alignment = Align.RIGHT
-    number = OxmlElement("w:fldSimple")
-    number.set(qn("w:instr"), "PAGE")
-    footer._p.append(number)
+    meta.last_modified_by = AUTHOR
+    meta.keywords = f"ДГТУ, {GROUP}, лабораторная работа № 6, {name}"
+    fields = {
+        "topic": TOPIC,
+        "number": n,
+        "name": name,
+        "group": GROUP,
+        "author": AUTHOR,
+        "teacher": TEACHER,
+    }
+    for p in doc.paragraphs:
+        for run in p.runs:
+            if "{" in run.text:
+                run.text = run.text.format(**fields)
     return doc
 
 
@@ -86,14 +83,14 @@ def line(
     after=0,
     new=False,
     single=False,
+    style="Текст отчёта",
 ):
-    p = doc.add_paragraph()
+    p = doc.add_paragraph(style=style)
     pf = p.paragraph_format
     pf.first_line_indent = Mm(0)
     pf.page_break_before = new
     pf.space_before, pf.space_after = Pt(before), Pt(after)
-    if single:
-        pf.line_spacing = 1
+    pf.line_spacing = 1 if single else 1.15
     p.alignment = align
     r = p.add_run(text)
     r.bold, r.font.size = bold, Pt(size)
@@ -101,7 +98,8 @@ def line(
 
 
 def paragraph(doc, text):
-    p = doc.add_paragraph()
+    p = doc.add_paragraph(style="Текст отчёта")
+    p.paragraph_format.line_spacing = 1.15
     for i, part in enumerate(text.split("`")):
         p.add_run(part).italic = i % 2 == 1
     return p
@@ -116,21 +114,22 @@ def heading(doc, title, centered=False, new=True):
         align=Align.CENTER if centered else Align.LEFT,
         after=28,
         new=new,
+        style="Раздел отчёта" if centered else "Этап работы",
     )
     if not centered:
-        p.paragraph_format.first_line_indent = Mm(1.25)
+        p.paragraph_format.first_line_indent = Mm(12.5)
     p.paragraph_format.keep_with_next = True
     return p
 
 
 def mono(doc, text):
-    p = line(doc, text, size=12, single=True, before=6, after=6)
+    p = line(doc, text, size=12, single=True, before=6, after=6, style="Текст листинга")
     p.runs[0].font.name = "Courier New"
     return p
 
 
 def table(doc, title, rows, widths):
-    caption = line(doc, title, before=10, after=5)
+    caption = line(doc, title, size=12, before=7, after=5, style="Название таблицы")
     caption.paragraph_format.keep_with_next = True
     word, rest = title.split(" ", 1)
     caption.runs[0].text = word
@@ -141,13 +140,21 @@ def table(doc, title, rows, widths):
     table = doc.add_table(rows=0, cols=len(widths))
     table.autofit = False
     table.style = "Table Grid"
+    table.alignment = WD_TABLE_ALIGNMENT.CENTER
     for column, width in zip(table.columns, widths):
         column.width = Mm(width)
     for i, data in enumerate(rows):
-        cells = table.add_row().cells
+        row = table.add_row()
+        properties = row._tr.get_or_add_trPr()
+        properties.append(OxmlElement("w:cantSplit"))
+        if i == 0:
+            properties.append(OxmlElement("w:tblHeader"))
+        cells = row.cells
         for j, (cell, text, width) in enumerate(zip(cells, data, widths, strict=True)):
             cell.width = Mm(width)
+            cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
             p = cell.paragraphs[0]
+            p.style = "Данные таблицы"
             p.alignment = Align.LEFT if j == 0 and i else Align.CENTER
             f = p.paragraph_format
             f.space_before = f.space_after = Pt(3)
@@ -157,45 +164,21 @@ def table(doc, title, rows, widths):
             r.font.size = Pt(12)
             r.bold = not i
             if not i:
-                shade = OxmlElement("w:shd")
-                shade.set(qn("w:fill"), "E8EEF3")
-                cell._tc.get_or_add_tcPr().append(shade)
+                borders = OxmlElement("w:tcBorders")
+                bottom = OxmlElement("w:bottom")
+                bottom.set(qn("w:val"), "double")
+                bottom.set(qn("w:sz"), "4")
+                borders.append(bottom)
+                cell._tc.get_or_add_tcPr().append(borders)
 
 
-def front(doc, n, name):
-    def center(text, **kw):
-        line(doc, text, align=Align.CENTER, single=True, **kw)
-
-    center(
-        "МИНИСТЕРСТВО НАУКИ И ВЫСШЕГО ОБРАЗОВАНИЯ РОССИЙСКОЙ ФЕДЕРАЦИИ",
-        size=12,
-        bold=True,
-    )
-    center(
-        "ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ\nОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ\n«ДОНСКОЙ ГОСУДАРСТВЕННЫЙ ТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ»\n(ДГТУ)",
-        size=12,
-        bold=True,
-        before=7,
-    )
-    center("Факультет «Информатика и вычислительная техника»", before=25)
-    center("Кафедра «Кибербезопасность информационных систем»", before=7)
-    center("Лабораторная работа № 6", before=74, size=16, bold=True)
-    center("по дисциплине «Защита программ и данных»", before=10)
-    center(f"на тему «{TOPIC}»", before=10)
-    center(f"Вариант № {n}   •   {name}", before=15, bold=True)
-    line(
-        doc,
-        f"Выполнил обучающийся группы {GROUP}\n{AUTHOR}",
-        align=Align.RIGHT,
-        before=72,
-    )
-    line(doc, f"Проверил\n{TEACHER}", align=Align.RIGHT, before=18)
-    center("Ростов-на-Дону\n2026", before=80)
-    heading(doc, "Содержание", True)
+def contents(doc):
+    # Шаблон уже начинает второй раздел с нового листа.
+    heading(doc, "Содержание", True, new=False)
     for page, title in CONTENTS.items():
         p = line(doc, f"{title}\t{page}", after=9)
         p.paragraph_format.tab_stops.add_tab_stop(
-            Mm(169), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS
+            Mm(175), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS
         )
 
 
@@ -458,19 +441,29 @@ def appendices(doc, images):
     for num, (title, file, code, image) in images.items():
         if num in ("А.1", "Б.1"):
             language = "Rust" if num == "А.1" else "ассемблере ARM64"
-            h = heading(
-                doc, f"Приложение {num[0]}\nЛистинги программы на {language}", True
+            h = heading(doc, f"Приложение {num[0]}", True)
+            h.paragraph_format.space_after = Pt(5)
+            line(
+                doc,
+                f"Листинги программы на {language}",
+                align=Align.CENTER,
+                bold=True,
+                single=True,
+                after=7,
+                style="Название приложения",
             )
-            h.paragraph_format.space_after = Pt(14)
         caption = line(
             doc,
             f"Листинг {num} – {title}",
             before=5,
             after=3,
             new=num in ("А.3", "А.5", "Б.3"),
+            style="Название листинга",
+            single=True,
         )
         caption.paragraph_format.keep_with_next = True
-        p = line(doc, "", single=True)
+        p = line(doc, "", single=True, align=Align.CENTER, style="Иллюстрация отчёта")
+        p.paragraph_format.keep_with_next = False
         shape = p.add_run().add_picture(str(image), width=Pt(480))
         shape._inline.docPr.set("descr", f"{file}\n{code}")
         shape._inline.docPr.set("title", f"Листинг {num} – {title}")
@@ -491,12 +484,26 @@ def validate(path, row):
     ]
     if any(fragment not in text for fragment in expected):
         raise ValueError(f"Нет данных варианта в {path}")
-    if len(doc.inline_shapes) != len(PARTS) or len(doc.tables) != 2:
+    # Кроме снимков кода на титульном листе находится эмблема университета.
+    if len(doc.inline_shapes) != len(PARTS) + 1 or len(doc.tables) != 2:
         raise ValueError(f"Не все иллюстрации и таблицы сохранены в {path}")
     for num, *_ in PARTS:
         if text.count("Листинг " + num) != 2:
             raise ValueError(f"Не найдена ссылка на листинг {num}")
-    if sum(bool(p.paragraph_format.page_break_before) for p in doc.paragraphs) != 15:
+    if len(doc.sections) != 2:
+        raise ValueError(f"Отсутствует раздел основной части в {path}")
+    title, main = doc.sections
+    city = title.first_page_footer._element.xpath(".//w:t/text()")
+    stamp = main.footer._element
+    if not title.different_first_page_header_footer or "Ростов-на-Дону" not in city:
+        raise ValueError(f"Неверный колонтитул титульного листа в {path}")
+    if not stamp.xpath(".//wp:anchor") or not stamp.xpath(
+        ".//w:instrText[contains(., 'PAGE')]"
+    ):
+        raise ValueError(f"Отсутствует рамка или поле номера листа в {path}")
+    if not {"ЛР № 6", "Лист", "Подпись", "Дата"} <= set(stamp.xpath(".//w:t/text()")):
+        raise ValueError(f"Неполная основная надпись в {path}")
+    if sum(bool(p.paragraph_format.page_break_before) for p in doc.paragraphs) != 14:
         raise ValueError("Нарушена структура страниц")
 
 
@@ -506,8 +513,8 @@ def main():
     OUT.mkdir(exist_ok=True)
     for row in rows:
         number = row["number"]
-        doc = init_doc(number)
-        front(doc, number, row["name"])
+        doc = init_doc(number, row["name"])
+        contents(doc)
         task(doc, row)
         arithmetic(doc, row)
         rust(doc, row)
