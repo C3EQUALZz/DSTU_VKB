@@ -1,0 +1,14 @@
+[package]
+name = "crc-lab"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+froodi = "=1.0.0-beta.20"
+rand = "0.9"
+rand_chacha = "0.9"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
