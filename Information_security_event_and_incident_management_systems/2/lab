@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+case ${1:-help} in
+    start)
+        case ${2:-two} in
+            two) ;;
+            three) export COMPOSE_PROFILES=three ;;
+            *) echo "Use ./lab start [three]" >&2; exit 2 ;;
+        esac
+        docker compose build server
+        docker compose up -d --no-build --wait --wait-timeout 240
+        exec ./check.sh "${2:-two}"
+        ;;
+    server|ws1|admin)
+        name=$1
+        shift
+        if [ "$#" -eq 0 ]; then
+            exec docker compose --profile three exec "$name" node
+        fi
+        exec docker compose --profile three exec -T "$name" node "$@"
+        ;;
+    check) exec ./check.sh "${2:-two}" ;;
+    export) exec sh ./export.sh ;;
+    deploy)
+        COPYFILE_DISABLE=1 tar --format ustar -cf - -C practice . | docker compose exec -T server node 'mkdir -p ~/practice && tar -xf - -C ~/practice && chmod +x ~/practice/incident ~/practice/test-eicar ~/practice/*.sh && cp ~/practice/*simulat*.sh ~/' ;;
+    snapshot|snapshots|isolate|connect) exec docker compose exec -T server snapshot "$1" ;;
+    status) exec docker compose --profile three ps -a ;;
+    stop) exec docker compose --profile three stop ;;
+    logs) exec docker compose --profile three logs --tail 60 "${2:-server}" ;;
+    *) echo './lab start [three] | server | ws1 | admin | check [three] | status | logs [node] | stop | deploy | isolate | snapshot | snapshots | connect | export' ;;
+esac

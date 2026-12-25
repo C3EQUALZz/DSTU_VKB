@@ -1,0 +1,64 @@
+== server ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / server
+eth1             UP             10.10.0.1/24 192.168.56.10/24
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.1G   37G   6% /
+type=PATH msg=audit(1798144908.781:94): item=1 name="/tmp/labcheck.r6Si5x"
+PASS systemd / auditd / journald / rsyslog / ssh
+== ws1 ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / ws1
+eth1             UP             10.10.0.2/24 192.168.56.11/24
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.1G   37G   6% /
+type=PATH msg=audit(1798144913.251:100): item=1 name="/tmp/labcheck.jS4JRB"
+PASS systemd / auditd / journald / rsyslog / ssh
+== admin ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / admin
+eth1             UP             10.10.0.3/24 192.168.56.12/24
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.1G   37G   6% /
+type=PATH msg=audit(1798144915.873:93): item=1 name="/tmp/labcheck.RWeZFw"
+PASS systemd / auditd / journald / rsyslog / ssh
+PING 10.10.0.2 (10.10.0.2) 56(84) bytes of data.
+64 bytes from 10.10.0.2: icmp_seq=1 ttl=64 time=9.01 ms
+64 bytes from 10.10.0.2: icmp_seq=2 ttl=64 time=3.14 ms
+
+--- 10.10.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1018ms
+rtt min/avg/max/mdev = 3.143/6.077/9.012/2.934 ms
+PING 10.10.0.1 (10.10.0.1) 56(84) bytes of data.
+64 bytes from 10.10.0.1: icmp_seq=1 ttl=64 time=1.79 ms
+64 bytes from 10.10.0.1: icmp_seq=2 ttl=64 time=4.17 ms
+
+--- 10.10.0.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1011ms
+rtt min/avg/max/mdev = 1.791/2.980/4.170/1.189 ms
+PING 192.168.56.10 (192.168.56.10) 56(84) bytes of data.
+64 bytes from 192.168.56.10: icmp_seq=1 ttl=64 time=3.22 ms
+64 bytes from 192.168.56.10: icmp_seq=2 ttl=64 time=2.34 ms
+
+--- 192.168.56.10 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1010ms
+rtt min/avg/max/mdev = 2.340/2.781/3.222/0.441 ms
+PING 192.168.56.11 (192.168.56.11) 56(84) bytes of data.
+64 bytes from 192.168.56.11: icmp_seq=1 ttl=64 time=1.40 ms
+64 bytes from 192.168.56.11: icmp_seq=2 ttl=64 time=1.69 ms
+
+--- 192.168.56.11 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1005ms
+rtt min/avg/max/mdev = 1.403/1.545/1.687/0.142 ms
+PING 10.10.0.3 (10.10.0.3) 56(84) bytes of data.
+64 bytes from 10.10.0.3: icmp_seq=1 ttl=64 time=1.77 ms
+64 bytes from 10.10.0.3: icmp_seq=2 ttl=64 time=2.50 ms
+
+--- 10.10.0.3 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1009ms
+rtt min/avg/max/mdev = 1.772/2.135/2.499/0.363 ms
+PING 192.168.56.12 (192.168.56.12) 56(84) bytes of data.
+64 bytes from 192.168.56.12: icmp_seq=1 ttl=64 time=0.798 ms
+64 bytes from 192.168.56.12: icmp_seq=2 ttl=64 time=2.46 ms
+
+--- 192.168.56.12 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1012ms
+rtt min/avg/max/mdev = 0.798/1.628/2.458/0.830 ms
+PASS network

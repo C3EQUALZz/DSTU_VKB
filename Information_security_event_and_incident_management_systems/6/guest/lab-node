@@ -1,0 +1,33 @@
+#!/bin/bash
+set -eu
+for arg in $(cat /proc/cmdline); do
+    case "$arg" in
+        lab.id=*) id=${arg#*=} ;;
+        lab.key=*) key=${arg#*=} ;;
+    esac
+done
+case "$id" in
+    1) node=server ;;
+    2) node=ws1 ;;
+    3) node=admin ;;
+    *) exit 2 ;;
+esac
+hostname "$node"
+echo "$node" > /etc/hostname
+modprobe virtio_net
+for iface in eth0 eth1; do
+    for try in {1..30}; do
+        [ ! -d "/sys/class/net/$iface" ] || break
+        sleep 0.2
+    done
+    ip link set "$iface" up
+done
+ip addr replace 10.0.2.15/24 dev eth0
+ip addr replace "10.10.0.$id/24" dev eth1
+ip addr replace "192.168.56.$((id+9))/24" dev eth1
+install -d -o lab -g lab -m 700 /home/lab/.ssh
+printf 'ssh-ed25519 %s\n' "$key" > /run/lab-authorized
+if [ ! -e /etc/ssh/ssh_host_ed25519_key ]; then
+    ssh-keygen -q -t ed25519 -N '' -f /etc/ssh/ssh_host_ed25519_key
+fi
+ip -br -4 addr

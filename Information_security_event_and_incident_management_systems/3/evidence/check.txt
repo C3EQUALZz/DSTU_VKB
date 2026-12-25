@@ -1,0 +1,29 @@
+== server ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / server
+eth1             UP             10.10.0.1/24 192.168.56.10/24
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.1G   37G   6% /
+type=PATH msg=audit(1798144007.401:103): item=1 name="/tmp/labcheck.ZFvUha"
+PASS systemd / auditd / journald / rsyslog / ssh
+== ws1 ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / ws1
+eth1             UP             10.10.0.2/24 192.168.56.11/24
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.1G   37G   6% /
+type=PATH msg=audit(1798144011.165:92): item=1 name="/tmp/labcheck.hnviu5"
+PASS systemd / auditd / journald / rsyslog / ssh
+PING 10.10.0.2 (10.10.0.2) 56(84) bytes of data.
+64 bytes from 10.10.0.2: icmp_seq=1 ttl=64 time=6.53 ms
+64 bytes from 10.10.0.2: icmp_seq=2 ttl=64 time=2.72 ms
+
+--- 10.10.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1009ms
+rtt min/avg/max/mdev = 2.718/4.624/6.531/1.906 ms
+PING 10.10.0.1 (10.10.0.1) 56(84) bytes of data.
+64 bytes from 10.10.0.1: icmp_seq=1 ttl=64 time=2.57 ms
+64 bytes from 10.10.0.1: icmp_seq=2 ttl=64 time=1.12 ms
+
+--- 10.10.0.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1005ms
+rtt min/avg/max/mdev = 1.124/1.846/2.568/0.722 ms
+PASS network

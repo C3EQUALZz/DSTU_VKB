@@ -1,0 +1,55 @@
+name: dstu-astra-6
+x-node: &node
+  image: dstu-astra-lab:lab6
+  pull_policy: never
+  stop_grace_period: 60s
+  healthcheck:
+    test: ["CMD", "node", "systemctl is-active --quiet multi-user.target"]
+    interval: 30s
+    start_period: 120s
+    start_interval: 5s
+    timeout: 12s
+    retries: 3
+services:
+  server:
+    <<: *node
+    build: .
+    environment:
+      LAB_SUBNET: "246"
+      NODE_ID: "1"
+    volumes:
+      - server:/disk
+    networks:
+      default:
+        ipv4_address: 172.30.246.10
+  ws1:
+    <<: *node
+    environment:
+      LAB_SUBNET: "246"
+      NODE_ID: "2"
+    volumes:
+      - ws1:/disk
+    networks:
+      default:
+        ipv4_address: 172.30.246.11
+  admin:
+    <<: *node
+    profiles: [three]
+    environment:
+      LAB_SUBNET: "246"
+      NODE_ID: "3"
+    volumes:
+      - admin:/disk
+    networks:
+      default:
+        ipv4_address: 172.30.246.12
+networks:
+  default:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.246.0/28
+volumes:
+  server:
+  ws1:
+  admin:

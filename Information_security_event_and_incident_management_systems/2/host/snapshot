@@ -1,0 +1,37 @@
+#!/usr/bin/python3
+import datetime, json, socket, sys
+s = socket.socket(socket.AF_UNIX)
+s.settimeout(240)
+s.connect('/run/vm/qmp')
+stream = s.makefile('rb')
+assert 'QMP' in json.loads(stream.readline())
+def call(cmd, **args):
+    s.sendall((json.dumps({'execute':cmd,'arguments':args})+'\n').encode())
+    while True:
+        reply = json.loads(stream.readline())
+        if 'error' in reply:
+            raise RuntimeError(reply['error'])
+        if 'return' in reply:
+            return reply['return']
+def monitor(command):
+    return call('human-monitor-command', **{'command-line':command})
+call('qmp_capabilities')
+if sys.argv[1] == 'isolate':
+    call('set_link', name='labnic', up=False)
+    print('eth1 DOWN')
+elif sys.argv[1] == 'connect':
+    call('set_link', name='labnic', up=True)
+    print('eth1 UP')
+elif sys.argv[1] == 'snapshot':
+    name = datetime.datetime.now(datetime.timezone.utc).strftime('incident-%Y%m%d-%H%M%S')
+    result = monitor('savevm '+name)
+    if result.strip():
+        print(result.strip())
+    listing = monitor('info snapshots')
+    print(listing.strip())
+    if name not in listing or not call('query-status')['running']:
+        sys.exit('Snapshot verification failed')
+elif sys.argv[1] == 'snapshots':
+    print(monitor('info snapshots').strip())
+else:
+    sys.exit(2)

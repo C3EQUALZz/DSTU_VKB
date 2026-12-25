@@ -1,0 +1,50 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+cd /disk
+if [[ ! -s system.ext4 ]]; then
+    echo "Preparing a persistent disk for node $NODE_ID"
+    truncate -s 0 new.ext4
+    truncate -s 40G new.ext4
+    mkfs.ext4 -q -F -m 1 -E lazy_itable_init=1,lazy_journal_init=1 -d /vm/root new.ext4
+    mv new.ext4 system.ext4
+fi
+if [[ ! -f client ]]; then
+    ssh-keygen -q -t ed25519 -N '' -f client
+fi
+chown nobody:nogroup system.ext4
+if [[ ! -s changes.qcow2 ]]; then
+    qemu-img create -f qcow2 -F raw -b /disk/system.ext4 init.qcow2
+    mv init.qcow2 changes.qcow2
+fi
+chown nobody:nogroup changes.qcow2
+install -d -o nobody -g nogroup -m 700 /run/vm
+key=$(awk '{print $2}' client.pub)
+# The server's QEMU hub connects both workstations on the internal bridge.
+links=()
+link() {
+    links+=(-netdev "socket,id=peer$1,udp=172.30.${LAB_SUBNET}.$1:$2,localaddr=0.0.0.0:$2"
+            -netdev "hubport,id=port$1,hubid=0,netdev=peer$1")
+}
+case "$NODE_ID" in
+    1) link 11 6011; link 12 6012 ;;
+    2) link 10 6011 ;;
+    3) link 10 6012 ;;
+esac
+setpriv --reuid=nobody --regid=nogroup --clear-groups --no-new-privs \
+    qemu-system-x86_64 -accel tcg -cpu max -m 2048 -smp 1 \
+    -kernel /vm/vmlinuz -initrd /vm/initrd \
+    -append "console=ttyS0 root=/dev/vda rw audit=1 net.ifnames=0 lab.id=$NODE_ID lab.key=$key panic=5" \
+    -qmp unix:/run/vm/qmp,server=on,wait=off -drive file=/disk/changes.qcow2,format=qcow2,if=virtio \
+    -netdev user,id=control,restrict=on,hostfwd=tcp:127.0.0.1:2222-:22 \
+    -device virtio-net-pci,netdev=control,mac=52:54:00:aa:00:0$NODE_ID \
+    -netdev hubport,id=lab,hubid=0 "${links[@]}" \
+    -device virtio-net-pci,id=labnic,netdev=lab,mac=52:54:00:bb:00:0$NODE_ID \
+    -display none -monitor none -serial stdio -no-reboot &
+pid=$!
+stop() {
+    timeout 10 node sudo systemctl poweroff || true
+    wait "$pid" || true
+}
+trap stop TERM INT
+wait "$pid"

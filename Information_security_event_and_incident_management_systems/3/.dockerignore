@@ -1,0 +1,5 @@
+*
+!guest
+!guest/**
+!host
+!host/**

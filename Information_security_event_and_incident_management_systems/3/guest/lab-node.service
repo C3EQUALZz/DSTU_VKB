@@ -1,0 +1,14 @@
+[Unit]
+Description=Configure the course lab adapters and SSH key
+After=local-fs.target systemd-udev-trigger.service
+Before=ssh.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/lab-node
+RemainAfterExit=yes
+StandardOutput=journal+console
+StandardError=journal+console
+
+[Install]
+WantedBy=multi-user.target

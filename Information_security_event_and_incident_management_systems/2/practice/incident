@@ -1,0 +1,141 @@
+#!/bin/bash
+# These commands run only in the Astra server, via sudo.
+set -euo pipefail
+export LC_ALL=C TZ=UTC
+cd /home/lab/practice
+[[ $EUID = 0 && $(hostname) = server ]] || { echo 'Run on server via sudo.'; exit 1; }
+umask 077
+base=/root/artifacts
+log=/var/log/incident/server
+case ${1:-} in
+ setup)
+    systemctl enable --now auditd rsyslog
+    install -d -o root -g adm -m 0750 "$log"
+    install -m 0644 30-incident.conf /etc/rsyslog.d/30-incident.conf
+    rsyslogd -N1
+    systemctl restart rsyslog
+    install -m 0600 lab2.rules /etc/audit/rules.d/80-lab2.rules
+    while read -r line; do
+        if ! auditctl -l | grep -qw "${line##* }"; then
+            read -ra args <<< "$line"
+            auditctl "${args[@]}"
+        fi
+    done < lab2.rules
+    logger -t lab2 "ready $(date -Iseconds)"
+    sleep 2
+    auditctl -l | grep -E 'exec_monitor|tmp_watch|home_watch'
+    tail -1 "$log/lab2.log"
+    ;;
+ begin)
+    [[ ! -e /run/lab2-id ]] || { echo 'Finish the previous exercise first.'; exit 1; }
+    for p in /tmp/sim_inc /tmp/.sim_fake; do
+        [[ ! -e "$p" && ! -L "$p" ]] || { echo "$p already exists"; exit 1; }
+    done
+    test -f /home/lab/eicar.log
+    grep -qi 'eicar.*FOUND' /home/lab/eicar.log
+    id=$(date -u +%Y%m%dT%H%M%SZ)
+    dir="$base/$id"
+    install -d -m 0700 "$base" "$dir"
+    echo "$id" > /run/lab2-id
+    echo "$id" > "$base/latest"
+    date '+%m/%d/%Y %T' > "$dir/start"
+    runuser -u lab -- touch "/home/lab/incident-$id.started"
+    cp /home/lab/eicar.log "$dir/"
+    install -d -m 0700 -o lab -g lab /tmp/sim_inc /tmp/.sim_fake
+    install -d -m 0755 /run/lab2-web
+    echo 'lab2 local check' >/run/lab2-web/index.html
+    echo 'ok' >/run/lab2-web/heartbeat
+    chmod 644 /run/lab2-web/{index.html,heartbeat}
+    systemd-run --quiet --collect --unit=lab2-http --uid=lab --property=RuntimeMaxSec=1800 \
+        /usr/bin/python3 -m http.server 8000 --bind 127.0.0.1 --directory /run/lab2-web
+    systemd-run --quiet --collect --unit=lab2-watch --uid=lab --property=RuntimeMaxSec=1800 \
+        -p "StandardOutput=append:$dir/inotify.txt" /usr/bin/inotifywait -m -e create,modify,delete \
+        --format '%T %w %e %f' --timefmt '%F %T' /tmp /tmp/sim_inc /tmp/.sim_fake
+    sleep 2
+    systemctl is-active lab2-http lab2-watch
+    curl -fsS --max-time 5 http://127.0.0.1:8000/
+    echo "Case $id"
+    ss -ltn | grep ':8000'
+    ;;
+ run)
+    test -f /run/lab2-id
+    for u in lab2-http lab2-watch; do systemctl is-active --quiet "$u"; done
+    test ! -e /tmp/sim_inc/done.txt
+    systemd-run --quiet --collect --unit=lab2-primary --uid=lab --property=RuntimeMaxSec=1800 /home/lab/simulated_incident.sh
+    systemd-run --quiet --collect --unit=lab2-extra --uid=lab --property=RuntimeMaxSec=1800 /home/lab/harmless_simulator.sh
+    for i in {1..50}; do
+        if [[ -s /tmp/sim_inc/fakepid.pid && -s /tmp/.sim_fake/heartbeat.log ]]; then break; fi
+        sleep 1
+    done
+    sleep 2
+    test -f /tmp/sim_inc/done.txt
+    test -f /tmp/.sim_fake/done.txt
+    echo "Primary PID $(cat /tmp/sim_inc/fakepid.pid)"
+    echo "Extra PID $(cat /tmp/.sim_fake/fake_worker.pid)"
+    cat /tmp/sim_inc/done.txt /tmp/.sim_fake/done.txt
+    ;;
+ hold)
+    dir="$base/$(cat /run/lab2-id)"
+    for u in lab2-primary lab2-extra; do
+        pid=$(systemctl show -p MainPID --value "$u")
+        [[ $pid -gt 1 ]]
+        systemctl kill --signal=STOP "$u"
+        ps -p "$pid" -o pid,ppid,stat,user,args | tee -a "$dir/stopped.txt"
+    done
+    systemctl stop lab2-http lab2-watch
+    if ss -H -ltn | grep -q ':8000 '; then exit 1; fi
+    echo 'Local HTTP server stopped'
+    sync
+    ;;
+ collect)
+    dir="$base/$(cat /run/lab2-id)"
+    test -s "$dir/stopped.txt"
+    read -r day start < "$dir/start"
+    date '+%m/%d/%Y %T' > "$dir/end"
+    read -r endday end < "$dir/end"
+    ps aux > "$dir/ps.txt"
+    ss -antu > "$dir/ss.txt"
+    first=$(date -d "$day" +%x)
+    last=$(date -d "$endday" +%x)
+    for key in exec_monitor tmp_watch home_watch; do
+        ausearch --input-logs -k "$key" -ts "$first" "$start" -te "$last" "$end" --raw > "$dir/$key.txt"
+    done
+    cp "$dir/exec_monitor.txt" "$dir/audit.txt"
+    aureport -x --summary < "$dir/audit.txt" > "$dir/programs.txt"
+    journalctl -u lab2-http --no-pager -o short-iso --since "$(date -d "$day $start" '+%F %T')" > "$dir/http.txt"
+    cp -a /tmp/sim_inc /tmp/.sim_fake "$dir/"
+    cp "$log"/{simulator_fake,simulated_incident}.log "$dir/"
+    cp /etc/rsyslog.d/30-incident.conf /etc/audit/rules.d/80-lab2.rules "$dir/"
+    cp /home/lab/*simulat*.sh "$dir/"
+    auditctl -s > "$dir/audit-status.txt"
+    cd "$dir"
+    printf 'Acquired %s UTC\nHost %s\nOperator %s via sudo\n' "$(date -u)" "$(hostname)" "${SUDO_USER:-root}" > custody.txt
+    for f in ps.txt ss.txt audit.txt http.txt inotify.txt; do test -s "$f"; done
+    grep -q 'GET /heartbeat' http.txt
+    grep -q 'simulated_incident.sh' audit.txt
+    grep -q 'harmless_simulator.sh' audit.txt
+    find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+    sha256sum --check --quiet SHA256SUMS
+    echo "Verified $(wc -l < SHA256SUMS) files in $dir"
+    sha256sum SHA256SUMS
+    ;;
+ finish)
+    dir="$base/$(cat /run/lab2-id)"
+    (cd "$dir"; sha256sum --check --quiet SHA256SUMS)
+    for u in lab2-extra lab2-primary; do
+        if systemctl is-active --quiet "$u"; then
+            systemctl kill --signal=CONT "$u"
+            systemctl stop "$u"
+        fi
+    done
+    # Preserve the originals outside /tmp, without touching unrelated data.
+    mv /tmp/sim_inc "$dir.primary"
+    mv /tmp/.sim_fake "$dir.extra"
+    if [[ -f /tmp/eicar.com && ! -L /tmp/eicar.com ]] && grep -q 'EICAR-STANDARD-ANTIVIRUS-TEST-FILE' /tmp/eicar.com && [[ $(wc -c </tmp/eicar.com) = 68 ]]; then
+        rm /tmp/eicar.com
+    fi
+    rm /run/lab2-id
+    echo 'Exercise finished. Artifacts retained.'
+    ;;
+ *) echo 'Usage: sudo ~/practice/incident setup|begin|run|hold|collect|finish'; exit 2 ;;
+esac

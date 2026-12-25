@@ -1,0 +1,49 @@
+server, ws1 before restart
+b0f8da81f956f74511f559a9100dcb7e4442b05e4049e804c04f54e624b6a976  /etc/network/interfaces
+abc8bf785fdae8962dca6d7c105c6b6a0fb81d6e965d2ed70555197263cb18a4  /etc/network/interfaces
+server, ws1 after restart
+b0f8da81f956f74511f559a9100dcb7e4442b05e4049e804c04f54e624b6a976  /etc/network/interfaces
+abc8bf785fdae8962dca6d7c105c6b6a0fb81d6e965d2ed70555197263cb18a4  /etc/network/interfaces
+server
+1.8.7
+6.1.177-1-generic x86_64
+systemd
+parsecfs
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+0 loaded units listed.
+ -1 9fcabd901dd541839d3b165f57b643a2 Thu 2026-12-24 20:41:20 UTC Thu 2026-12-24 20:47:01 UTC
+  0 85e0686ee8ba47399e4f2ed22df4927b Thu 2026-12-24 20:47:15 UTC Thu 2026-12-24 20:48:09 UTC
+persistence
+enabled 1
+failure 1
+pid 287
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+Dec 24 20:41:48 server lab-check[591]: lab_r6Si5x
+-- Boot 85e0686ee8ba47399e4f2ed22df4927b --
+Dec 24 20:47:45 server lab-check[583]: lab_9362pu
+auto lo
+iface lo inet loopback
+
+auto eth1
+iface eth1 inet static
+    address 10.10.0.1
+    netmask 255.255.255.0
+    up ip addr replace 192.168.56.10/24 dev eth1
+ifupdown	0.8.41
+active
+ws1
+auto lo
+iface lo inet loopback
+
+auto eth1
+iface eth1 inet static
+    address 10.10.0.2
+    netmask 255.255.255.0
+    up ip addr replace 192.168.56.11/24 dev eth1
+active

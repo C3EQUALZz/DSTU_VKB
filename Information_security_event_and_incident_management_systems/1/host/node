@@ -1,0 +1,4 @@
+#!/bin/sh
+exec ssh -i /disk/client -p 2222 -o BatchMode=yes -o ConnectTimeout=5 \
+    -o UserKnownHostsFile=/disk/known_hosts -o StrictHostKeyChecking=accept-new \
+    -o LogLevel=ERROR lab@127.0.0.1 "$@"

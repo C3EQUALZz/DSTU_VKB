@@ -1,0 +1,28 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+case ${1:-help} in
+    start)
+        case ${2:-two} in
+            two) ;;
+            three) export COMPOSE_PROFILES=three ;;
+            *) echo "Use ./lab start [three]" >&2; exit 2 ;;
+        esac
+        docker compose build server
+        docker compose up -d --no-build --wait --wait-timeout 240
+        exec ./check.sh "${2:-two}"
+        ;;
+    server|ws1|admin)
+        name=$1
+        shift
+        if [ "$#" -eq 0 ]; then
+            exec docker compose --profile three exec "$name" node
+        fi
+        exec docker compose --profile three exec -T "$name" node "$@"
+        ;;
+    check) exec ./check.sh "${2:-two}" ;;
+    status) exec docker compose --profile three ps -a ;;
+    stop) exec docker compose --profile three stop ;;
+    logs) exec docker compose --profile three logs --tail 60 "${2:-server}" ;;
+    *) echo './lab start [three] | server | ws1 | admin | check [three] | status | logs [node] | stop' ;;
+esac

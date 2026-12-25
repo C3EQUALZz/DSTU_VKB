@@ -1,0 +1,14 @@
+type=SYSCALL msg=audit(1798144908.773:93): arch=c000003e syscall=44 success=yes exit=1088 a0=4 a1=7ffe643dc8a0 a2=440 a3=0 items=1 ppid=577 pid=589 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=3 comm="auditctl" exe="/usr/sbin/auditctl" subj=0:0:0:0:0 key=(null)
+type=PATH msg=audit(1798144908.773:93): item=0 name="/tmp/" inode=965 dev=fc:00 mode=041777 ouid=0 ogid=0 rdev=00:00 obj=0:0:0:0:0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=SYSCALL msg=audit(1798144908.781:94): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=585d0d304a20 a2=441 a3=1b6 items=2 ppid=557 pid=577 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=3 comm="bash" exe="/usr/bin/bash" subj=0:0:0:0:0 key="lab_r6Si5x"
+type=PATH msg=audit(1798144908.781:94): item=0 name="/tmp/" inode=965 dev=fc:00 mode=041777 ouid=0 ogid=0 rdev=00:00 obj=0:0:0:0:0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1798144908.781:94): item=1 name="/tmp/labcheck.r6Si5x" inode=58712 dev=fc:00 mode=0100600 ouid=0 ogid=0 rdev=00:00 obj=0:0:0:0:0 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=SYSCALL msg=audit(1798144909.133:95): arch=c000003e syscall=44 success=yes exit=1088 a0=4 a1=7fff8a349ac0 a2=440 a3=0 items=0 ppid=577 pid=600 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=3 comm="auditctl" exe="/usr/sbin/auditctl" subj=0:0:0:0:0 key=(null)
+Dec 24 20:41:48 server lab-check[591]: lab_r6Si5x
+2026-12-24T20:41:48.840202+00:00 alse lab-check: lab_r6Si5x
+enabled 1
+pid 296
+lost 0
+active
+active
+active

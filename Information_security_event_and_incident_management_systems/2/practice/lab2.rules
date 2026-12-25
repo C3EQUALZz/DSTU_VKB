@@ -1,0 +1,3 @@
+-a always,exit -F arch=b64 -S execve -k exec_monitor
+-w /tmp -p wa -k tmp_watch
+-w /home -p wa -k home_watch

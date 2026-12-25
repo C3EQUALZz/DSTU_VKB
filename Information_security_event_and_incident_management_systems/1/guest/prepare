@@ -1,0 +1,40 @@
+#!/bin/bash
+set -euo pipefail
+install -m 755 /tmp/guest/lab-node /usr/local/sbin/lab-node
+install -m 644 /tmp/guest/lab-node.service /etc/systemd/system/
+useradd -m -s /bin/bash lab
+echo 'lab ALL=(ALL) NOPASSWD: ALL' >/etc/sudoers.d/lab
+chmod 440 /etc/sudoers.d/lab
+mkdir -p /etc/ssh/sshd_config.d /etc/systemd/journald.conf.d /var/log/journal
+cat >/etc/ssh/sshd_config.d/00-lab.conf <<'CONF'
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no
+AuthorizedKeysFile /run/lab-authorized .ssh/authorized_keys
+AllowUsers lab
+X11Forwarding no
+CONF
+printf '[Journal]\nForwardToSyslog=yes\nSystemMaxUse=128M\n' >/etc/systemd/journald.conf.d/lab.conf
+systemctl enable lab-node.service ssh.service auditd.service rsyslog.service
+systemctl disable filebeat.service suricata.service cockpit.socket
+systemctl set-default multi-user.target
+rm -f /var/lib/dbus/machine-id /etc/ssh/ssh_host_* /var/lib/systemd/random-seed
+: >/etc/machine-id
+ln -s /etc/machine-id /var/lib/dbus/machine-id
+printf '/dev/vda / ext4 defaults 0 0\n' > /etc/fstab
+cat >/tmp/lab-hosts <<'HOSTS'
+127.0.0.1 localhost
+::1 localhost
+10.10.0.1 server
+10.10.0.2 ws1
+10.10.0.3 admin
+192.168.56.10 srv-siem
+192.168.56.11 srv-agent
+192.168.56.12 srv-admin
+HOSTS
+mkdir -p /fs
+cp -a bin boot etc home lib lib64 media mnt opt root sbin srv usr var /fs/
+cp /tmp/lab-hosts /fs/etc/hosts
+: >/fs/etc/resolv.conf
+mkdir -p /fs/{proc,sys,dev,run,tmp}
+chmod 1777 /fs/tmp
