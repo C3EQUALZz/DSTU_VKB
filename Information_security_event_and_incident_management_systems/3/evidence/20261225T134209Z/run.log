@@ -1,0 +1,2 @@
+Dec 25 13:42:11 server systemd[1]: Started lab3-sim.service - /home/lab/practice/sim_malware.sh /tmp/lab3.vZE2ITS4.
+Dec 25 13:42:20 server sim_malware.sh[1617]: SIMULATOR DONE

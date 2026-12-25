@@ -1,0 +1,24 @@
+(Reading database ... 48446 files and directories currently installed.)
+Preparing to unpack .../aide_0.18.3-1+deb12u5_amd64.deb ...
+Preparing to unpack .../libmhash2_0.9.9.9-9+b1_amd64.deb ...
+Preparing to unpack .../netcat-openbsd_1.219-1+b1_amd64.deb ...
+Preparing to unpack .../osquery_5.24.1-1.linux_amd64.deb ...
+Preparing to unpack .../wget_1.21.3-1.astra3_amd64.deb ...
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f  eicar.com
+active
+active
+active
+inactive
+inactive
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+enabled 1
+failure 1
+pid 287
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+Fri Dec 25 13:51:37 UTC 2026

@@ -1,0 +1,82 @@
+/var/folders/ts/16qkhqcd7cd24t25r73549h40000gn/T/tmp.IyWL5My6di/osquery_5.24.1-1.linux_amd64.deb: OK
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 4.36kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 74B done
+#3 DONE 0.0s
+
+#4 [packages 1/2] FROM registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#4 resolve registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a done
+#4 DONE 0.0s
+
+#5 [guest 3/4] RUN set -e; printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=12 -o Acquire::Retries=4 install -y --no-install-recommends     systemd-sysv udev kmod openssh-server sudo iproute2 iputils-ping net-tools procps     audispd-plugins inotify-tools lsof git tmux python3 python3-venv python3-pip     e2fsprogs less nano curl ca-certificates;     rm -f /usr/sbin/policy-rc.d /etc/ssh/ssh_host_*;     ls /tmp/kernel/lib/modules; cat /etc/ssh/sshd_config | grep -v '^#'
+#5 CACHED
+
+#6 [packages 2/2] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends       auditd rsyslog bsdutils && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [guest 1/4] RUN set -eu; apt-get update;     DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends busybox-static cpio;     cd /tmp; apt-get download linux-image-6.1.177-1-generic;     dpkg-deb -x linux-image-*.deb /tmp/kernel;     mkdir /out; cp /tmp/kernel/boot/vmlinuz-* /out/vmlinuz
+#7 CACHED
+
+#8 [guest 2/4] RUN set -eux;     ls /tmp/kernel/boot; grep -E '^CONFIG_(VIRTIO_(PCI|BLK|NET)|EXT4_FS|E1000|DEVTMPFS|AUDIT|SCSI_VIRTIO|VIRTIO|ATA_PIIX|SERIAL_8250_CONSOLE)=' /tmp/kernel/boot/config-*;     apt-cache policy systemd-sysv audispd-plugins inotify-tools cockpit cockpit-ws suricata clamav osquery filebeat python3-pandas python3-matplotlib astra-safepolicy;     cat /etc/apt/sources.list; ls -l /etc/systemd/system || true
+#8 CACHED
+
+#9 [guest 4/4] RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/boot/config-*;     find /tmp/kernel/lib -name 'virtio_blk*';     printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=4 install -y --no-install-recommends     cockpit-ws cockpit-system python3-pandas python3-matplotlib suricata tcpdump filebeat;     rm -f /usr/sbin/policy-rc.d;     cp -a /tmp/kernel/lib/modules /lib/; depmod -a 6.1.177-1-generic
+#9 CACHED
+
+#10 [downloads 1/1] RUN set -eu; apt-get update;     apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade;     apt-get -y --download-only --no-install-recommends install aide netcat-openbsd wget;     mkdir /debs; cp /var/cache/apt/archives/*.deb /debs/
+#10 30.33 Ign:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64 InRelease
+#10 60.36 Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64 InRelease
+#10 90.40 Ign:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64 InRelease
+#10 120.5 Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64 InRelease
+#10 150.5 Ign:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64 InRelease
+#10 180.5 Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64 InRelease
+#10 181.2 Hit:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64 InRelease
+#10 184.7 Hit:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64 InRelease
+#10 185.4 Reading package lists...
+#10 185.7 Reading package lists...
+#10 186.0 Building dependency tree...
+#10 186.0 Reading state information...
+#10 186.0 Calculating upgrade...
+#10 186.1 0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+#10 186.1 Reading package lists...
+#10 186.4 Building dependency tree...
+#10 186.4 Reading state information...
+#10 186.4 Package aide is not available, but is referred to by another package.
+#10 186.4 This may mean that the package is missing, has been obsoleted, or
+#10 186.4 is only available from another source
+#10 186.4 
+#10 186.4 E: Package 'aide' has no installation candidate
+#10 ERROR: process "/bin/sh -c set -eu; apt-get update;     apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade;     apt-get -y --download-only --no-install-recommends install aide netcat-openbsd wget;     mkdir /debs; cp /var/cache/apt/archives/*.deb /debs/" did not complete successfully: exit code: 100
+------
+ > [downloads 1/1] RUN set -eu; apt-get update;     apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade;     apt-get -y --download-only --no-install-recommends install aide netcat-openbsd wget;     mkdir /debs; cp /var/cache/apt/archives/*.deb /debs/:
+186.0 Calculating upgrade...
+186.1 0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+
+186.4 Building dependency tree...
+186.4 Reading state information...
+186.4 Package aide is not available, but is referred to by another package.
+186.4 This may mean that the package is missing, has been obsoleted, or
+186.4 is only available from another source
+186.4 
+186.4 E: Package 'aide' has no installation candidate
+------
+Dockerfile:33
+--------------------
+  32 |     FROM guest AS downloads
+  33 | >>> RUN set -eu; apt-get update; \
+  34 | >>>     apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade; \
+  35 | >>>     apt-get -y --download-only --no-install-recommends install aide netcat-openbsd wget; \
+  36 | >>>     mkdir /debs; cp /var/cache/apt/archives/*.deb /debs/
+  37 |     FROM scratch AS offline
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c set -eu; apt-get update;     apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade;     apt-get -y --download-only --no-install-recommends install aide netcat-openbsd wget;     mkdir /debs; cp /var/cache/apt/archives/*.deb /debs/" did not complete successfully: exit code: 100
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/l4a5z7h2f3huyzih99pba44do

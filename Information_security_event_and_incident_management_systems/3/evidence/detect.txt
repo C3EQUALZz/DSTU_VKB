@@ -1,0 +1,29 @@
+68 eicar.com
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f  eicar.com
+ClamAV 1.5.5/28210/Sun Dec 13 06:26:32 2026
+eicar.com: Eicar-Test-Signature.UNOFFICIAL FOUND
+
+----------- SCAN SUMMARY -----------
+Known viruses: 1
+Engine version: 1.5.5
+Scanned directories: 0
+Scanned files: 1
+Infected files: 1
+Data scanned: 68 B
+Data read: 68 B (ratio 1.00:1)
+Time: 0.346 sec (0 m 0 s)
+Start Date: 2026:12:25 12:12:48
+End Date:   2026:12:25 12:12:48
+clamscan exit=1
+{
+  "id": "20261225T121248Z",
+  "time": "2026-12-25T12:12:49.984371+00:00",
+  "reporter": "lab",
+  "host": "server",
+  "summary": "EICAR + file copies",
+  "severity": "medium",
+  "status": "open",
+  "owner": "analyst",
+  "path": "/tmp/lab3.16JmpYHQ"
+}
+Connection to 127.0.0.1 closed by remote host.

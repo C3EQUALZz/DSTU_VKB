@@ -1,0 +1,12 @@
+Port 4444 closed
+eth1             DOWN           52:54:00:bb:00:01 <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+eth1             DOWN           52:54:00:bb:00:01 <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+PING 10.10.0.2 (10.10.0.2) 56(84) bytes of data.
+
+--- 10.10.0.2 ping statistics ---
+1 packets transmitted, 0 received, 100% packet loss, time 0ms
+
+{"name":"local_test","hostIdentifier":"server","calendarTime":"Fri Dec 25 13:42:25 2026 UTC","unixTime":1798206145,"epoch":0,"counter":1,"numerics":false,"columns":{"address":"127.0.0.1","pid":"1688","port":"4444"},"action":"added"}
+               total        used        free      shared  buff/cache   available
+Mem:            1956         236        1685           2         177        1720
+Swap:              0           0           0

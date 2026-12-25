@@ -1,0 +1,1 @@
+{"name":"local_test","hostIdentifier":"server","calendarTime":"Fri Dec 25 13:42:25 2026 UTC","unixTime":1798206145,"epoch":0,"counter":1,"numerics":false,"columns":{"address":"127.0.0.1","pid":"1688","port":"4444"},"action":"added"}

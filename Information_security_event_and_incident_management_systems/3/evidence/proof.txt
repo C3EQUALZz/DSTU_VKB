@@ -1,0 +1,32 @@
+    PID COMMAND         COMMAND
+   1687 sleep           badproc_sim 600
+   1688 nc              nc -l 127.0.0.1 4444
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      1          127.0.0.1:4444      0.0.0.0:*    users:(("nc",pid=1688,fd=3))
+COMMAND  PID USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+nc      1688  lab    3u  IPv4  21628      0t0  TCP 127.0.0.1:4444 (LISTEN)
+    pid = 1687
+   name = sleep
+cmdline = badproc_sim 600
+    pid = 1688
+address = 127.0.0.1
+   port = 4444
+AIDE exit=1
+Start timestamp: 2026-12-25 13:43:22 +0000 (AIDE 0.18.3)
+AIDE found differences between database and filesystem!!
+
+Summary:
+  Total number of entries:	65
+  Added entries:		64
+  Removed entries:		0
+  Changed entries:		0
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+Copies created: 30
+type=PATH msg=audit(1798206131.276:575): item=1 name="/tmp/lab3.vZE2ITS4/sim_file_1.txt.locked" inode=131520 dev=fc:00 mode=0100600 ouid=1000 ogid=1000 rdev=00:00 obj=0:0:0:0:0 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+  315 tmp.raw
+    5 home.raw
+  320 total
+61 hashes.txt

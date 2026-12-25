@@ -1,0 +1,3 @@
+List of snapshots present on all disks:
+ID        TAG               VM SIZE                DATE     VM CLOCK     ICOUNT
+--        incident-20261225-115553  232 MiB 2026-12-25 11:55:53 00:05:09.113

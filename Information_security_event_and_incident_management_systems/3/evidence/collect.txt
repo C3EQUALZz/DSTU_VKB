@@ -1,0 +1,3 @@
+2026-12-25 13:39:22 /tmp/lab3.EJ9Oc9ov/probe CREATE
+2026-12-25 13:39:22 /tmp/lab3.EJ9Oc9ov/probe DELETE
+    PID COMMAND         COMMAND

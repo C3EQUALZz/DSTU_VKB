@@ -1,0 +1,78 @@
+-rw------- 1 lab lab 19 Dec 25 12:10 active
+-rw-r--r-- 1 lab lab  0 Dec 25 12:12 current
+total 0
+-rw------- 1 lab lab 0 Dec 25 12:12 aide.conf
+-rw------- 1 lab lab 0 Dec 25 12:12 base.db
+-rw------- 1 lab lab 0 Dec 25 12:12 metadata.json
+-rw------- 1 lab lab 0 Dec 25 12:12 open.json
+-rw-r--r-- 1 lab lab 0 Dec 25 12:12 run.log
+-rw-r--r-- 1 lab lab 0 Dec 25 12:12 scan.txt
+/tmp/lab3.16JmpYHQ
+active
+active
+active
+-w /tmp -p wa -k tmp_watch
+-w /home -p wa -k home_watch
+Running as unit: lab3-watch.service
+grep: /var/log/inotify_tmp.log: binary file matches
+/tmp/lab3.EJ9Oc9ov
+AIDE successfully initialized database.
+Number of entries:	1
+AIDE found NO differences between database and filesystem. Looks okay!!
+Number of entries:	1
+68 eicar.com
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f  eicar.com
+ClamAV 1.5.5/28210/Sun Dec 13 06:26:32 2026
+eicar.com: Eicar-Test-Signature.UNOFFICIAL FOUND
+
+----------- SCAN SUMMARY -----------
+Known viruses: 1
+Engine version: 1.5.5
+Scanned directories: 0
+Scanned files: 1
+Infected files: 1
+Data scanned: 68 B
+Data read: 68 B (ratio 1.00:1)
+Time: 0.175 sec (0 m 0 s)
+Start Date: 2026:12:25 13:39:24
+End Date:   2026:12:25 13:39:24
+clamscan exit=1
+{
+  "id": "20261225T133924Z",
+  "time": "2026-12-25T13:39:25.538550+00:00",
+  "reporter": "lab",
+  "host": "server",
+  "summary": "EICAR + file copies",
+  "severity": "medium",
+  "status": "open",
+  "owner": "analyst",
+  "path": "/tmp/lab3.EJ9Oc9ov"
+}
+SIMULATOR DONE
+    PID COMMAND         COMMAND
+    936 sleep           badproc_sim 600
+    937 nc              nc -l 127.0.0.1 4444
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      1          127.0.0.1:4444      0.0.0.0:*    users:(("nc",pid=937,fd=3))
+COMMAND PID USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+nc      937  lab    3u  IPv4  17576      0t0  TCP 127.0.0.1:4444 (LISTEN)
+    pid = 936
+   name = sleep
+cmdline = badproc_sim 600
+    pid = 937
+address = 127.0.0.1
+   port = 4444
+AIDE exit=1
+Start timestamp: 2026-12-25 13:39:39 +0000 (AIDE 0.18.3)
+AIDE found differences between database and filesystem!!
+
+Summary:
+  Total number of entries:	65
+  Added entries:		64
+  Removed entries:		0
+  Changed entries:		0
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+grep: /var/log/inotify_tmp.log: binary file matches

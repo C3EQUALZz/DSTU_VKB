@@ -21,8 +21,12 @@ case ${1:-help} in
         exec docker compose --profile three exec -T "$name" node "$@"
         ;;
     check) exec ./check.sh "${2:-two}" ;;
+    snapshot|snapshots|isolate|connect) exec docker compose exec -T server snapshot "$1" ;;
+    deploy)
+        COPYFILE_DISABLE=1 tar --format ustar -cf - -C practice . |
+            docker compose exec -T server node 'mkdir -p ~/practice && tar -xf - -C ~/practice' ;;
     status) exec docker compose --profile three ps -a ;;
     stop) exec docker compose --profile three stop ;;
     logs) exec docker compose --profile three logs --tail 60 "${2:-server}" ;;
-    *) echo './lab start [three] | server | ws1 | admin | check [three] | status | logs [node] | stop' ;;
+    *) echo './lab start [three] | server | ws1 | admin | check [three] | status | logs [node] | stop | deploy | snapshot | snapshots | isolate | connect' ;;
 esac

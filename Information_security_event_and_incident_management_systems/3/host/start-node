@@ -13,6 +13,12 @@ if [[ ! -f client ]]; then
     ssh-keygen -q -t ed25519 -N '' -f client
 fi
 chown nobody:nogroup system.ext4
+if [[ ! -s changes.qcow2 ]]; then
+    qemu-img create -f qcow2 -F raw -b /disk/system.ext4 init.qcow2
+    mv init.qcow2 changes.qcow2
+fi
+chown nobody:nogroup changes.qcow2
+install -d -o nobody -g nogroup -m 700 /run/vm
 key=$(awk '{print $2}' client.pub)
 # The server's QEMU hub connects both workstations on the internal bridge.
 links=()
@@ -29,11 +35,11 @@ setpriv --reuid=nobody --regid=nogroup --clear-groups --no-new-privs \
     qemu-system-x86_64 -accel tcg -cpu max -m 2048 -smp 1 \
     -kernel /vm/vmlinuz -initrd /vm/initrd \
     -append "console=ttyS0 root=/dev/vda rw audit=1 net.ifnames=0 lab.id=$NODE_ID lab.key=$key panic=5" \
-    -drive file=/disk/system.ext4,format=raw,if=virtio \
+    -qmp unix:/run/vm/qmp,server=on,wait=off -drive file=/disk/changes.qcow2,format=qcow2,if=virtio \
     -netdev user,id=control,restrict=on,hostfwd=tcp:127.0.0.1:2222-:22 \
     -device virtio-net-pci,netdev=control,mac=52:54:00:aa:00:0$NODE_ID \
     -netdev hubport,id=lab,hubid=0 "${links[@]}" \
-    -device virtio-net-pci,netdev=lab,mac=52:54:00:bb:00:0$NODE_ID \
+    -device virtio-net-pci,id=labnic,netdev=lab,mac=52:54:00:bb:00:0$NODE_ID \
     -display none -monitor none -serial stdio -no-reboot &
 pid=$!
 stop() {

@@ -29,6 +29,20 @@ RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/
     rm -f /usr/sbin/policy-rc.d; \
     cp -a /tmp/kernel/lib/modules /lib/; depmod -a 6.1.177-1-generic
 
+FROM --platform=$ASTRA_PLATFORM debian:bookworm AS integrity
+RUN mkdir /debs && cd /debs && apt-get update && apt-get download aide
+
+FROM guest AS downloads
+COPY --from=integrity /debs /debs
+RUN set -eu; echo 'Acquire::Retries "4";' >/etc/apt/apt.conf.d/85retry; \
+    echo 'Acquire::https::Timeout "10";' >>/etc/apt/apt.conf.d/85retry; \
+    apt-get update -o APT::Update::Error-Mode=any; \
+    apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade; \
+    apt-get -y --download-only --no-install-recommends install /debs/aide*.deb netcat-openbsd wget; \
+    cp /var/cache/apt/archives/*.deb /debs/
+FROM scratch AS offline
+COPY --from=downloads /debs/ /
+
 FROM guest AS disk
 COPY guest/lab-node guest/lab-node.service guest/prepare /tmp/guest/
 RUN bash /tmp/guest/prepare
@@ -41,10 +55,22 @@ RUN set -e; apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=3 install 
     mkinitramfs -o /out/initrd 6.1.177-1-generic; \
     lsinitramfs /out/initrd | grep -E "parsec|virtio_blk"
 
+# Package the official offline scanner separately from the guest system libraries.
+FROM --platform=$ASTRA_PLATFORM clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd AS scanner
+RUN set -eu; mkdir -p /av; cp /usr/bin/clamscan /av/; \
+    ldd /usr/bin/clamscan | awk '/=>/ {print $3}' | sort -u | xargs -I{} cp -L {} /av/; \
+    test -s /av/ld-musl-x86_64.so.1; test -s /var/lib/clamav/main.cvd
+
 FROM debian:bookworm
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-      qemu-system-x86 e2fsprogs openssh-client && rm -rf /var/lib/apt/lists/*
+      qemu-system-x86 qemu-utils python3-minimal e2fsprogs openssh-client && rm -rf /var/lib/apt/lists/*
 COPY --from=disk /fs/ /vm/root/
 COPY --from=ram /out/ /vm/
+COPY --from=scanner /av/ /vm/root/opt/clamav/
+COPY --from=scanner /var/lib/clamav/ /vm/root/var/lib/clamav/
+COPY --chmod=755 guest/clamscan /vm/root/usr/local/bin/clamscan
+COPY --from=scanner /etc/clamav/certs/ /vm/root/etc/clamav/certs/
+# The minimal Python distribution lacks the pure-Python json module used by QMP.
+COPY --from=disk /fs/usr/lib/python3.11/json/ /usr/lib/python3.11/json/
 COPY --chmod=755 host/ /usr/local/bin/
 ENTRYPOINT ["/usr/local/bin/start-node"]

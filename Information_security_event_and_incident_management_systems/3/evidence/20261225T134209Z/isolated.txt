@@ -1,0 +1,2 @@
+Fri Dec 25 13:43:37 UTC 2026
+eth1             DOWN           52:54:00:bb:00:01 <NO-CARRIER,BROADCAST,MULTICAST,UP> 

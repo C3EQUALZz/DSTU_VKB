@@ -1,0 +1,58 @@
+Start timestamp: 2026-12-25 13:47:31 +0000 (AIDE 0.18.3)
+AIDE found NO differences between database and filesystem. Looks okay!!
+
+Number of entries:	1
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/home/lab/practice/base.db
+ MD5       : 6LyqbxQSk+20iBU7G6LZuA==
+ SHA1      : iZhnA2H5TbGV6mPVDltGUnt6R80=
+ SHA256    : gq3GbYGWErfuMAGhQYNkgWTPQzMsUrp6
+             eTEt+0Hzz6w=
+ SHA512    : /yb0pDG+zzp2WRHSZ/aWBVco5Xmw9iEG
+             GM0n3TAQ6Qu4Qlq0sscWGGu7QVSw96Sg
+             Vc/xBqRNYviZoJ718cLCHA==
+ RMD160    : AtZjBjbt8pP7nx/LvFaQ92NTLPk=
+ TIGER     : 29EpEYxARTseikBDyOUAQ22/hIbNlr2y
+ CRC32     : Yk0J1w==
+ CRC32B    : fYH5XQ==
+ HAVAL     : weSM1hVMztJ5+wTHsC9L0fNfm63c2cW8
+             0g94Edmv7jA=
+ WHIRLPOOL : mvyaC7W/qvvT7hG/zIiL2u90mnnjMfnQ
+             1VQPgCnLQWxTKl6KugE0xi9ekyBy9Bvx
+             HbIND3lOB8dt06B37h2/AQ==
+ GOST      : x2qPGk9MJ3qhqZhDzLvs2bfG/hh7okbk
+             JZtxydL0KOk=
+
+
+End timestamp: 2026-12-25 13:47:31 +0000 (run time: 0m 0s)
+30
+Removed /tmp/lab3.vZE2ITS4
+eth1 UP
+active
+active
+active
+PING 10.10.0.2 (10.10.0.2) 56(84) bytes of data.
+64 bytes from 10.10.0.2: icmp_seq=1 ttl=64 time=5.89 ms
+64 bytes from 10.10.0.2: icmp_seq=2 ttl=64 time=2.18 ms
+
+--- 10.10.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1006ms
+rtt min/avg/max/mdev = 2.184/4.034/5.885/1.850 ms
+{
+  "id": "20261225T134209Z",
+  "time": "2026-12-25T13:42:10.034380+00:00",
+  "reporter": "lab",
+  "host": "server",
+  "summary": "EICAR + file copies",
+  "severity": "medium",
+  "status": "closed",
+  "owner": "incident manager",
+  "path": "/tmp/lab3.vZE2ITS4",
+  "closed": "2026-12-25T13:47:37.701817+00:00",
+  "outcome": "Drill. 30 copies verified. Network restored."
+}
+27 SHA256SUMS

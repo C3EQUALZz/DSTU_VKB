@@ -1,0 +1,11 @@
+10.0.2.0/24 dev eth0 proto kernel scope link src 10.0.2.15 
+10.10.0.0/24 dev eth1 proto kernel scope link src 10.10.0.1 
+192.168.56.0/24 dev eth1 proto kernel scope link src 192.168.56.10 
+E: 'apt-get upgrade' is disabled because it can leave system in a broken state.
+   It is advised to use 'apt-get dist-upgrade' instead.
+   If you still want to use 'apt-get upgrade' despite of this warning,
+   use '--enable-upgrade' option or enable 'APT::Get::EnableUpgrade' configuration setting
+notifywait absent
+/usr/bin/inotifywait
+EICAR with double quotes, length:
+60

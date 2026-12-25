@@ -1,0 +1,153 @@
+ Image dstu-astra-lab:lab3 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 656B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 4.01kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd
+#4 DONE 0.1s
+
+#5 [internal] load metadata for docker.io/library/debian:bookworm
+#5 DONE 0.1s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 74B done
+#6 DONE 0.0s
+
+#7 [packages 1/2] FROM registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#7 resolve registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a 0.0s done
+#7 DONE 0.0s
+
+#8 [scanner 1/2] FROM docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd
+#8 resolve docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd 0.0s done
+#8 DONE 0.0s
+
+#9 [internal] load build context
+#9 transferring context: 6.46kB done
+#9 DONE 0.0s
+
+#10 [stage-5  1/10] FROM docker.io/library/debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6
+#10 resolve docker.io/library/debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6 0.0s done
+#10 DONE 0.0s
+
+#11 [stage-5  4/10] COPY --from=ram /out/ /vm/
+#11 CACHED
+
+#12 [stage-5  5/10] COPY --from=scanner /av/ /vm/root/opt/clamav/
+#12 CACHED
+
+#13 [disk 1/2] COPY guest/lab-node guest/lab-node.service guest/prepare /tmp/guest/
+#13 CACHED
+
+#14 [disk 2/2] RUN bash /tmp/guest/prepare
+#14 CACHED
+
+#15 [stage-5  8/10] COPY --from=scanner /etc/clamav/certs/ /vm/root/etc/clamav/certs/
+#15 CACHED
+
+#16 [stage-5  2/10] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends       qemu-system-x86 qemu-utils python3-minimal e2fsprogs openssh-client && rm -rf /var/lib/apt/lists/*
+#16 CACHED
+
+#17 [ram 1/1] RUN set -e; apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=3 install -y --no-install-recommends     initramfs-tools linux-astra-modules-6.1.177-1-generic gzip;     echo "MODULES=list" > /etc/initramfs-tools/conf.d/guest;     printf 'virtio_blk\nvirtio_net\nparsec\n' >>/etc/initramfs-tools/modules;     mkinitramfs -o /out/initrd 6.1.177-1-generic;     lsinitramfs /out/initrd | grep -E "parsec|virtio_blk"
+#17 CACHED
+
+#18 [packages 2/2] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends       auditd rsyslog bsdutils && rm -rf /var/lib/apt/lists/*
+#18 CACHED
+
+#19 [guest 2/4] RUN set -eux;     ls /tmp/kernel/boot; grep -E '^CONFIG_(VIRTIO_(PCI|BLK|NET)|EXT4_FS|E1000|DEVTMPFS|AUDIT|SCSI_VIRTIO|VIRTIO|ATA_PIIX|SERIAL_8250_CONSOLE)=' /tmp/kernel/boot/config-*;     apt-cache policy systemd-sysv audispd-plugins inotify-tools cockpit cockpit-ws suricata clamav osquery filebeat python3-pandas python3-matplotlib astra-safepolicy;     cat /etc/apt/sources.list; ls -l /etc/systemd/system || true
+#19 CACHED
+
+#20 [stage-5  9/10] COPY --from=disk /fs/usr/lib/python3.11/json/ /usr/lib/python3.11/json/
+#20 CACHED
+
+#21 [guest 3/4] RUN set -e; printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=12 -o Acquire::Retries=4 install -y --no-install-recommends     systemd-sysv udev kmod openssh-server sudo iproute2 iputils-ping net-tools procps     audispd-plugins inotify-tools lsof git tmux python3 python3-venv python3-pip     e2fsprogs less nano curl ca-certificates;     rm -f /usr/sbin/policy-rc.d /etc/ssh/ssh_host_*;     ls /tmp/kernel/lib/modules; cat /etc/ssh/sshd_config | grep -v '^#'
+#21 CACHED
+
+#22 [stage-5  3/10] COPY --from=disk /fs/ /vm/root/
+#22 CACHED
+
+#23 [guest 4/4] RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/boot/config-*;     find /tmp/kernel/lib -name 'virtio_blk*';     printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=4 install -y --no-install-recommends     cockpit-ws cockpit-system python3-pandas python3-matplotlib suricata tcpdump filebeat;     rm -f /usr/sbin/policy-rc.d;     cp -a /tmp/kernel/lib/modules /lib/; depmod -a 6.1.177-1-generic
+#23 CACHED
+
+#24 [stage-5  6/10] COPY --from=scanner /var/lib/clamav/ /vm/root/var/lib/clamav/
+#24 CACHED
+
+#25 [stage-5  7/10] COPY --chmod=755 guest/clamscan /vm/root/usr/local/bin/clamscan
+#25 CACHED
+
+#26 [guest 1/4] RUN set -eu; apt-get update;     DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends busybox-static cpio;     cd /tmp; apt-get download linux-image-6.1.177-1-generic;     dpkg-deb -x linux-image-*.deb /tmp/kernel;     mkdir /out; cp /tmp/kernel/boot/vmlinuz-* /out/vmlinuz
+#26 CACHED
+
+#27 [scanner 2/2] RUN set -eu; mkdir -p /av; cp /usr/bin/clamscan /av/;     ldd /usr/bin/clamscan | awk '/=>/ {print $3}' | sort -u | xargs -I{} cp -L {} /av/;     test -s /av/ld-musl-x86_64.so.1; test -s /var/lib/clamav/main.cvd
+#27 CACHED
+
+#28 [stage-5 10/10] COPY --chmod=755 host/ /usr/local/bin/
+#28 CACHED
+
+#29 exporting to image
+#29 exporting layers done
+#29 exporting manifest sha256:f359d38da41f8184250042603a23acc5f1868c4023deb5402dccb002ee240bd8 done
+#29 exporting config sha256:640fd7bf2745e0546060e9ecba7c32f87dc477fdfe2a3eb5712a1d1e7f5fcf82 done
+#29 exporting attestation manifest sha256:3ade5dcdbd3ee718898ecdbae37660ee1aee91e08d54b0524b83fe61ace72ad6 done
+#29 exporting manifest list sha256:372b9a79efe966e4ddd760d5f02fae7f6ee61067c08dbebeafd3a9e26f748a86
+#29 exporting manifest list sha256:372b9a79efe966e4ddd760d5f02fae7f6ee61067c08dbebeafd3a9e26f748a86 done
+#29 naming to docker.io/library/dstu-astra-lab:lab3 done
+#29 unpacking to docker.io/library/dstu-astra-lab:lab3 done
+#29 DONE 0.1s
+
+#30 resolving provenance for metadata file
+#30 DONE 0.0s
+ Image dstu-astra-lab:lab3 Built 
+ Volume dstu-astra-3_ws1 Creating 
+ Volume dstu-astra-3_server Creating 
+ Network dstu-astra-3_default Creating 
+ Volume dstu-astra-3_ws1 Created 
+ Volume dstu-astra-3_server Created 
+ Network dstu-astra-3_default Created 
+ Container dstu-astra-3-ws1-1 Creating 
+ Container dstu-astra-3-server-1 Creating 
+ Container dstu-astra-3-server-1 Created 
+ Container dstu-astra-3-ws1-1 Created 
+ Container dstu-astra-3-ws1-1 Starting 
+ Container dstu-astra-3-server-1 Starting 
+ Container dstu-astra-3-ws1-1 Started 
+ Container dstu-astra-3-server-1 Started 
+ Container dstu-astra-3-server-1 Waiting 
+ Container dstu-astra-3-ws1-1 Waiting 
+ Container dstu-astra-3-ws1-1 Healthy 
+ Container dstu-astra-3-server-1 Healthy 
+== server ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / server
+eth1             UP             10.10.0.1/24 192.168.56.10/24 
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.3G   37G   6% /
+type=PATH msg=audit(1798199500.494:99): item=1 name="/tmp/labcheck.z8Jqwg"
+PASS systemd / auditd / journald / rsyslog / ssh
+== ws1 ==
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / ws1
+eth1             UP             10.10.0.2/24 192.168.56.11/24 
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.3G   37G   6% /
+type=PATH msg=audit(1798199505.022:99): item=1 name="/tmp/labcheck.7rK5JF"
+PASS systemd / auditd / journald / rsyslog / ssh
+PING 10.10.0.2 (10.10.0.2) 56(84) bytes of data.
+64 bytes from 10.10.0.2: icmp_seq=1 ttl=64 time=13.7 ms
+64 bytes from 10.10.0.2: icmp_seq=2 ttl=64 time=0.972 ms
+
+--- 10.10.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1007ms
+rtt min/avg/max/mdev = 0.972/7.356/13.741/6.384 ms
+PING 10.10.0.1 (10.10.0.1) 56(84) bytes of data.
+64 bytes from 10.10.0.1: icmp_seq=1 ttl=64 time=2.32 ms
+64 bytes from 10.10.0.1: icmp_seq=2 ttl=64 time=1.54 ms
+
+--- 10.10.0.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1005ms
+rtt min/avg/max/mdev = 1.543/1.929/2.316/0.386 ms
+PASS network

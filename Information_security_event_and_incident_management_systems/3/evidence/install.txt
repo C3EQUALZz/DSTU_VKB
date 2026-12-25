@@ -1,0 +1,97 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  figlet
+Recommended packages:
+  aide-common
+The following NEW packages will be installed:
+  aide libmhash2 netcat-openbsd osquery wget
+0 upgraded, 5 newly installed, 0 to remove and 0 not upgraded.
+Need to get 1087 kB/31.1 MB of archives.
+After this operation, 91.9 MB of additional disk space will be used.
+Get:1 /home/lab/packages/aide_0.18.3-1+deb12u5_amd64.deb aide amd64 0.18.3-1+deb12u5 [134 kB]
+Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1
+Ign:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 wget amd64 1.21.3-1.astra3
+Ign:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libmhash2 amd64 0.9.9.9-9+b1
+Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1
+Ign:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 wget amd64 1.21.3-1.astra3
+Ign:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libmhash2 amd64 0.9.9.9-9+b1
+Get:5 /home/lab/packages/osquery_5.24.1-1.linux_amd64.deb osquery amd64 5.24.1-1.linux [29.9 MB]
+Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1
+Ign:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 wget amd64 1.21.3-1.astra3
+Ign:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libmhash2 amd64 0.9.9.9-9+b1
+Ign:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1
+Ign:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 wget amd64 1.21.3-1.astra3
+Get:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1 [42.0 kB]
+Ign:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libmhash2 amd64 0.9.9.9-9+b1
+Get:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 wget amd64 1.21.3-1.astra3 [953 kB]
+Get:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libmhash2 amd64 0.9.9.9-9+b1 [92.3 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Selecting previously unselected package netcat-openbsd.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48054 files and directories currently installed.)
+Preparing to unpack .../netcat-openbsd_1.219-1+b1_amd64.deb ...
+Unpacking netcat-openbsd (1.219-1+b1) ...
+Selecting previously unselected package wget.
+Preparing to unpack .../wget_1.21.3-1.astra3_amd64.deb ...
+Unpacking wget (1.21.3-1.astra3) ...
+Selecting previously unselected package libmhash2:amd64.
+Preparing to unpack .../libmhash2_0.9.9.9-9+b1_amd64.deb ...
+Unpacking libmhash2:amd64 (0.9.9.9-9+b1) ...
+Selecting previously unselected package aide.
+Preparing to unpack .../aide_0.18.3-1+deb12u5_amd64.deb ...
+Unpacking aide (0.18.3-1+deb12u5) ...
+Selecting previously unselected package osquery.
+Preparing to unpack .../osquery_5.24.1-1.linux_amd64.deb ...
+Unpacking osquery (5.24.1-1.linux) ...
+Setting up wget (1.21.3-1.astra3) ...
+Setting up osquery (5.24.1-1.linux) ...
+2622
+Setting up netcat-openbsd (1.219-1+b1) ...
+update-alternatives: using /bin/nc.openbsd to provide /bin/nc (nc) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/nc.1.gz because associated file /usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+update-alternatives: warning: skip creation of /usr/share/man/man1/netcat.1.gz because associated file /usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+Setting up libmhash2:amd64 (0.9.9.9-9+b1) ...
+Setting up aide (0.18.3-1+deb12u5) ...
+Processing triggers for libc-bin (2.36-9+deb12u7.astra14) ...
+aide	0.18.3-1+deb12u5
+netcat-openbsd	1.219-1+b1
+osquery	5.24.1-1.linux
+Synchronizing state of auditd.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable auditd
+No rules
+enabled 1
+failure 1
+pid 283
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 283
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 283
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+-w /tmp -p wa -k tmp_watch
+-w /home -p wa -k home_watch
+Dec 25 12:10:31 server lab3[3164]: Log check
+2026-12-25T12:10:31.173978+00:00 alse lab3: Log check
+Created symlink /etc/systemd/system/multi-user.target.wants/osqueryd.service → /lib/systemd/system/osqueryd.service.
+active
+active
+active

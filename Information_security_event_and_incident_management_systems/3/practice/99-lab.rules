@@ -1,0 +1,2 @@
+-w /tmp -p wa -k tmp_watch
+-w /home -p wa -k home_watch

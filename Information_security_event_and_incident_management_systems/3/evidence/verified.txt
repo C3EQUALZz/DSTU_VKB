@@ -1,0 +1,50 @@
+
+File Report
+===============================================
+# date time file syscall success exe auid event
+===============================================
+1. 12/25/26 11:50:53 UNIX 16 yes /usr/lib/systemd/systemd -1 11
+2. 12/25/26 11:50:59 system 0 unset ? -2 17
+Error opening config file (Permission denied)
+NOTE - using built-in logs: /var/log/audit/audit.log
+
+File Report
+===============================================
+# date time file syscall success exe auid event
+===============================================
+1. 12/25/26 13:42:04 /tmp/lab3.vZE2ITS4/ 257 yes /usr/bin/bash 1000 535
+2. 12/25/26 13:42:07 /tmp/lab3.vZE2ITS4/ 257 yes /usr/bin/touch 1000 548
+3. 12/25/26 13:42:07 /tmp/lab3.vZE2ITS4/ 263 yes /usr/bin/rm 1000 549
+4. 12/25/26 13:42:11 /tmp/lab3.vZE2ITS4/ 257 yes /usr/bin/bash -1 574
+5. 12/25/26 13:42:11 /tmp/lab3.vZE2ITS4/ 257 yes /usr/bin/bash -1 575
+6. 12/25/26 13:42:11 /tmp/lab3.vZE2ITS4/ 257 yes /usr/bin/bash -1 576
+7. 12/25/26 13:42:11 /tmp/lab3.vZE2ITS4/ 257 yes /usr/bin/bash -1 577
+    PID COMMAND         COMMAND
+   1687 sleep           badproc_sim 600
+   1688 nc              nc -l 127.0.0.1 4444
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      1          127.0.0.1:4444      0.0.0.0:*    users:(("nc",pid=1688,fd=3))
+COMMAND  PID USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+nc      1688  lab    3u  IPv4  21628      0t0  TCP 127.0.0.1:4444 (LISTEN)
+    pid = 1687
+   name = sleep
+cmdline = badproc_sim 600
+    pid = 1688
+address = 127.0.0.1
+   port = 4444
+AIDE exit=1
+Start timestamp: 2026-12-25 13:43:09 +0000 (AIDE 0.18.3)
+AIDE found differences between database and filesystem!!
+
+Summary:
+  Total number of entries:	65
+  Added entries:		64
+  Removed entries:		0
+  Changed entries:		0
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+Copies created: 30
+Error opening config file (Permission denied)
+NOTE - using built-in logs: /var/log/audit/audit.log

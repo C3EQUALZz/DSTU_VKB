@@ -1,0 +1,67 @@
+/tmp/lab3.16JmpYHQ
+Start timestamp: 2026-12-25 12:10:56 +0000 (AIDE 0.18.3)
+AIDE successfully initialized database.
+New AIDE database written to /home/lab/practice/new.db
+
+Number of entries:	1
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/home/lab/practice/new.db
+ MD5       : UPtp2nffBLnWYDOKPyyRTg==
+ SHA1      : QDwJ83jY1ksXXS7hERaDRvPU44U=
+ SHA256    : F/a/DAOEdQyb47dx5pqlUaCWBR5vrLvc
+             f85lz9jz6GM=
+ SHA512    : fz3qhVMdHTwg0JDXqJMyJLCseRZE2oIP
+             TVUDyPyO+49naNA6Si3Jlkqv9HMJiK1i
+             uf6hQvtXy9kWZQ0VWOZlKQ==
+ RMD160    : 9IPLRwfnYnKrODn/seL0YtmMj5c=
+ TIGER     : MGJ6QAWOAOSeTvWEYsXK15h/pAjof6/o
+ CRC32     : Pw5PEA==
+ CRC32B    : 4vn+Dw==
+ HAVAL     : bNeLq4V/LmBZl423th+EQ+eO964z5JWB
+             QkXZBnhbQP8=
+ WHIRLPOOL : v6OYb32AUhK5Nn9wMExK7I3/Of7lH2eb
+             Ldm6qB7KNTaDVbCvK6XGvUtxdv1QlIB/
+             zKDwxMt3mwkl73sAMObwBQ==
+ GOST      : XP8UkZvUeTloK4xy7yrRArt9xxYZDdZw
+             q/g7RuvtsUA=
+
+
+End timestamp: 2026-12-25 12:10:56 +0000 (run time: 0m 0s)
+Start timestamp: 2026-12-25 12:10:56 +0000 (AIDE 0.18.3)
+AIDE found NO differences between database and filesystem. Looks okay!!
+
+Number of entries:	1
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/home/lab/practice/base.db
+ MD5       : UPtp2nffBLnWYDOKPyyRTg==
+ SHA1      : QDwJ83jY1ksXXS7hERaDRvPU44U=
+ SHA256    : F/a/DAOEdQyb47dx5pqlUaCWBR5vrLvc
+             f85lz9jz6GM=
+ SHA512    : fz3qhVMdHTwg0JDXqJMyJLCseRZE2oIP
+             TVUDyPyO+49naNA6Si3Jlkqv9HMJiK1i
+             uf6hQvtXy9kWZQ0VWOZlKQ==
+ RMD160    : 9IPLRwfnYnKrODn/seL0YtmMj5c=
+ TIGER     : MGJ6QAWOAOSeTvWEYsXK15h/pAjof6/o
+ CRC32     : Pw5PEA==
+ CRC32B    : 4vn+Dw==
+ HAVAL     : bNeLq4V/LmBZl423th+EQ+eO964z5JWB
+             QkXZBnhbQP8=
+ WHIRLPOOL : v6OYb32AUhK5Nn9wMExK7I3/Of7lH2eb
+             Ldm6qB7KNTaDVbCvK6XGvUtxdv1QlIB/
+             zKDwxMt3mwkl73sAMObwBQ==
+ GOST      : XP8UkZvUeTloK4xy7yrRArt9xxYZDdZw
+             q/g7RuvtsUA=
+
+
+End timestamp: 2026-12-25 12:10:57 +0000 (run time: 0m 1s)
+Running as unit: lab3-watch.service
+2026-12-25 12:10:59 /tmp/lab3.16JmpYHQ/probe CREATE
+2026-12-25 12:10:59 /tmp/lab3.16JmpYHQ/probe DELETE

@@ -1,0 +1,2 @@
+https://pkg.osquery.io/deb/osquery.gpg.key HTTP 404
+https://pkg.osquery.io/deb/dists/deb/main/binary-amd64/Packages HTTP 404

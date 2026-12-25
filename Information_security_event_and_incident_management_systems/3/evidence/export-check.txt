@@ -1,0 +1,33 @@
+aide.conf: OK
+aide.txt: OK
+all.txt: OK
+base.db: OK
+clean.txt: OK
+files.txt: OK
+full.txt: OK
+hashes.txt: OK
+home.raw: OK
+inotify.txt: OK
+isolated.txt: OK
+lsof.txt: OK
+metadata.json: OK
+network.txt: OK
+open.json: OK
+port.txt: OK
+process.txt: OK
+ps.txt: OK
+run.log: OK
+scan.txt: OK
+scheduled.txt: OK
+services.txt: OK
+sim_file_1.txt: OK
+sim_file_1.txt.locked: OK
+ss.txt: OK
+timeline.jsonl: OK
+tmp.raw: OK
+== server ==
+FAIL lab_TqpZi8
+Astra Linux 1.8_x86-64 / 6.1.177-1-generic / server
+eth1             UP             10.10.0.1/24 192.168.56.10/24 
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.4G   37G   7% /

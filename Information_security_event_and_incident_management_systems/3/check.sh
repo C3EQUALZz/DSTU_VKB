@@ -19,14 +19,14 @@ df -h /
 for unit in auditd rsyslog ssh systemd-journald lab-node; do
     systemctl is-active --quiet "$unit" || { systemctl status "$unit"; exit 1; }
 done
-file=$(mktemp /tmp/labcheck.XXXXXX)
+file=$(mktemp /var/tmp/labcheck.XXXXXX)
 key="lab_${file##*.}"
 auditctl -w "$file" -p wa -k "$key"
 trap 'auditctl -W "$file" -p wa -k "$key"; rm -f "$file"' EXIT
 echo "$key" >>"$file"
 logger -p auth.info -t lab-check "$key"
 for n in {1..10}; do
-    if grep -Fq "$key" /var/log/auth.log &&
+    if grep -aFq "$key" /var/log/auth.log &&
         journalctl -t lab-check -n 10 --no-pager | grep -Fq "$key" &&
         ausearch --input-logs -k "$key" -m SYSCALL --raw 2>/dev/null | grep -Fq "name=\"$file\""; then
         ausearch --input-logs -k "$key" -m SYSCALL --raw | grep -F "name=\"$file\"" | cut -d " " -f 1-4

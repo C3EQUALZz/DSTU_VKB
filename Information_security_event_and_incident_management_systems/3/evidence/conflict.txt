@@ -1,0 +1,20 @@
+type=PATH msg=audit(1798206489.760:1331): item=1 name="/tmp/labcheck.TqpZi8" inode=58698 dev=fc:00 mode=0100600 ouid=0 ogid=0 rdev=00:00 obj=0:0:0:0:0 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1798206489.816:1333): item=1 name="/tmp/labcheck.TqpZi8" inode=58698 dev=fc:00 mode=0100600 ouid=0 ogid=0 rdev=00:00 obj=0:0:0:0:0 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1798206503.284:1335): item=1 name="/tmp/labcheck.TqpZi8" inode=58698 dev=fc:00 mode=0100600 ouid=0 ogid=0 rdev=00:00 obj=0:0:0:0:0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+Dec 25 11:51:40 server lab-check[573]: lab_z8Jqwg
+-- Boot 167365806e7b4e1fa8292356d98e0a29 --
+Dec 25 13:48:09 server lab-check[3423]: lab_TqpZi8
+grep: /var/log/auth.log: binary file matches
+-w /tmp -p wa -k tmp_watch
+-w /home -p wa -k home_watch
+enabled 1
+failure 1
+pid 287
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+drwxrwxrwt 3 root root 4096 Dec 25 13:43 /var/tmp

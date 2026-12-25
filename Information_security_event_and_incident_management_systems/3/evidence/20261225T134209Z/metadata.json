@@ -1,0 +1,13 @@
+{
+  "id": "20261225T134209Z",
+  "time": "2026-12-25T13:42:10.034380+00:00",
+  "reporter": "lab",
+  "host": "server",
+  "summary": "EICAR + file copies",
+  "severity": "medium",
+  "status": "closed",
+  "owner": "incident manager",
+  "path": "/tmp/lab3.vZE2ITS4",
+  "closed": "2026-12-25T13:47:37.701817+00:00",
+  "outcome": "Drill. 30 copies verified. Network restored."
+}

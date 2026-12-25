@@ -1,0 +1,124 @@
+/var/folders/ts/16qkhqcd7cd24t25r73549h40000gn/T/tmp.HYUN3xV0uZ/osquery_5.24.1-1.linux_amd64.deb: OK
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 4.69kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/debian:bookworm
+#3 DONE 1.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 74B done
+#4 DONE 0.0s
+
+#5 [packages 1/2] FROM registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#5 resolve registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a done
+#5 DONE 0.0s
+
+#6 [guest 1/4] RUN set -eu; apt-get update;     DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends busybox-static cpio;     cd /tmp; apt-get download linux-image-6.1.177-1-generic;     dpkg-deb -x linux-image-*.deb /tmp/kernel;     mkdir /out; cp /tmp/kernel/boot/vmlinuz-* /out/vmlinuz
+#6 CACHED
+
+#7 [guest 2/4] RUN set -eux;     ls /tmp/kernel/boot; grep -E '^CONFIG_(VIRTIO_(PCI|BLK|NET)|EXT4_FS|E1000|DEVTMPFS|AUDIT|SCSI_VIRTIO|VIRTIO|ATA_PIIX|SERIAL_8250_CONSOLE)=' /tmp/kernel/boot/config-*;     apt-cache policy systemd-sysv audispd-plugins inotify-tools cockpit cockpit-ws suricata clamav osquery filebeat python3-pandas python3-matplotlib astra-safepolicy;     cat /etc/apt/sources.list; ls -l /etc/systemd/system || true
+#7 CACHED
+
+#8 [guest 3/4] RUN set -e; printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=12 -o Acquire::Retries=4 install -y --no-install-recommends     systemd-sysv udev kmod openssh-server sudo iproute2 iputils-ping net-tools procps     audispd-plugins inotify-tools lsof git tmux python3 python3-venv python3-pip     e2fsprogs less nano curl ca-certificates;     rm -f /usr/sbin/policy-rc.d /etc/ssh/ssh_host_*;     ls /tmp/kernel/lib/modules; cat /etc/ssh/sshd_config | grep -v '^#'
+#8 CACHED
+
+#9 [packages 2/2] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends       auditd rsyslog bsdutils && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [guest 4/4] RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/boot/config-*;     find /tmp/kernel/lib -name 'virtio_blk*';     printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=4 install -y --no-install-recommends     cockpit-ws cockpit-system python3-pandas python3-matplotlib suricata tcpdump filebeat;     rm -f /usr/sbin/policy-rc.d;     cp -a /tmp/kernel/lib/modules /lib/; depmod -a 6.1.177-1-generic
+#10 CACHED
+
+#11 [integrity 1/2] FROM docker.io/library/debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6
+#11 resolve docker.io/library/debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6 done
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 0B / 48.53MB 0.2s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 4.19MB / 48.53MB 1.5s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 7.34MB / 48.53MB 1.8s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 11.53MB / 48.53MB 2.3s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 16.78MB / 48.53MB 2.9s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 20.97MB / 48.53MB 3.3s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 24.12MB / 48.53MB 3.6s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 28.31MB / 48.53MB 3.9s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 33.55MB / 48.53MB 4.5s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 37.75MB / 48.53MB 5.0s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 41.94MB / 48.53MB 5.3s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 46.14MB / 48.53MB 5.9s
+#11 sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 48.53MB / 48.53MB 6.1s done
+#11 extracting sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033
+#11 extracting sha256:7a0f09ed50fc45b7720dfd8e71b473402e44de0efabdc9f035e153a488a19033 0.7s done
+#11 DONE 6.8s
+
+#12 [integrity 2/2] RUN mkdir /debs && cd /debs && apt-get update && apt-get download aide
+#12 0.567 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#12 0.894 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#12 0.986 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#12 1.339 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#12 2.462 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#12 2.463 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [388 kB]
+#12 3.221 Fetched 9427 kB in 3s (3150 kB/s)
+#12 3.221 Reading package lists...
+#12 4.548 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 aide amd64 0.18.3-1+deb12u5 [134 kB]
+#12 4.790 Fetched 134 kB in 1s (252 kB/s)
+#12 4.790 W: Download is performed unsandboxed as root as file '/debs/aide_0.18.3-1+deb12u5_amd64.deb' couldn't be accessed by user '_apt'. - pkgAcquire::Run (13: Permission denied)
+#12 DONE 5.0s
+
+#13 [downloads 1/2] COPY --from=integrity /debs /debs
+#13 DONE 0.0s
+
+#14 [downloads 2/2] RUN set -eu; echo 'Acquire::Retries "4";' >/etc/apt/apt.conf.d/85retry;     echo 'Acquire::https::Timeout "10";' >>/etc/apt/apt.conf.d/85retry;     apt-get update -o APT::Update::Error-Mode=any;     apt-get -y --download-only --no-install-recommends --no-remove dist-upgrade;     apt-get -y --download-only --no-install-recommends install /debs/aide*.deb netcat-openbsd wget;     cp /var/cache/apt/archives/*.deb /debs/
+#14 0.884 Hit:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64 InRelease
+#14 1.004 Hit:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64 InRelease
+#14 2.242 Reading package lists...
+#14 2.552 Reading package lists...
+#14 2.778 Building dependency tree...
+#14 2.809 Reading state information...
+#14 2.821 Calculating upgrade...
+#14 2.875 0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+#14 2.931 Reading package lists...
+#14 3.153 Building dependency tree...
+#14 3.184 Reading state information...
+#14 3.229 The following additional packages will be installed:
+#14 3.229   libmhash2
+#14 3.229 Suggested packages:
+#14 3.229   figlet
+#14 3.229 Recommended packages:
+#14 3.229   aide-common
+#14 3.278 The following NEW packages will be installed:
+#14 3.278   aide libmhash2 netcat-openbsd wget
+#14 3.333 0 upgraded, 4 newly installed, 0 to remove and 0 not upgraded.
+#14 3.333 Need to get 1087 kB/1221 kB of archives.
+#14 3.333 After this operation, 4240 kB of additional disk space will be used.
+#14 3.333 Get:1 /debs/aide_0.18.3-1+deb12u5_amd64.deb aide amd64 0.18.3-1+deb12u5 [134 kB]
+#14 4.567 Get:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1 [42.0 kB]
+#14 4.794 Get:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 wget amd64 1.21.3-1.astra3 [953 kB]
+#14 5.067 Get:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libmhash2 amd64 0.9.9.9-9+b1 [92.3 kB]
+#14 5.077 Fetched 1087 kB in 2s (606 kB/s)
+#14 5.077 Download complete and in download only mode
+#14 DONE 5.1s
+
+#15 [offline 1/1] COPY --from=downloads /debs/ /
+#15 DONE 0.0s
+
+#16 exporting to client directory
+#16 copying files 1.22MB 0.0s done
+#16 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/tjk2ikr8iz1kttxsac1cpd2e7
+total 61840
+-rw-r--r--@ 1 arti  staff   131K Oct 23 01:52 aide_0.18.3-1+deb12u5_amd64.deb
+-rw-r--r--@ 1 arti  staff    90K Dec 25 15:05 libmhash2_0.9.9.9-9+b1_amd64.deb
+-rw-r--r--@ 1 arti  staff    41K Dec 25 15:05 netcat-openbsd_1.219-1+b1_amd64.deb
+-rw-r--r--@ 1 arti  staff    28M Dec 25 15:05 osquery_5.24.1-1.linux_amd64.deb
+-rw-r--r--@ 1 arti  staff   930K Dec 25 15:05 wget_1.21.3-1.astra3_amd64.deb
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+Local cache /var/folders/ts/16qkhqcd7cd24t25r73549h40000gn/T/tmp.HYUN3xV0uZ
