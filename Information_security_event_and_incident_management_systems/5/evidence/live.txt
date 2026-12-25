@@ -1,0 +1,15 @@
+● maxpatrol-siem.service - MaxPatrol SIEM (Lab Service)
+     Loaded: loaded (/etc/systemd/system/maxpatrol-siem.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-25 14:45:06 UTC; 1min 18s ago
+   Main PID: 496 (siem-server)
+      Tasks: 1 (limit: 2327)
+     Memory: 13.2M
+        CPU: 432ms
+     CGroup: /system.slice/maxpatrol-siem.service
+             └─496 /usr/bin/python3 /opt/maxpatrol/bin/siem-server
+
+Dec 25 14:45:06 server systemd[1]: Started maxpatrol-siem.service - MaxPatrol SIEM (Lab Service).
+2026-12-25T14:45:15+00:00 192.168.10.12 <13>Dec 25 14:45:15 agent-2 root: REBOOT CHECK from agent-2
+2026-12-25T14:45:46+00:00 127.0.0.1 <13>1 2026-12-25T14:45:46.819692+00:00 server root - - [timeQuality tzKnown="1" isSynced="0"] SIEM TEST MESSAGE: local event OK
+2026-12-25T14:45:47+00:00 192.168.10.11 <13>Dec 25 14:45:47 agent-1 root: SIEM TEST MESSAGE from agent-1
+2026-12-25T14:45:48+00:00 192.168.10.12 <13>Dec 25 14:45:48 agent-2 root: SIEM TEST MESSAGE from agent-2

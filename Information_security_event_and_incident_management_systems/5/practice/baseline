@@ -1,0 +1,21 @@
+#!/bin/bash
+set -eu
+cd /opt/maxpatrol
+cmp bin/siem-server /opt/lab5/siem-server.nc
+systemctl status --no-pager -l maxpatrol-siem
+ip netns exec siem-srv ss -ulnp 'sport = :514'
+ip netns exec agent-1 logger -u /run/siem-agent-1/log "SIEM TEST MESSAGE from agent-1"
+sleep 2
+ip netns exec siem-srv ss -uanp 'sport = :514'
+ip netns exec agent-2 logger -u /run/siem-agent-2/log "SIEM TEST MESSAGE from agent-2"
+ip netns exec siem-srv logger -n 127.0.0.1 -P 514 "SIEM TEST MESSAGE: local event OK"
+sleep 2
+tail -n 2 data/agent-1.log data/agent-2.log logs/siem.log
+echo
+systemctl stop maxpatrol-siem
+cp logs/siem.log data/baseline.txt
+printf '\n' >> logs/siem.log
+install -m 755 /opt/lab5/siem-server bin/
+systemctl start maxpatrol-siem
+sleep 2
+ip netns exec siem-srv ss -ulnp 'sport = :514'

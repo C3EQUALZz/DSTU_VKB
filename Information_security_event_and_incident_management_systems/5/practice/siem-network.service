@@ -1,0 +1,11 @@
+[Unit]
+Description=Lab 5 network namespaces
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/maxpatrol/bin/network
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

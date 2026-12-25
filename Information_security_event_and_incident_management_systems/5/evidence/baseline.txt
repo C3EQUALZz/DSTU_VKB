@@ -1,0 +1,28 @@
+● maxpatrol-siem.service - MaxPatrol SIEM (Lab Service)
+     Loaded: loaded (/etc/systemd/system/maxpatrol-siem.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-25 14:39:32 UTC; 2min 5s ago
+   Main PID: 1208 (siem-server)
+      Tasks: 2 (limit: 2327)
+     Memory: 620.0K
+        CPU: 109ms
+     CGroup: /system.slice/maxpatrol-siem.service
+             ├─1208 /bin/bash /opt/maxpatrol/bin/siem-server
+             └─1212 nc -lu 514
+
+Dec 25 14:39:32 server systemd[1]: Started maxpatrol-siem.service - MaxPatrol SIEM (Lab Service).
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+UNCONN 0      0            0.0.0.0:514       0.0.0.0:*    users:(("nc",pid=1212,fd=3))
+State Recv-Q Send-Q Local Address:Port  Peer Address:Port Process
+ESTAB 0      0      192.168.10.10:514  192.168.10.11:52178 users:(("nc",pid=1212,fd=3))
+==> data/agent-1.log <==
+2026-12-25T14:41:38.536176+00:00 agent-1 root: SIEM TEST MESSAGE from agent-1
+
+==> data/agent-2.log <==
+2026-12-25T14:41:40.763768+00:00 agent-2 root: SIEM TEST MESSAGE from agent-2
+
+==> logs/siem.log <==
+[Fri Dec 25 14:39:32 UTC 2026] MaxPatrol SIEM LAB started
+<13>Dec 25 14:41:38 agent-1 root: SIEM TEST MESSAGE from agent-1
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                               
+UNCONN 0      0          127.0.0.1:514       0.0.0.0:*    users:(("siem-server",pid=1516,fd=5))
+UNCONN 0      0      192.168.10.10:514       0.0.0.0:*    users:(("siem-server",pid=1516,fd=4))

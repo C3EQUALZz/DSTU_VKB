@@ -1,0 +1,4 @@
+2026-12-25T14:42:36+00:00 192.168.10.11 <13>Dec 25 14:42:36 agent-1 root: SIEM TEST MESSAGE from agent-1
+2026-12-25T14:42:36+00:00 192.168.10.12 <13>Dec 25 14:42:36 agent-2 root: SIEM TEST MESSAGE from agent-2
+2026-12-25T14:42:36+00:00 127.0.0.1 <13>1 2026-12-25T14:42:36.574429+00:00 server root - - [timeQuality tzKnown="1" isSynced="0"] SIEM TEST MESSAGE: local event OK
+2026-12-25T14:42:36+00:00 192.168.10.12 <13>Dec 25 14:42:36 agent-2 root: INCIDENT-1 virus activity (simulation) run=20261225T144231Z

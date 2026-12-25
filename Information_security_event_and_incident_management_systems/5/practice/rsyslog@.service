@@ -1,0 +1,15 @@
+[Unit]
+Description=Lab rsyslog in %i
+Requires=siem-network.service
+After=siem-network.service
+
+[Service]
+Type=simple
+NetworkNamespacePath=/run/netns/%i
+RuntimeDirectory=siem-%i
+ExecStart=/usr/sbin/rsyslogd -n -i /run/siem-%i/pid -f /etc/netns/%i/rsyslog.conf
+Restart=on-failure
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

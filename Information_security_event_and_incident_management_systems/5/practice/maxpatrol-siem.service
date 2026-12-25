@@ -1,0 +1,19 @@
+[Unit]
+Description=MaxPatrol SIEM (Lab Service)
+Requires=siem-network.service
+After=network.target siem-network.service
+
+[Service]
+Type=simple
+NetworkNamespacePath=/run/netns/siem-srv
+ExecStart=/opt/maxpatrol/bin/siem-server
+Restart=always
+User=root
+UMask=0027
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/maxpatrol/logs
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+
+[Install]
+WantedBy=multi-user.target

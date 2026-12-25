@@ -1,0 +1,24 @@
+netcat.deb: OK
+Selecting previously unselected package netcat-openbsd.
+(Reading database ... 48054 files and directories currently installed.)
+Preparing to unpack netcat.deb ...
+Unpacking netcat-openbsd (1.219-1+b1) ...
+Setting up netcat-openbsd (1.219-1+b1) ...
+update-alternatives: using /bin/nc.openbsd to provide /bin/nc (nc) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/nc.1.gz because associated file /usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+update-alternatives: warning: skip creation of /usr/share/man/man1/netcat.1.gz because associated file /usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+iproute2	6.1.0-3+b16
+netcat-openbsd	1.219-1+b1
+rsyslog	8.2302.0-1+deb12u1.astra1+ci2
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/netns/agent-1/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/netns/agent-2/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+Created symlink /etc/systemd/system/multi-user.target.wants/siem-network.service → /etc/systemd/system/siem-network.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/maxpatrol-siem.service → /etc/systemd/system/maxpatrol-siem.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/rsyslog@agent-1.service → /etc/systemd/system/rsyslog@.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/rsyslog@agent-2.service → /etc/systemd/system/rsyslog@.service.
+active
+active
+active
+active

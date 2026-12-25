@@ -1,0 +1,20 @@
+ebd56aa2-4854-4372-81f0-97e22033d0a9
+ Container dstu-astra-5-server-1 Stopping 
+ Container dstu-astra-5-server-1 Stopped 
+ Container dstu-astra-5-server-1 Starting 
+ Container dstu-astra-5-server-1 Started 
+ Container dstu-astra-5-server-1 Waiting 
+ Container dstu-astra-5-server-1 Healthy 
+67fb3519-ed02-4a72-81bb-7a95691ea4af
+agent-2 (id: 2)
+agent-1 (id: 1)
+siem-srv (id: 0)
+active
+active
+active
+active
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+UNCONN 0      0          127.0.0.1:514       0.0.0.0:*          
+UNCONN 0      0      192.168.10.10:514       0.0.0.0:*          
+2026-12-25T14:45:08+00:00 MaxPatrol-SIEM-LAB started
+2026-12-25T14:45:15+00:00 192.168.10.12 <13>Dec 25 14:45:15 agent-2 root: REBOOT CHECK from agent-2

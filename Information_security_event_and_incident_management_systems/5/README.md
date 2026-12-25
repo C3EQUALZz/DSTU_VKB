@@ -1,10 +1,69 @@
 # Работа № 5. Подготовка к работе с MaxPatrol SIEM
 
-[Условие в Word](<Лабораторная работа №5.docx>) · [Протокол запуска](evidence/check.txt)
+[Условие](<Лабораторная работа №5.docx>) · [Протокол опыта](evidence/20261225T144231Z/test.txt) · [Инцидент № 1](evidence/20261225T144231Z/incident_report.txt)
 
-Установлены rsyslog, Filebeat и компоненты Cockpit. Имитацию SIEM предстоит настроить.
+Работа выполнена на одной виртуальной машине Astra Linux внутри сервиса Docker Compose `server`. В ней созданы мост br0 и три сетевых пространства имён. Два экземпляра rsyslog передают сообщения на 192.168.10.10 по UDP/514. По методичке используется учебная имитация MaxPatrol SIEM. Штатного механизма корреляции продукта здесь нет.
 
-Открой Terminal в этой папке, запусти Docker Desktop и выполни `./lab start`. По умолчанию запускаются server и ws1. Если потребуется admin, используй `./lab start three`, `./lab check three` и `./lab admin`.
+## Проверить готовый результат
+
+Из папки с этим README выполните на Mac команду ниже. Нужен Python 3, дополнительных библиотек и Docker для проверки файлов не требуется.
+
+```sh
+python3 verify.py evidence/20261225T144231Z
+```
+
+Программа проверит десять сумм SHA-256, разберёт захват tcpdump, сопоставит четыре сообщения с журналами, проверит источник карточки, результаты ping, отказ доступа и метки перерыва в работе службы. Полный текст сеанса находится в test.txt. Проверка рассчитана на формат захвата данного стенда, классический pcap с заголовком Linux cooked v2.
+
+## Повторить все этапы в Docker Desktop
+
+На новом компьютере клонируйте репозиторий и перейдите в каталог работы.
+
+```sh
+git clone https://github.com/C3EQUALZz/DSTU_VKB.git
+cd DSTU_VKB/Information_security_event_and_incident_management_systems/5
+```
+
+Если репозиторий уже есть, обновите ветку `master` командой `git pull --ff-only` и откройте папку с этим README. Для нового опыта запустите Docker Desktop. Для первой сборки понадобится сеть.
+
+```sh
+docker compose build server
+docker compose up -d --no-build --wait --wait-timeout 320 server
+./deploy.sh siem-server.nc
+./lab server 'sudo bash -s' < practice/baseline
+./test.sh
+```
+
+Команда deploy.sh устанавливает файлы в изолированную гостевую ОС, включая службу запуска сети. Сценарий baseline проверяет исходный вариант с nc и сам переключает службу на приёмник Python. Для запуска сразу с исправленным приёмником замените строки с siem-server.nc и practice/baseline одной командой `./deploy.sh`. Исходный протокол с nc сохранён в evidence/baseline.txt. При повторениях журнал дополняется, и вывод tail может содержать записи более раннего опыта.
+
+Сценарий test.sh запускает тест на гостевой машине. При первом запуске он создаёт siem с учебным паролем из задания, добавляет пользователя в adm и блокирует его пароль. Для проверки чтения используется runuser. Тест останавливает maxpatrol-siem на несколько секунд, запускает снова и обновляет текущую карточку на машине. Результаты каждого теста сохраняются отдельно в `/opt/maxpatrol/data/<время UTC>` и выгружаются в `evidence/<время UTC>`. Для сверки подставьте в команду verify.py имя нового каталога из последней строки PASS. Не запускайте два теста одновременно.
+
+## Посмотреть работу в двух терминалах
+
+В первом окне выполните команду просмотра. Остановить её можно клавишами Ctrl+C.
+
+```sh
+./lab server 'sudo tail -n 0 -f /opt/maxpatrol/logs/siem.log'
+```
+
+Во втором окне выполните три команды из той же папки на Mac.
+
+```sh
+./lab server 'sudo ip netns exec agent-1 logger -u /run/siem-agent-1/log "SIEM TEST MESSAGE from agent-1"'
+./lab server 'sudo ip netns exec agent-2 logger -u /run/siem-agent-2/log "SIEM TEST MESSAGE from agent-2"'
+./lab server 'sudo ip netns exec siem-srv logger -n 127.0.0.1 -P 514 "SIEM TEST MESSAGE: local event OK"'
+```
+
+Проверьте адреса отправителей в первом окне. Ожидаются 192.168.10.11, 192.168.10.12 и 127.0.0.1. При ошибке проверьте `./lab server 'sudo systemctl status siem-network maxpatrol-siem rsyslog@agent-1 rsyslog@agent-2 --no-pager'`. Если timed out возник при загрузке, посмотрите `./lab logs server` и `./lab status`.
+
+Для остановки используйте `docker compose stop server`, для повторной загрузки — команду up из блока выше. После первого развёртывания службы стартуют автоматически. Протоколы перезагрузки и нового приёма доступны в evidence/reboot.txt и evidence/live.txt.
+
+## Происхождение пакета
+
+В practice/netcat.deb включён [netcat-openbsd 1.219-1+b1, amd64](https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository/pool/main/n/netcat-openbsd/netcat-openbsd_1.219-1+b1_amd64.deb) из репозитория Astra Linux 1.8.7. Перед установкой setup сверяет пакет с SHA-256 из локального индекса APT. Для данного файла значение равно `4c383f107111c7a67120361e0eaa6bdbd878a5c5191f1a81b8cc8f57b2189416`.
+
+## Дополнительные возможности базового стенда
+
+Команды `./lab start` и `./lab check` предназначены для общей проверки двух машин server и ws1, а с параметром three также запускают или проверяют admin. В лабораторной № 5 эти вспомогательные узлы не нужны. Дальше приведено описание базовой инфраструктуры. Файл evidence/check.txt относится к её прежней проверке.
 
 ## Что понадобится на Mac
 

@@ -1,0 +1,86 @@
+Run 20261225T144231Z
+1.8.7
+6.1.177-1-generic x86_64
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         40G  2.1G   37G   6% /
+active
+active
+active
+br0              UP             192.168.10.1/24 
+5: veth-srv-br@if6: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master br0 state forwarding priority 32 cost 2 
+7: veth-a1-br@if8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master br0 state forwarding priority 32 cost 2 
+9: veth-a2-br@if10: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master br0 state forwarding priority 32 cost 2 
+siem-srv
+lo               UNKNOWN        127.0.0.1/8 
+veth-srv@if5     UP             192.168.10.10/24 
+agent-1
+lo               UNKNOWN        127.0.0.1/8 
+veth-a1@if7      UP             192.168.10.11/24 
+agent-2
+lo               UNKNOWN        127.0.0.1/8 
+veth-a2@if9      UP             192.168.10.12/24 
+From agent-1
+PING 192.168.10.10 (192.168.10.10) 56(84) bytes of data.
+64 bytes from 192.168.10.10: icmp_seq=1 ttl=64 time=2.37 ms
+64 bytes from 192.168.10.10: icmp_seq=2 ttl=64 time=1.47 ms
+
+--- 192.168.10.10 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1008ms
+rtt min/avg/max/mdev = 1.467/1.916/2.365/0.449 ms
+From agent-2
+PING 192.168.10.10 (192.168.10.10) 56(84) bytes of data.
+64 bytes from 192.168.10.10: icmp_seq=1 ttl=64 time=0.292 ms
+64 bytes from 192.168.10.10: icmp_seq=2 ttl=64 time=1.15 ms
+
+--- 192.168.10.10 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1007ms
+rtt min/avg/max/mdev = 0.292/0.722/1.153/0.430 ms
+enabled
+enabled
+enabled
+active
+active
+active
+maxpatrol-siem / PID 1516 / siem-srv
+rsyslog@agent-1 / PID 1211 / agent-1
+rsyslog@agent-2 / PID 1213 / agent-2
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                               
+UNCONN 0      0          127.0.0.1:514       0.0.0.0:*    users:(("siem-server",pid=1516,fd=5))
+UNCONN 0      0      192.168.10.10:514       0.0.0.0:*    users:(("siem-server",pid=1516,fd=4))
+reading from file /opt/maxpatrol/data/20261225T144231Z/events.pcap, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144
+Warning: interface names might be incorrect
+2026-12-25 14:42:36.452339 ?     In  IP 192.168.10.11.52178 > 192.168.10.10.514: SYSLOG user.notice, length: 64
+2026-12-25 14:42:36.525093 ?     In  IP 192.168.10.12.42845 > 192.168.10.10.514: SYSLOG user.notice, length: 64
+2026-12-25 14:42:36.577025 lo    In  IP 127.0.0.1.38133 > 127.0.0.1.514: SYSLOG user.notice, length: 127
+2026-12-25 14:42:36.628831 ?     In  IP 192.168.10.12.42845 > 192.168.10.10.514: SYSLOG user.notice, length: 93
+2026-12-25T14:42:36+00:00 192.168.10.11 <13>Dec 25 14:42:36 agent-1 root: SIEM TEST MESSAGE from agent-1
+2026-12-25T14:42:36+00:00 192.168.10.12 <13>Dec 25 14:42:36 agent-2 root: SIEM TEST MESSAGE from agent-2
+2026-12-25T14:42:36+00:00 127.0.0.1 <13>1 2026-12-25T14:42:36.574429+00:00 server root - - [timeQuality tzKnown="1" isSynced="0"] SIEM TEST MESSAGE: local event OK
+2026-12-25T14:42:36+00:00 192.168.10.12 <13>Dec 25 14:42:36 agent-2 root: INCIDENT-1 virus activity (simulation) run=20261225T144231Z
+siem P 2026-12-25 0 99999 7 -1
+passwd: password changed.
+uid=1001(siem) gid=1001(siem) groups=1001(siem),4(adm)
+siem L 2026-12-25 0 99999 7 -1
+passwordauthentication no
+allowusers lab
+ИНЦИДЕНТ №1
+Источник: agent-2 (192.168.10.12)
+Тип: Вирусная активность (эмуляция)
+Дата: 25.12.2026 14:42:38 UTC
+Реакция: Событие зафиксировано и передано в MaxPatrol SIEM.
+Среда: учебная служба maxpatrol-siem, UDP/514
+Запуск: 20261225T144231Z
+Основание: 2026-12-25T14:42:36+00:00 192.168.10.12 <13>Dec 25 14:42:36 agent-2 root: INCIDENT-1 virus activity (simulation) run=20261225T144231Z
+640 root:adm /opt/maxpatrol/logs/siem.log
+640 root:adm reports/incident_report.txt
+cat: /opt/maxpatrol/logs/siem.log: Permission denied
+/opt/maxpatrol/logs/siem.log: siem read only, nobody denied
+cat: reports/incident_report.txt: Permission denied
+reports/incident_report.txt: siem read only, nobody denied
+Stopped: inactive
+2026-12-25T14:42:39.766385+00:00 agent-1 root: OFFLINE 20261225T144231Z
+2026-12-25T14:42:42.832798+00:00 agent-1 root: ONLINE 20261225T144231Z
+2026-12-25T14:42:36+00:00 192.168.10.12 <13>Dec 25 14:42:36 agent-2 root: INCIDENT-1 virus activity (simulation) run=20261225T144231Z
+2026-12-25T14:42:42+00:00 192.168.10.11 <13>Dec 25 14:42:42 agent-1 root: ONLINE 20261225T144231Z
+PASS offline: 1 local, 0 central. Online: 1 local, 1 central.
+PASS 20261225T144231Z

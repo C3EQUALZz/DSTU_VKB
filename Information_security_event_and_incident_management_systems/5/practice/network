@@ -1,0 +1,30 @@
+#!/bin/bash
+set -eu
+if ! ip link show br0 >/dev/null 2>&1; then
+    ip link add br0 type bridge
+fi
+ip addr replace 192.168.10.1/24 dev br0
+ip link set br0 up
+ip -br -4 addr show br0
+for ns in siem-srv agent-1 agent-2; do
+    test -e "/run/netns/$ns" || ip netns add "$ns"
+    ip -n "$ns" link set lo up
+done
+ip netns list
+pair() {
+    local ns=$1 dev=$2 addr=$3
+    if ! ip -n "$ns" link show "$dev" >/dev/null 2>&1; then
+        ip link add "$dev" type veth peer name "$dev-br"
+        ip link set "$dev-br" master br0
+        ip link set "$dev" netns "$ns"
+    fi
+    ip link set "$dev-br" up
+    ip -n "$ns" addr replace "192.168.10.$addr/24" dev "$dev"
+    ip -n "$ns" link set "$dev" up
+    echo "$ns"
+    ip -n "$ns" -br -4 addr
+}
+pair siem-srv veth-srv 10
+pair agent-1 veth-a1 11
+pair agent-2 veth-a2 12
+ip -br link show master br0

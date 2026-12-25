@@ -1,0 +1,3 @@
+2026-12-25T14:41:40.763768+00:00 agent-2 root: SIEM TEST MESSAGE from agent-2
+2026-12-25T14:42:36.521433+00:00 agent-2 root: SIEM TEST MESSAGE from agent-2
+2026-12-25T14:42:36.628303+00:00 agent-2 root: INCIDENT-1 virus activity (simulation) run=20261225T144231Z

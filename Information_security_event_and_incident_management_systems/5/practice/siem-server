@@ -1,0 +1,26 @@
+#!/usr/bin/python3
+import configparser
+import socket
+import selectors
+from datetime import datetime, timezone
+
+cfg = configparser.ConfigParser()
+cfg.read('/opt/maxpatrol/conf/siem.conf')
+mux = selectors.DefaultSelector()
+for ip in (cfg['server']['listen_ip'], '127.0.0.1'):
+    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    sock.bind((ip, cfg.getint('server', 'port')))
+    mux.register(sock, selectors.EVENT_READ)
+
+def record(message):
+    stamp = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    with open(cfg['log']['path'], 'a', encoding='utf8') as log:
+        print(stamp, message, file=log)
+
+record(cfg['server']['name'] + ' started')
+while True:
+    for key, mask in mux.select():
+        data, peer = key.fileobj.recvfrom(65535)
+        msg = data.decode('utf8', 'replace').rstrip()
+        msg = msg.replace('\r', r'\r').replace('\n', r'\n')
+        record(f'{peer[0]} {msg}')

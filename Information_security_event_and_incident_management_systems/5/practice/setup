@@ -1,0 +1,32 @@
+#!/bin/bash
+set -euo pipefail
+cd /opt/lab5
+base=/opt/maxpatrol
+if ! command -v nc >/dev/null; then
+    expected=$(apt-cache show netcat-openbsd | awk '/^SHA256:/ {print $2}')
+    echo "$expected  netcat.deb" | sha256sum -c -
+    dpkg -i netcat.deb
+fi
+dpkg-query -W netcat-openbsd rsyslog iproute2
+mkdir -p "$base"/{bin,conf,logs,data,modules,reports}
+install -d -m 0750 -g adm "$base"/{logs,reports}
+install -d -m 0750 "$base"/data
+touch "$base"/logs/siem.log
+chown root:adm "$base"/logs/siem.log
+chmod 0640 "$base"/logs/siem.log
+install -m 0644 siem.conf "$base/conf/"
+install -m 0755 network "$base/bin/"
+install -m 0755 "${1:-siem-server}" "$base/bin/siem-server"
+install -m 0644 *.service /etc/systemd/system/
+for ns in agent-1 agent-2; do
+    mkdir -p "/etc/netns/$ns"
+    cfg="/etc/netns/$ns/rsyslog.conf"
+    sed "s/AGENT/$ns/g" agent.conf > "$cfg"
+    rsyslogd -N1 -f "$cfg"
+done
+systemctl daemon-reload
+systemctl enable siem-network maxpatrol-siem rsyslog@agent-{1,2}
+systemctl start siem-network
+systemctl restart maxpatrol-siem
+systemctl restart rsyslog rsyslog@agent-{1,2}
+systemctl is-active siem-network maxpatrol-siem rsyslog@agent-{1,2}

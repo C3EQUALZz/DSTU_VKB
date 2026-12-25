@@ -1,0 +1,128 @@
+#!/bin/bash
+set -euo pipefail
+export LC_ALL=C.UTF-8
+cd /opt/maxpatrol
+umask 027
+run=$(date -u +%Y%m%dT%H%M%SZ)
+dir=$PWD/data/$run
+mkdir "$dir"
+log=$PWD/logs/siem.log
+server() { ip netns exec siem-srv "$@"; }
+send() {
+    ip netns exec "$1" logger -u "/run/siem-$1/log" "$2"
+}
+ready() {
+    for i in {1..30}; do
+        if [ "$(server ss -Huln 'sport = :514' | wc -l)" = 2 ]; then
+            return
+        fi
+        sleep 0.5
+    done
+    return 1
+}
+await_line() {
+    for i in {1..30}; do
+        if grep -Fq "$2" "$1"; then return; fi
+        sleep 0.5
+    done
+    echo "Missing $2 in $1" >&2
+    return 1
+}
+echo "Run $run"
+cat /etc/astra_version
+uname -rm
+df -h /
+systemctl is-active rsyslog auditd systemd-journald
+ip -br -4 addr show br0
+bridge link show master br0
+for ns in siem-srv agent-1 agent-2; do
+    echo "$ns"
+    ip -n "$ns" -br -4 addr
+done
+for ns in agent-1 agent-2; do
+    echo "From $ns"
+    ip netns exec "$ns" ping -c 2 -W 3 192.168.10.10
+done
+systemctl is-enabled maxpatrol-siem rsyslog@agent-{1,2}
+systemctl is-active maxpatrol-siem rsyslog@agent-{1,2}
+for unit in maxpatrol-siem rsyslog@agent-{1,2}; do
+    pid=$(systemctl show -p MainPID --value "$unit")
+    echo "$unit / PID $pid / $(ip netns identify "$pid")"
+done
+ready
+server ss -ulnp 'sport = :514'
+server timeout 45 tcpdump -ni any -U -c 4 -w "$dir/events.pcap" \
+    'udp dst port 514' 2>"$dir/tcpdump.txt" &
+capture=$!
+await_line "$dir/tcpdump.txt" 'listening on'
+tail -n 0 -f "$log" > "$dir/follow.txt" &
+watcher=$!
+trap 'kill "$watcher" 2>/dev/null || true' EXIT
+sleep 1
+send agent-1 "SIEM TEST MESSAGE from agent-1"
+send agent-2 "SIEM TEST MESSAGE from agent-2"
+server logger -n 127.0.0.1 -P 514 "SIEM TEST MESSAGE: local event OK"
+send agent-2 "INCIDENT-1 virus activity (simulation) run=$run"
+wait "$capture"
+await_line "$dir/follow.txt" "run=$run"
+kill "$watcher"
+trap - EXIT
+tcpdump -nn -tttt -r "$dir/events.pcap" | tee "$dir/packets.txt"
+cat "$dir/follow.txt"
+for label in 'from agent-1' 'from agent-2' 'local event OK' INCIDENT-1; do
+    grep -Fq "$label" "$dir/follow.txt"
+done
+grep -Fq "192.168.10.12 " "$dir/follow.txt"
+if ! id siem >/dev/null 2>&1; then
+    useradd -m siem
+    echo 'siem:12345678' | chpasswd
+    usermod -aG adm siem
+    passwd -S siem
+    passwd -l siem
+fi
+id siem
+passwd -S siem
+sshd -T | grep -E '^(allowusers|passwordauthentication) '
+report=reports/incident_report.txt
+cat > "$report" <<CARD
+ИНЦИДЕНТ №1
+Источник: agent-2 (192.168.10.12)
+Тип: Вирусная активность (эмуляция)
+Дата: $(date -u '+%d.%m.%Y %T UTC')
+Реакция: Событие зафиксировано и передано в MaxPatrol SIEM.
+Среда: учебная служба maxpatrol-siem, UDP/514
+Запуск: $run
+Основание: $(grep -F INCIDENT-1 "$dir/follow.txt")
+CARD
+chown root:adm "$report"
+chmod 0640 "$report"
+runuser -u siem -- cat "$report"
+test -r "$log"
+stat -c '%a %U:%G %n' "$log" "$report"
+for file in "$log" "$report"; do
+    runuser -u siem -- test -r "$file"
+    if runuser -u siem -- test -w "$file"; then exit 1; fi
+    if runuser -u nobody -- cat "$file" >/dev/null; then exit 1; fi
+    echo "$file: siem read only, nobody denied"
+done
+trap 'systemctl start maxpatrol-siem' EXIT
+systemctl stop maxpatrol-siem
+echo "Stopped: $(systemctl is-active maxpatrol-siem)"
+send agent-1 "OFFLINE $run"
+await_line data/agent-1.log "OFFLINE $run"
+sleep 2
+systemctl start maxpatrol-siem
+ready
+trap - EXIT
+send agent-1 "ONLINE $run"
+await_line "$log" "ONLINE $run"
+grep -F "$run" data/agent-1.log
+grep -F "$run" "$log"
+if grep -Fq "OFFLINE $run" "$log"; then exit 1; fi
+echo 'PASS offline: 1 local, 0 central. Online: 1 local, 1 central.'
+cp "$log" "$report" data/agent-{1,2}.log "$dir/"
+cp /etc/netns/agent-1/rsyslog.conf "$dir/agent-1.conf"
+cp /etc/netns/agent-2/rsyslog.conf "$dir/agent-2.conf"
+(cd "$dir" && sha256sum * > SHA256SUMS)
+echo "$run" > data/last
+echo "PASS $run"
