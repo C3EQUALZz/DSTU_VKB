@@ -1,0 +1,6 @@
+LAB7-20261225T164811Z
+active
+active
+UDP 514: before received
+Warning: Stopping rsyslog.service, but it can still be activated by:
+  syslog.socket

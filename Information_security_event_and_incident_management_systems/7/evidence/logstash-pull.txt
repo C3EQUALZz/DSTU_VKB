@@ -1,0 +1,44 @@
+8.11.4: Pulling from logstash/logstash
+760c3625252b: Pulling fs layer
+9325c6c5f8c7: Pulling fs layer
+9e0ca27092ec: Pulling fs layer
+a364cbf534a5: Pulling fs layer
+8e66f1f1e0b7: Pulling fs layer
+89732bc75041: Pulling fs layer
+f94df5cf0f24: Pulling fs layer
+9d9a6aca8674: Pulling fs layer
+8b2e44abf3ad: Pulling fs layer
+21f454e16aaf: Pulling fs layer
+b2bd353571de: Pulling fs layer
+298c6532604b: Pulling fs layer
+70b0e6b188f0: Pulling fs layer
+70b0e6b188f0: Pulling fs layer
+89732bc75041: Download complete
+760c3625252b: Download complete
+a364cbf534a5: Download complete
+9325c6c5f8c7: Download complete
+9325c6c5f8c7: Pull complete
+21f454e16aaf: Download complete
+f94df5cf0f24: Download complete
+9d9a6aca8674: Download complete
+8b2e44abf3ad: Download complete
+298c6532604b: Download complete
+b2bd353571de: Download complete
+70b0e6b188f0: Download complete
+9e0ca27092ec: Download complete
+760c3625252b: Pull complete
+9e0ca27092ec: Pull complete
+8e66f1f1e0b7: Download complete
+89732bc75041: Pull complete
+a364cbf534a5: Pull complete
+f94df5cf0f24: Pull complete
+8b2e44abf3ad: Pull complete
+8e66f1f1e0b7: Pull complete
+21f454e16aaf: Pull complete
+9d9a6aca8674: Pull complete
+298c6532604b: Pull complete
+b2bd353571de: Pull complete
+70b0e6b188f0: Pull complete
+Digest: sha256:59d3c23d5091d0f561c274796fe4509bc4a7c100104f161d323479c1063ba60a
+Status: Downloaded newer image for docker.elastic.co/logstash/logstash:8.11.4
+docker.elastic.co/logstash/logstash:8.11.4

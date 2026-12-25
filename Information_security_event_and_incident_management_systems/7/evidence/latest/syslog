@@ -1,0 +1,1376 @@
+2026-12-25T16:35:13.840771+00:00 ws1 blkid[243]: /dev/vda: UUID="9ac5d63e-bf95-489b-aee1-9e7198e8a5e2" BLOCK_SIZE="4096" TYPE="ext4"
+2026-12-25T16:35:13.951987+00:00 ws1 systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+2026-12-25T16:35:13.952209+00:00 ws1 systemd[1]: systemd-firstboot.service - First Boot Wizard was skipped because of an unmet condition check (ConditionFirstBoot=yes).
+2026-12-25T16:35:13.952236+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-journal-flush.service
+2026-12-25T16:35:13.952254+00:00 ws1 systemd[1]: Starting systemd-journal-flush.service - Flush Journal to Persistent Storage...
+2026-12-25T16:35:13.952269+00:00 ws1 systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival was skipped because of an unmet condition check (ConditionDirectoryNotEmpty=/sys/fs/pstore).
+2026-12-25T16:35:13.952285+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-random-seed.service
+2026-12-25T16:35:13.952332+00:00 ws1 systemd[1]: Starting systemd-random-seed.service - Load/Save Random Seed...
+2026-12-25T16:35:13.952348+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-sysusers.service
+2026-12-25T16:35:13.952361+00:00 ws1 systemd[1]: Starting systemd-sysusers.service - Create System Users...
+2026-12-25T16:35:13.952375+00:00 ws1 systemd[1]: Finished systemd-random-seed.service - Load/Save Random Seed.
+2026-12-25T16:35:13.952387+00:00 ws1 systemd[1]: first-boot-complete.target - First Boot Complete was skipped because of an unmet condition check (ConditionFirstBoot=yes).
+2026-12-25T16:35:13.952402+00:00 ws1 systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+2026-12-25T16:35:13.952439+00:00 ws1 systemd[1]: Finished systemd-journal-flush.service - Flush Journal to Persistent Storage.
+2026-12-25T16:35:13.952460+00:00 ws1 systemd[1]: Mounted sys-kernel-config.mount - Kernel Configuration File System.
+2026-12-25T16:35:13.952473+00:00 ws1 systemd[1]: Finished systemd-sysusers.service - Create System Users.
+2026-12-25T16:35:13.952485+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-tmpfiles-setup-dev.service
+2026-12-25T16:35:13.952499+00:00 ws1 systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+2026-12-25T16:35:13.952513+00:00 ws1 systemd[1]: Finished systemd-udev-trigger.service - Coldplug All udev Devices.
+2026-12-25T16:35:13.952548+00:00 ws1 systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+2026-12-25T16:35:13.952562+00:00 ws1 systemd[1]: Reached target local-fs-pre.target - Preparation for Local File Systems.
+2026-12-25T16:35:13.952575+00:00 ws1 systemd[1]: Reached target local-fs.target - Local File Systems.
+2026-12-25T16:35:13.952587+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-binfmt.service
+2026-12-25T16:35:13.952601+00:00 ws1 systemd[1]: Starting systemd-binfmt.service - Set Up Additional Binary Formats...
+2026-12-25T16:35:13.952626+00:00 ws1 systemd[1]: systemd-machine-id-commit.service - Commit a transient machine-id on disk was skipped because of an unmet condition check (ConditionPathIsMountPoint=/etc/machine-id).
+2026-12-25T16:35:13.952640+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-pdp-iinh.service
+2026-12-25T16:35:13.952657+00:00 ws1 systemd[1]: Starting systemd-pdp-iinh.service - Set iinh flag on systemd unit directories...
+2026-12-25T16:35:13.952671+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-tmpfiles-setup.service
+2026-12-25T16:35:13.952685+00:00 ws1 systemd[1]: Starting systemd-tmpfiles-setup.service - Create System Files and Directories...
+2026-12-25T16:35:13.952715+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-udevd.service
+2026-12-25T16:35:13.952727+00:00 ws1 systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+2026-12-25T16:35:13.952738+00:00 ws1 systemd[1]: proc-sys-fs-binfmt_misc.automount: Got automount request for /proc/sys/fs/binfmt_misc, triggered by 263 (systemd-binfmt)
+2026-12-25T16:35:13.952751+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/proc-sys-fs-binfmt_misc.mount
+2026-12-25T16:35:13.952763+00:00 ws1 systemd[1]: Mounting proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System...
+2026-12-25T16:35:13.952775+00:00 ws1 systemd[1]: Finished systemd-tmpfiles-setup.service - Create System Files and Directories.
+2026-12-25T16:35:13.952804+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/auditd.service
+2026-12-25T16:35:13.952817+00:00 ws1 systemd[1]: Starting auditd.service - Security Auditing Service...
+2026-12-25T16:35:13.952830+00:00 ws1 systemd-udevd[267]: Using default interface naming scheme 'v252'.
+2026-12-25T16:35:13.952842+00:00 ws1 systemd[1]: Mounted proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System.
+2026-12-25T16:35:13.952854+00:00 ws1 systemd[1]: Finished systemd-binfmt.service - Set Up Additional Binary Formats.
+2026-12-25T16:35:13.952888+00:00 ws1 systemd[1]: Finished systemd-pdp-iinh.service - Set iinh flag on systemd unit directories.
+2026-12-25T16:35:13.952901+00:00 ws1 systemd[1]: Started systemd-udevd.service - Rule-based Manager for Device Events and Files.
+2026-12-25T16:35:13.952914+00:00 ws1 auditd[284]: No plugins found, not dispatching events
+2026-12-25T16:35:13.952940+00:00 ws1 auditd[284]: Init complete, auditd 3.0.9 listening for events (startup state enable)
+2026-12-25T16:35:13.952953+00:00 ws1 augenrules[307]: No rules
+2026-12-25T16:35:13.952965+00:00 ws1 augenrules[307]: enabled 1
+2026-12-25T16:35:13.952994+00:00 ws1 augenrules[307]: failure 1
+2026-12-25T16:35:13.953006+00:00 ws1 augenrules[307]: pid 284
+2026-12-25T16:35:13.953020+00:00 ws1 augenrules[307]: rate_limit 0
+2026-12-25T16:35:13.953032+00:00 ws1 augenrules[307]: backlog_limit 8192
+2026-12-25T16:35:13.953046+00:00 ws1 augenrules[307]: lost 0
+2026-12-25T16:35:13.953058+00:00 ws1 augenrules[307]: backlog 0
+2026-12-25T16:35:13.953071+00:00 ws1 augenrules[307]: backlog_wait_time 15000
+2026-12-25T16:35:13.953096+00:00 ws1 augenrules[307]: backlog_wait_time_actual 0
+2026-12-25T16:35:13.953108+00:00 ws1 augenrules[307]: enabled 1
+2026-12-25T16:35:13.953121+00:00 ws1 augenrules[307]: failure 1
+2026-12-25T16:35:13.953135+00:00 ws1 augenrules[307]: pid 284
+2026-12-25T16:35:13.953153+00:00 ws1 augenrules[307]: rate_limit 0
+2026-12-25T16:35:13.953167+00:00 ws1 augenrules[307]: backlog_limit 8192
+2026-12-25T16:35:13.953200+00:00 ws1 augenrules[307]: lost 0
+2026-12-25T16:35:13.953212+00:00 ws1 augenrules[307]: backlog 0
+2026-12-25T16:35:13.953225+00:00 ws1 augenrules[307]: backlog_wait_time 15000
+2026-12-25T16:35:13.953236+00:00 ws1 augenrules[307]: backlog_wait_time_actual 0
+2026-12-25T16:35:13.953249+00:00 ws1 augenrules[307]: enabled 1
+2026-12-25T16:35:13.953262+00:00 ws1 augenrules[307]: failure 1
+2026-12-25T16:35:13.953290+00:00 ws1 augenrules[307]: pid 284
+2026-12-25T16:35:13.953303+00:00 ws1 augenrules[307]: rate_limit 0
+2026-12-25T16:35:13.953315+00:00 ws1 augenrules[307]: backlog_limit 8192
+2026-12-25T16:35:13.953328+00:00 ws1 augenrules[307]: lost 0
+2026-12-25T16:35:13.953341+00:00 ws1 augenrules[307]: backlog 0
+2026-12-25T16:35:13.953354+00:00 ws1 augenrules[307]: backlog_wait_time 60000
+2026-12-25T16:35:13.953367+00:00 ws1 augenrules[307]: backlog_wait_time_actual 0
+2026-12-25T16:35:13.953410+00:00 ws1 systemd[1]: Started auditd.service - Security Auditing Service.
+2026-12-25T16:35:13.953423+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-update-utmp.service
+2026-12-25T16:35:13.953436+00:00 ws1 systemd[1]: Starting systemd-update-utmp.service - Record System Boot/Shutdown in UTMP...
+2026-12-25T16:35:13.953448+00:00 ws1 systemd[1]: Finished systemd-update-utmp.service - Record System Boot/Shutdown in UTMP.
+2026-12-25T16:35:13.953468+00:00 ws1 systemd[1]: Reached target sysinit.target - System Initialization.
+2026-12-25T16:35:13.953480+00:00 ws1 systemd[1]: Started apt-daily.timer - Daily apt download activities.
+2026-12-25T16:35:13.953504+00:00 ws1 systemd[1]: Started apt-daily-upgrade.timer - Daily apt upgrade and clean activities.
+2026-12-25T16:35:13.953517+00:00 ws1 systemd[1]: Started dpkg-db-backup.timer - Daily dpkg database backup timer.
+2026-12-25T16:35:13.953529+00:00 ws1 systemd[1]: Started e2scrub_all.timer - Periodic ext4 Online Metadata Check for All Filesystems.
+2026-12-25T16:35:13.953541+00:00 ws1 systemd[1]: Started fstrim.timer - Discard unused blocks once a week.
+2026-12-25T16:35:13.953552+00:00 ws1 systemd[1]: Started systemd-tmpfiles-clean.timer - Daily Cleanup of Temporary Directories.
+2026-12-25T16:35:13.953583+00:00 ws1 systemd[1]: Reached target timers.target - Timer Units.
+2026-12-25T16:35:13.953596+00:00 ws1 systemd[1]: Listening on dbus.socket - D-Bus System Message Bus Socket.
+2026-12-25T16:35:13.953607+00:00 ws1 systemd[1]: Reached target sockets.target - Socket Units.
+2026-12-25T16:35:13.953619+00:00 ws1 systemd[1]: systemd-pcrphase-sysinit.service - TPM2 PCR Barrier (Initialization) was skipped because of an unmet condition check (ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f).
+2026-12-25T16:35:13.953632+00:00 ws1 systemd[1]: Reached target basic.target - Basic System.
+2026-12-25T16:35:13.953644+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/dbus.service
+2026-12-25T16:35:13.953675+00:00 ws1 systemd[1]: Starting dbus.service - D-Bus System Message Bus...
+2026-12-25T16:35:13.953688+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/e2scrub_reap.service
+2026-12-25T16:35:13.953700+00:00 ws1 systemd[1]: Starting e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots...
+2026-12-25T16:35:13.953712+00:00 ws1 systemd[1]: getty-static.service - getty on tty2-tty6 if dbus and logind are not available was skipped because of an unmet condition check (ConditionPathExists=!/usr/bin/dbus-daemon).
+2026-12-25T16:35:13.953725+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/lab-node.service
+2026-12-25T16:35:13.953737+00:00 ws1 systemd[1]: Starting lab-node.service - Configure the course lab adapters and SSH key...
+2026-12-25T16:35:13.953762+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/parsec.service
+2026-12-25T16:35:13.953773+00:00 ws1 systemd[1]: Starting parsec.service - Initialize Parsec Subsystem...
+2026-12-25T16:35:13.953785+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/rsyslog.service
+2026-12-25T16:35:13.953804+00:00 ws1 systemd[1]: Starting rsyslog.service - System Logging Service...
+2026-12-25T16:35:13.953816+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/swap-wiper.service
+2026-12-25T16:35:13.953847+00:00 ws1 systemd[1]: Started swap-wiper.service - Swap Wiper.
+2026-12-25T16:35:13.953860+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-logind.service
+2026-12-25T16:35:13.953872+00:00 ws1 (udev-worker)[282]: vda: Process '/usr/sbin/astra-pdac-helper "log" "usb-storage-connected" "" "" "" "" "" "" "" "block" "83886080" "512" "ext4" "connect" "/devices/pci0000:00/0000:00:05.0/virtio2/block/vda"' failed with exit code 1.
+2026-12-25T16:35:13.953887+00:00 ws1 systemd[1]: Starting systemd-logind.service - User Login Management...
+2026-12-25T16:35:13.953898+00:00 ws1 systemd[1]: systemd-pcrphase.service - TPM2 PCR Barrier (User) was skipped because of an unmet condition check (ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f).
+2026-12-25T16:35:13.953910+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-user-sessions.service
+2026-12-25T16:35:13.953935+00:00 ws1 systemd[1]: Starting systemd-user-sessions.service - Permit User Sessions...
+2026-12-25T16:35:13.953950+00:00 ws1 (udev-worker)[291]: Network interface NamePolicy= disabled on kernel command line.
+2026-12-25T16:35:13.953962+00:00 ws1 systemd[1]: Started dbus.service - D-Bus System Message Bus.
+2026-12-25T16:35:13.953973+00:00 ws1 (udev-worker)[302]: Network interface NamePolicy= disabled on kernel command line.
+2026-12-25T16:35:13.948798+00:00 ws1 kernel: [    0.000000] Linux version 6.1.177-1-generic (maintainers@astralinux.ru) (x86_64-linux-gnu-gcc (Astra 12.2.0-14.astra6+deb12u1) 12.2.0, GNU ld (GNU Binutils for Astra) 2.40) #astra1+ci2r33 SMP PREEMPT_DYNAMIC Fri Sep 25 23:33:16 MSK 2026
+2026-12-25T16:35:13.971560+00:00 ws1 kernel: [    0.000000] Command line: console=ttyS0 root=/dev/vda rw audit=1 net.ifnames=0 lab.id=2 lab.key=AAAAC3NzaC1lZDI1NTE5AAAAIKOtlJsaog7wPzV2z014754DDUKcZ4pJanO43u3+TLQA panic=5
+2026-12-25T16:35:13.971635+00:00 ws1 kernel: [    0.000000] KERNEL supported cpus:
+2026-12-25T16:35:13.971641+00:00 ws1 kernel: [    0.000000]   Intel GenuineIntel
+2026-12-25T16:35:13.971643+00:00 ws1 kernel: [    0.000000]   AMD AuthenticAMD
+2026-12-25T16:35:13.971654+00:00 ws1 kernel: [    0.000000]   Hygon HygonGenuine
+2026-12-25T16:35:13.971657+00:00 ws1 kernel: [    0.000000]   Centaur CentaurHauls
+2026-12-25T16:35:13.971672+00:00 ws1 kernel: [    0.000000]   zhaoxin   Shanghai  
+2026-12-25T16:35:13.971676+00:00 ws1 kernel: [    0.000000] BIOS-provided physical RAM map:
+2026-12-25T16:35:13.971678+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+2026-12-25T16:35:13.971689+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+2026-12-25T16:35:13.971692+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+2026-12-25T16:35:13.971694+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffdcfff] usable
+2026-12-25T16:35:13.971706+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x000000007ffdd000-0x000000007fffffff] reserved
+2026-12-25T16:35:13.971710+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+2026-12-25T16:35:13.971712+00:00 ws1 kernel: [    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+2026-12-25T16:35:13.971714+00:00 ws1 kernel: [    0.000000] NX (Execute Disable) protection: active
+2026-12-25T16:35:13.971716+00:00 ws1 kernel: [    0.000000] SMBIOS 2.8 present.
+2026-12-25T16:35:13.971718+00:00 ws1 kernel: [    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.2-debian-1.16.2-1 04/01/2014
+2026-12-25T16:35:13.971720+00:00 ws1 kernel: [    0.000000] tsc: Fast TSC calibration using PIT
+2026-12-25T16:35:13.971731+00:00 ws1 kernel: [    0.000000] tsc: Detected 999.996 MHz processor
+2026-12-25T16:35:13.971734+00:00 ws1 kernel: [    0.006421] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+2026-12-25T16:35:13.971736+00:00 ws1 kernel: [    0.006536] e820: remove [mem 0x000a0000-0x000fffff] usable
+2026-12-25T16:35:13.971738+00:00 ws1 kernel: [    0.007405] AGP: No AGP bridge found
+2026-12-25T16:35:13.971740+00:00 ws1 kernel: [    0.007545] last_pfn = 0x7ffdd max_arch_pfn = 0x10000000000
+2026-12-25T16:35:13.971742+00:00 ws1 kernel: [    0.008055] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+2026-12-25T16:35:13.971752+00:00 ws1 kernel: [    0.018723] found SMP MP-table at [mem 0x000f5b90-0x000f5b9f]
+2026-12-25T16:35:13.971755+00:00 ws1 kernel: [    0.019852] Using GB pages for direct mapping
+2026-12-25T16:35:13.971757+00:00 ws1 kernel: [    0.022925] RAMDISK: [mem 0x7f755000-0x7ffcffff]
+2026-12-25T16:35:13.971759+00:00 ws1 kernel: [    0.023118] ACPI: Early table checksum verification disabled
+2026-12-25T16:35:13.971761+00:00 ws1 kernel: [    0.023322] ACPI: RSDP 0x00000000000F59C0 000014 (v00 BOCHS )
+2026-12-25T16:35:13.971763+00:00 ws1 kernel: [    0.023498] ACPI: RSDT 0x000000007FFE1AD8 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+2026-12-25T16:35:13.971765+00:00 ws1 kernel: [    0.023825] ACPI: FACP 0x000000007FFE198C 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+2026-12-25T16:35:13.971785+00:00 ws1 kernel: [    0.024232] ACPI: DSDT 0x000000007FFE0040 00194C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+2026-12-25T16:35:13.971788+00:00 ws1 kernel: [    0.024277] ACPI: FACS 0x000000007FFE0000 000040
+2026-12-25T16:35:13.971790+00:00 ws1 kernel: [    0.024309] ACPI: APIC 0x000000007FFE1A00 000078 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+2026-12-25T16:35:13.971793+00:00 ws1 kernel: [    0.024324] ACPI: HPET 0x000000007FFE1A78 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+2026-12-25T16:35:13.971795+00:00 ws1 kernel: [    0.024337] ACPI: WAET 0x000000007FFE1AB0 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+2026-12-25T16:35:13.971797+00:00 ws1 kernel: [    0.024390] ACPI: Reserving FACP table memory at [mem 0x7ffe198c-0x7ffe19ff]
+2026-12-25T16:35:13.971807+00:00 ws1 kernel: [    0.024405] ACPI: Reserving DSDT table memory at [mem 0x7ffe0040-0x7ffe198b]
+2026-12-25T16:35:13.971809+00:00 ws1 kernel: [    0.024410] ACPI: Reserving FACS table memory at [mem 0x7ffe0000-0x7ffe003f]
+2026-12-25T16:35:13.971811+00:00 ws1 kernel: [    0.024413] ACPI: Reserving APIC table memory at [mem 0x7ffe1a00-0x7ffe1a77]
+2026-12-25T16:35:13.971814+00:00 ws1 kernel: [    0.024417] ACPI: Reserving HPET table memory at [mem 0x7ffe1a78-0x7ffe1aaf]
+2026-12-25T16:35:13.971816+00:00 ws1 kernel: [    0.024420] ACPI: Reserving WAET table memory at [mem 0x7ffe1ab0-0x7ffe1ad7]
+2026-12-25T16:35:13.971818+00:00 ws1 kernel: [    0.025832] No NUMA configuration found
+2026-12-25T16:35:13.971828+00:00 ws1 kernel: [    0.025843] Faking a node at [mem 0x0000000000000000-0x000000007ffdcfff]
+2026-12-25T16:35:13.971830+00:00 ws1 kernel: [    0.026244] NODE_DATA(0) allocated [mem 0x7f72a000-0x7f754fff]
+2026-12-25T16:35:13.971832+00:00 ws1 kernel: [    0.030145] Zone ranges:
+2026-12-25T16:35:13.971834+00:00 ws1 kernel: [    0.030166]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+2026-12-25T16:35:13.971837+00:00 ws1 kernel: [    0.030220]   DMA32    [mem 0x0000000001000000-0x000000007ffdcfff]
+2026-12-25T16:35:13.971839+00:00 ws1 kernel: [    0.030227]   Normal   empty
+2026-12-25T16:35:13.971841+00:00 ws1 kernel: [    0.030235]   Device   empty
+2026-12-25T16:35:13.971869+00:00 ws1 kernel: [    0.030242] Movable zone start for each node
+2026-12-25T16:35:13.971872+00:00 ws1 kernel: [    0.030263] Early memory node ranges
+2026-12-25T16:35:13.971874+00:00 ws1 kernel: [    0.030280]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+2026-12-25T16:35:13.971876+00:00 ws1 kernel: [    0.030350]   node   0: [mem 0x0000000000100000-0x000000007ffdcfff]
+2026-12-25T16:35:13.971878+00:00 ws1 kernel: [    0.030541] Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffdcfff]
+2026-12-25T16:35:13.971880+00:00 ws1 kernel: [    0.031398] On node 0, zone DMA: 1 pages in unavailable ranges
+2026-12-25T16:35:13.971891+00:00 ws1 kernel: [    0.031508] On node 0, zone DMA: 97 pages in unavailable ranges
+2026-12-25T16:35:13.971893+00:00 ws1 kernel: [    0.060726] On node 0, zone DMA32: 35 pages in unavailable ranges
+2026-12-25T16:35:13.971895+00:00 ws1 kernel: [    0.060977] ACPI: PM-Timer IO Port: 0x608
+2026-12-25T16:35:13.971897+00:00 ws1 kernel: [    0.061265] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+2026-12-25T16:35:13.971899+00:00 ws1 kernel: [    0.061520] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+2026-12-25T16:35:13.971901+00:00 ws1 kernel: [    0.061587] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+2026-12-25T16:35:13.971903+00:00 ws1 kernel: [    0.061752] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+2026-12-25T16:35:13.971913+00:00 ws1 kernel: [    0.061783] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+2026-12-25T16:35:13.971915+00:00 ws1 kernel: [    0.061830] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+2026-12-25T16:35:13.971917+00:00 ws1 kernel: [    0.061835] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+2026-12-25T16:35:13.971920+00:00 ws1 kernel: [    0.061942] ACPI: Using ACPI (MADT) for SMP configuration information
+2026-12-25T16:35:13.971922+00:00 ws1 kernel: [    0.061965] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+2026-12-25T16:35:13.971924+00:00 ws1 kernel: [    0.062164] smpboot: Allowing 1 CPUs, 0 hotplug CPUs
+2026-12-25T16:35:13.971935+00:00 ws1 kernel: [    0.065233] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+2026-12-25T16:35:13.971937+00:00 ws1 kernel: [    0.065257] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+2026-12-25T16:35:13.971939+00:00 ws1 kernel: [    0.065336] [mem 0x80000000-0xfffbffff] available for PCI devices
+2026-12-25T16:35:13.971941+00:00 ws1 kernel: [    0.065362] Booting paravirtualized kernel on bare hardware
+2026-12-25T16:35:13.971943+00:00 ws1 kernel: [    0.065562] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+2026-12-25T16:35:13.971946+00:00 ws1 kernel: [    0.073989] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:1 nr_cpu_ids:1 nr_node_ids:1
+2026-12-25T16:35:13.971956+00:00 ws1 kernel: [    0.077747] percpu: Embedded 62 pages/cpu s217088 r8192 d28672 u2097152
+2026-12-25T16:35:13.971959+00:00 ws1 kernel: [    0.077969] pcpu-alloc: s217088 r8192 d28672 u2097152 alloc=1*2097152
+2026-12-25T16:35:13.971961+00:00 ws1 kernel: [    0.078024] pcpu-alloc: [0] 0 
+2026-12-25T16:35:13.971963+00:00 ws1 kernel: [    0.078919] Fallback order for Node 0: 0 
+2026-12-25T16:35:13.971965+00:00 ws1 kernel: [    0.079091] Built 1 zonelists, mobility grouping on.  Total pages: 515805
+2026-12-25T16:35:13.971967+00:00 ws1 kernel: [    0.079103] Policy zone: DMA32
+2026-12-25T16:35:13.971978+00:00 ws1 kernel: [    0.079208] Kernel command line: console=ttyS0 root=/dev/vda rw audit=1 net.ifnames=0 lab.id=2 lab.key=AAAAC3NzaC1lZDI1NTE5AAAAIKOtlJsaog7wPzV2z014754DDUKcZ4pJanO43u3+TLQA panic=5
+2026-12-25T16:35:13.972003+00:00 ws1 kernel: [    0.079774] audit: enabled (after initialization)
+2026-12-25T16:35:13.972006+00:00 ws1 kernel: [    0.080485] random: crng init done
+2026-12-25T16:35:13.972008+00:00 ws1 kernel: [    0.083090] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+2026-12-25T16:35:13.972010+00:00 ws1 kernel: [    0.083990] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+2026-12-25T16:35:13.972012+00:00 ws1 kernel: [    0.084979] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+2026-12-25T16:35:13.972014+00:00 ws1 kernel: [    0.085055] AGP: Checking aperture...
+2026-12-25T16:35:13.972025+00:00 ws1 kernel: [    0.085796] AGP: No AGP bridge found
+2026-12-25T16:35:13.972028+00:00 ws1 kernel: [    0.095925] Memory: 1986220K/2096620K available (18441K kernel code, 3995K rwdata, 10696K rodata, 2952K init, 18492K bss, 110196K reserved, 0K cma-reserved)
+2026-12-25T16:35:13.972030+00:00 ws1 kernel: [    0.099016] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+2026-12-25T16:35:13.972032+00:00 ws1 kernel: [    0.100357] ftrace: allocating 48619 entries in 190 pages
+2026-12-25T16:35:13.972034+00:00 ws1 kernel: [    0.126757] ftrace: allocated 190 pages with 6 groups
+2026-12-25T16:35:13.972036+00:00 ws1 kernel: [    0.132669] Dynamic Preempt: voluntary
+2026-12-25T16:35:13.972047+00:00 ws1 kernel: [    0.134658] rcu: Preemptible hierarchical RCU implementation.
+2026-12-25T16:35:13.972049+00:00 ws1 kernel: [    0.134684] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=1.
+2026-12-25T16:35:13.972051+00:00 ws1 kernel: [    0.134786] 	Trampoline variant of Tasks RCU enabled.
+2026-12-25T16:35:13.972053+00:00 ws1 kernel: [    0.134792] 	Rude variant of Tasks RCU enabled.
+2026-12-25T16:35:13.972055+00:00 ws1 kernel: [    0.134799] 	Tracing variant of Tasks RCU enabled.
+2026-12-25T16:35:13.972057+00:00 ws1 kernel: [    0.134866] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+2026-12-25T16:35:13.972067+00:00 ws1 kernel: [    0.134888] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+2026-12-25T16:35:13.972069+00:00 ws1 kernel: [    0.155207] NR_IRQS: 524544, nr_irqs: 256, preallocated irqs: 16
+2026-12-25T16:35:13.972072+00:00 ws1 kernel: [    0.158773] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+2026-12-25T16:35:13.972074+00:00 ws1 kernel: [    0.162395] Console: colour VGA+ 80x25
+2026-12-25T16:35:13.972075+00:00 ws1 kernel: [    0.169849] printk: console [ttyS0] enabled
+2026-12-25T16:35:13.972078+00:00 ws1 kernel: [    0.170720] ACPI: Core revision 20220331
+2026-12-25T16:35:13.972080+00:00 ws1 kernel: [    0.174057] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+2026-12-25T16:35:13.972099+00:00 ws1 kernel: [    0.175753] APIC: Switch to symmetric I/O mode setup
+2026-12-25T16:35:13.972101+00:00 ws1 kernel: [    0.178435] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+2026-12-25T16:35:13.972381+00:00 ws1 kernel: [    0.195446] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x1cd42698240, max_idle_ns: 881590536164 ns
+2026-12-25T16:35:13.972384+00:00 ws1 kernel: [    0.195763] Calibrating delay loop (skipped), value calculated using timer frequency.. 1999.99 BogoMIPS (lpj=3999984)
+2026-12-25T16:35:13.972387+00:00 ws1 kernel: [    0.196849] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+2026-12-25T16:35:13.972404+00:00 ws1 kernel: [    0.202173] process: using AMD E400 aware idle routine
+2026-12-25T16:35:13.972406+00:00 ws1 kernel: [    0.202363] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+2026-12-25T16:35:13.972408+00:00 ws1 kernel: [    0.202534] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+2026-12-25T16:35:13.972410+00:00 ws1 kernel: [    0.204430] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+2026-12-25T16:35:13.972412+00:00 ws1 kernel: [    0.205002] Spectre V2 : Mitigation: Retpolines
+2026-12-25T16:35:13.972415+00:00 ws1 kernel: [    0.205090] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+2026-12-25T16:35:13.972417+00:00 ws1 kernel: [    0.206332] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+2026-12-25T16:35:13.972428+00:00 ws1 kernel: [    0.209434] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+2026-12-25T16:35:13.972430+00:00 ws1 kernel: [    0.209520] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+2026-12-25T16:35:13.972432+00:00 ws1 kernel: [    0.209586] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
+2026-12-25T16:35:13.972434+00:00 ws1 kernel: [    0.209653] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+2026-12-25T16:35:13.972436+00:00 ws1 kernel: [    0.209765] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+2026-12-25T16:35:13.972438+00:00 ws1 kernel: [    0.209940] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+2026-12-25T16:35:13.972449+00:00 ws1 kernel: [    0.210104] x86/fpu: xstate_offset[3]:  960, xstate_sizes[3]:   64
+2026-12-25T16:35:13.972459+00:00 ws1 kernel: [    0.210172] x86/fpu: xstate_offset[4]: 1024, xstate_sizes[4]:   64
+2026-12-25T16:35:13.972461+00:00 ws1 kernel: [    0.210234] x86/fpu: xstate_offset[9]: 2688, xstate_sizes[9]:    8
+2026-12-25T16:35:13.972463+00:00 ws1 kernel: [    0.210298] x86/fpu: Enabled xstate features 0x21f, context size is 2696 bytes, using 'standard' format.
+2026-12-25T16:35:13.972465+00:00 ws1 kernel: [    0.380748] Freeing SMP alternatives memory: 40K
+2026-12-25T16:35:13.972467+00:00 ws1 kernel: [    0.381207] pid_max: default: 32768 minimum: 301
+2026-12-25T16:35:13.972478+00:00 ws1 kernel: [    0.384810] LSM: Security Framework initializing
+2026-12-25T16:35:13.972480+00:00 ws1 kernel: [    0.385622] Yama: becoming mindful.
+2026-12-25T16:35:13.972482+00:00 ws1 kernel: [    0.386216] Parsec helper LSM:  Initializing.
+2026-12-25T16:35:13.972484+00:00 ws1 kernel: [    0.389417] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+2026-12-25T16:35:13.972486+00:00 ws1 kernel: [    0.389568] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+2026-12-25T16:35:13.972488+00:00 ws1 kernel: [    0.519342] smpboot: CPU0: AMD QEMU TCG CPU version 2.5+ (family: 0xf, model: 0x6b, stepping: 0x1)
+2026-12-25T16:35:13.972491+00:00 ws1 kernel: [    0.520207] cblist_init_generic: Setting adjustable number of callback queues.
+2026-12-25T16:35:13.972502+00:00 ws1 kernel: [    0.520294] cblist_init_generic: Setting shift to 0 and lim to 1.
+2026-12-25T16:35:13.972504+00:00 ws1 kernel: [    0.520509] cblist_init_generic: Setting adjustable number of callback queues.
+2026-12-25T16:35:13.972507+00:00 ws1 kernel: [    0.520576] cblist_init_generic: Setting shift to 0 and lim to 1.
+2026-12-25T16:35:13.972509+00:00 ws1 kernel: [    0.520906] cblist_init_generic: Setting adjustable number of callback queues.
+2026-12-25T16:35:13.972511+00:00 ws1 kernel: [    0.520978] cblist_init_generic: Setting shift to 0 and lim to 1.
+2026-12-25T16:35:13.972513+00:00 ws1 kernel: [    0.521231] Performance Events: PMU not available due to virtualization, using software events only.
+2026-12-25T16:35:13.972540+00:00 ws1 kernel: [    0.521876] signal: max sigframe size: 3632
+2026-12-25T16:35:13.972543+00:00 ws1 kernel: [    0.522485] rcu: Hierarchical SRCU implementation.
+2026-12-25T16:35:13.972545+00:00 ws1 kernel: [    0.522549] rcu: 	Max phase no-delay instances is 1000.
+2026-12-25T16:35:13.972547+00:00 ws1 kernel: [    0.526692] NMI watchdog: Perf NMI watchdog permanently disabled
+2026-12-25T16:35:13.972549+00:00 ws1 kernel: [    0.529191] smp: Bringing up secondary CPUs ...
+2026-12-25T16:35:13.972551+00:00 ws1 kernel: [    0.529279] smp: Brought up 1 node, 1 CPU
+2026-12-25T16:35:13.972566+00:00 ws1 kernel: [    0.529337] smpboot: Max logical packages: 1
+2026-12-25T16:35:13.972569+00:00 ws1 kernel: [    0.529423] smpboot: Total of 1 processors activated (1999.99 BogoMIPS)
+2026-12-25T16:35:13.972571+00:00 ws1 kernel: [    0.540018] devtmpfs: initialized
+2026-12-25T16:35:13.972573+00:00 ws1 kernel: [    0.542725] x86/mm: Memory block size: 128MB
+2026-12-25T16:35:13.972575+00:00 ws1 kernel: [    0.547205] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+2026-12-25T16:35:13.972577+00:00 ws1 kernel: [    0.547673] futex hash table entries: 256 (order: 2, 16384 bytes, linear)
+2026-12-25T16:35:13.972590+00:00 ws1 kernel: [    0.549481] pinctrl core: initialized pinctrl subsystem
+2026-12-25T16:35:13.972593+00:00 ws1 kernel: [    0.563477] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+2026-12-25T16:35:13.972595+00:00 ws1 kernel: [    0.565596] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+2026-12-25T16:35:13.972597+00:00 ws1 kernel: [    0.566892] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+2026-12-25T16:35:13.972599+00:00 ws1 kernel: [    0.567326] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+2026-12-25T16:35:13.972601+00:00 ws1 kernel: [    0.567585] audit: initializing netlink subsys (enabled)
+2026-12-25T16:35:13.972603+00:00 ws1 kernel: [    0.571901] audit: type=2000 audit(1798216497.392:1): state=initialized audit_enabled=1 res=1
+2026-12-25T16:35:13.972621+00:00 ws1 kernel: [    0.573103] thermal_sys: Registered thermal governor 'fair_share'
+2026-12-25T16:35:13.972624+00:00 ws1 kernel: [    0.573119] thermal_sys: Registered thermal governor 'bang_bang'
+2026-12-25T16:35:13.972626+00:00 ws1 kernel: [    0.573182] thermal_sys: Registered thermal governor 'step_wise'
+2026-12-25T16:35:13.972628+00:00 ws1 kernel: [    0.573236] thermal_sys: Registered thermal governor 'user_space'
+2026-12-25T16:35:13.972630+00:00 ws1 kernel: [    0.573282] thermal_sys: Registered thermal governor 'power_allocator'
+2026-12-25T16:35:13.972632+00:00 ws1 kernel: [    0.574691] cpuidle: using governor ladder
+2026-12-25T16:35:13.972642+00:00 ws1 kernel: [    0.574912] cpuidle: using governor menu
+2026-12-25T16:35:13.972645+00:00 ws1 kernel: [    0.576246] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+2026-12-25T16:35:13.972647+00:00 ws1 kernel: [    0.578199] PCI: Using configuration type 1 for base access
+2026-12-25T16:35:13.972649+00:00 ws1 kernel: [    0.587795] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+2026-12-25T16:35:13.972651+00:00 ws1 kernel: [    0.644047] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+2026-12-25T16:35:13.972653+00:00 ws1 kernel: [    0.644173] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+2026-12-25T16:35:13.972655+00:00 ws1 kernel: [    0.644242] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+2026-12-25T16:35:13.972669+00:00 ws1 kernel: [    0.644299] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+2026-12-25T16:35:13.972671+00:00 ws1 kernel: [    0.657896] ACPI: Added _OSI(Module Device)
+2026-12-25T16:35:13.972673+00:00 ws1 kernel: [    0.657963] ACPI: Added _OSI(Processor Device)
+2026-12-25T16:35:13.972675+00:00 ws1 kernel: [    0.658005] ACPI: Added _OSI(Processor Aggregator Device)
+2026-12-25T16:35:13.972677+00:00 ws1 kernel: [    0.669963] ACPI: 1 ACPI AML tables successfully acquired and loaded
+2026-12-25T16:35:13.972679+00:00 ws1 kernel: [    0.679629] ACPI: Interpreter enabled
+2026-12-25T16:35:13.972700+00:00 ws1 kernel: [    0.680095] ACPI: PM: (supports S0 S3 S4 S5)
+2026-12-25T16:35:13.972704+00:00 ws1 kernel: [    0.680288] ACPI: Using IOAPIC for interrupt routing
+2026-12-25T16:35:13.972706+00:00 ws1 kernel: [    0.680798] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+2026-12-25T16:35:13.972708+00:00 ws1 kernel: [    0.680908] PCI: Using E820 reservations for host bridge windows
+2026-12-25T16:35:13.972710+00:00 ws1 kernel: [    0.681774] ACPI: Enabled 2 GPEs in block 00 to 0F
+2026-12-25T16:35:13.972712+00:00 ws1 kernel: [    0.700347] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+2026-12-25T16:35:13.972733+00:00 ws1 kernel: [    0.701113] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI EDR HPX-Type3]
+2026-12-25T16:35:13.972736+00:00 ws1 kernel: [    0.701344] acpi PNP0A03:00: _OSC: not requesting OS control; OS requires [ExtendedConfig ASPM ClockPM MSI]
+2026-12-25T16:35:13.972738+00:00 ws1 kernel: [    0.702075] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended PCI configuration space under this bridge.
+2026-12-25T16:35:13.972740+00:00 ws1 kernel: [    0.705925] acpiphp: Slot [3] registered
+2026-12-25T16:35:13.972743+00:00 ws1 kernel: [    0.706037] acpiphp: Slot [4] registered
+2026-12-25T16:35:13.972745+00:00 ws1 kernel: [    0.706118] acpiphp: Slot [5] registered
+2026-12-25T16:35:13.972762+00:00 ws1 kernel: [    0.706192] acpiphp: Slot [6] registered
+2026-12-25T16:35:13.972764+00:00 ws1 kernel: [    0.706269] acpiphp: Slot [7] registered
+2026-12-25T16:35:13.972767+00:00 ws1 kernel: [    0.706346] acpiphp: Slot [8] registered
+2026-12-25T16:35:13.972769+00:00 ws1 kernel: [    0.706420] acpiphp: Slot [9] registered
+2026-12-25T16:35:13.972771+00:00 ws1 kernel: [    0.706488] acpiphp: Slot [10] registered
+2026-12-25T16:35:13.972773+00:00 ws1 kernel: [    0.706559] acpiphp: Slot [11] registered
+2026-12-25T16:35:13.972775+00:00 ws1 kernel: [    0.706638] acpiphp: Slot [12] registered
+2026-12-25T16:35:13.972969+00:00 ws1 kernel: [    0.706716] acpiphp: Slot [13] registered
+2026-12-25T16:35:13.972973+00:00 ws1 kernel: [    0.706794] acpiphp: Slot [14] registered
+2026-12-25T16:35:13.972975+00:00 ws1 kernel: [    0.706858] acpiphp: Slot [15] registered
+2026-12-25T16:35:13.972977+00:00 ws1 kernel: [    0.706925] acpiphp: Slot [16] registered
+2026-12-25T16:35:13.972980+00:00 ws1 kernel: [    0.706993] acpiphp: Slot [17] registered
+2026-12-25T16:35:13.972982+00:00 ws1 kernel: [    0.707070] acpiphp: Slot [18] registered
+2026-12-25T16:35:13.973029+00:00 ws1 kernel: [    0.707142] acpiphp: Slot [19] registered
+2026-12-25T16:35:13.973034+00:00 ws1 kernel: [    0.707211] acpiphp: Slot [20] registered
+2026-12-25T16:35:13.973036+00:00 ws1 kernel: [    0.707308] acpiphp: Slot [21] registered
+2026-12-25T16:35:13.973038+00:00 ws1 kernel: [    0.707383] acpiphp: Slot [22] registered
+2026-12-25T16:35:13.973040+00:00 ws1 kernel: [    0.707454] acpiphp: Slot [23] registered
+2026-12-25T16:35:13.973042+00:00 ws1 kernel: [    0.707525] acpiphp: Slot [24] registered
+2026-12-25T16:35:13.973081+00:00 ws1 kernel: [    0.707594] acpiphp: Slot [25] registered
+2026-12-25T16:35:13.973085+00:00 ws1 kernel: [    0.707629] acpiphp: Slot [26] registered
+2026-12-25T16:35:13.973088+00:00 ws1 kernel: [    0.707737] acpiphp: Slot [27] registered
+2026-12-25T16:35:13.973090+00:00 ws1 kernel: [    0.707828] acpiphp: Slot [28] registered
+2026-12-25T16:35:13.973092+00:00 ws1 kernel: [    0.707910] acpiphp: Slot [29] registered
+2026-12-25T16:35:13.973095+00:00 ws1 kernel: [    0.707982] acpiphp: Slot [30] registered
+2026-12-25T16:35:13.973097+00:00 ws1 kernel: [    0.708056] acpiphp: Slot [31] registered
+2026-12-25T16:35:13.973129+00:00 ws1 kernel: [    0.708261] PCI host bridge to bus 0000:00
+2026-12-25T16:35:13.973133+00:00 ws1 kernel: [    0.708429] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+2026-12-25T16:35:13.973135+00:00 ws1 kernel: [    0.708573] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+2026-12-25T16:35:13.973137+00:00 ws1 kernel: [    0.708636] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+2026-12-25T16:35:13.973139+00:00 ws1 kernel: [    0.708716] pci_bus 0000:00: root bus resource [mem 0x80000000-0xfebfffff window]
+2026-12-25T16:35:13.973141+00:00 ws1 kernel: [    0.708781] pci_bus 0000:00: root bus resource [mem 0x100000000-0x17fffffff window]
+2026-12-25T16:35:13.973166+00:00 ws1 kernel: [    0.708937] pci_bus 0000:00: root bus resource [bus 00-ff]
+2026-12-25T16:35:13.973395+00:00 ws1 kernel: [    0.709678] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000
+2026-12-25T16:35:13.973399+00:00 ws1 kernel: [    0.713842] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100
+2026-12-25T16:35:13.973401+00:00 ws1 kernel: [    0.715707] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180
+2026-12-25T16:35:13.973404+00:00 ws1 kernel: [    0.717092] pci 0000:00:01.1: BAR 4 [io  0xc0c0-0xc0cf]
+2026-12-25T16:35:13.973406+00:00 ws1 kernel: [    0.717679] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+2026-12-25T16:35:13.973408+00:00 ws1 kernel: [    0.717760] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+2026-12-25T16:35:13.973444+00:00 ws1 kernel: [    0.717841] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+2026-12-25T16:35:13.973447+00:00 ws1 kernel: [    0.717912] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+2026-12-25T16:35:13.973450+00:00 ws1 kernel: [    0.718189] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000
+2026-12-25T16:35:13.973459+00:00 ws1 kernel: [    0.718446] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+2026-12-25T16:35:13.973461+00:00 ws1 kernel: [    0.718530] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+2026-12-25T16:35:13.973463+00:00 ws1 kernel: [    0.718775] pci 0000:00:02.0: [1234:1111] type 00 class 0x030000
+2026-12-25T16:35:13.973493+00:00 ws1 kernel: [    0.719281] pci 0000:00:02.0: BAR 0 [mem 0xfd000000-0xfdffffff pref]
+2026-12-25T16:35:13.973497+00:00 ws1 kernel: [    0.719629] pci 0000:00:02.0: BAR 2 [mem 0xfebd0000-0xfebd0fff]
+2026-12-25T16:35:13.973499+00:00 ws1 kernel: [    0.721579] pci 0000:00:02.0: ROM [mem 0xfebc0000-0xfebcffff pref]
+2026-12-25T16:35:13.973501+00:00 ws1 kernel: [    0.721753] pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+2026-12-25T16:35:13.973505+00:00 ws1 kernel: [    0.724157] pci 0000:00:03.0: [1af4:1000] type 00 class 0x020000
+2026-12-25T16:35:13.973508+00:00 ws1 kernel: [    0.724709] pci 0000:00:03.0: BAR 0 [io  0xc080-0xc09f]
+2026-12-25T16:35:13.973550+00:00 ws1 kernel: [    0.725195] pci 0000:00:03.0: BAR 1 [mem 0xfebd1000-0xfebd1fff]
+2026-12-25T16:35:13.973554+00:00 ws1 kernel: [    0.727007] pci 0000:00:03.0: BAR 4 [mem 0xfe000000-0xfe003fff 64bit pref]
+2026-12-25T16:35:13.973557+00:00 ws1 kernel: [    0.728044] pci 0000:00:03.0: ROM [mem 0xfeb40000-0xfeb7ffff pref]
+2026-12-25T16:35:13.973559+00:00 ws1 kernel: [    0.730090] pci 0000:00:04.0: [1af4:1000] type 00 class 0x020000
+2026-12-25T16:35:13.973561+00:00 ws1 kernel: [    0.730492] pci 0000:00:04.0: BAR 0 [io  0xc0a0-0xc0bf]
+2026-12-25T16:35:13.973563+00:00 ws1 kernel: [    0.730917] pci 0000:00:04.0: BAR 1 [mem 0xfebd2000-0xfebd2fff]
+2026-12-25T16:35:13.973566+00:00 ws1 kernel: [    0.731629] pci 0000:00:04.0: BAR 4 [mem 0xfe004000-0xfe007fff 64bit pref]
+2026-12-25T16:35:13.973589+00:00 ws1 kernel: [    0.732219] pci 0000:00:04.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+2026-12-25T16:35:13.973592+00:00 ws1 kernel: [    0.734047] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+2026-12-25T16:35:13.973594+00:00 ws1 kernel: [    0.734520] pci 0000:00:05.0: BAR 0 [io  0xc000-0xc07f]
+2026-12-25T16:35:13.973596+00:00 ws1 kernel: [    0.736019] pci 0000:00:05.0: BAR 1 [mem 0xfebd3000-0xfebd3fff]
+2026-12-25T16:35:13.973598+00:00 ws1 kernel: [    0.737114] pci 0000:00:05.0: BAR 4 [mem 0xfe008000-0xfe00bfff 64bit pref]
+2026-12-25T16:35:13.973600+00:00 ws1 kernel: [    0.744038] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+2026-12-25T16:35:13.973623+00:00 ws1 kernel: [    0.744428] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+2026-12-25T16:35:13.973626+00:00 ws1 kernel: [    0.744727] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+2026-12-25T16:35:13.973629+00:00 ws1 kernel: [    0.744976] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+2026-12-25T16:35:13.973632+00:00 ws1 kernel: [    0.745148] ACPI: PCI: Interrupt link LNKS configured for IRQ 9
+2026-12-25T16:35:13.973635+00:00 ws1 kernel: [    0.747534] iommu: Default domain type: Translated 
+2026-12-25T16:35:13.973637+00:00 ws1 kernel: [    0.747615] iommu: DMA domain TLB invalidation policy: lazy mode 
+2026-12-25T16:35:13.973639+00:00 ws1 kernel: [    0.749576] SCSI subsystem initialized
+2026-12-25T16:35:13.973676+00:00 ws1 kernel: [    0.750073] libata version 3.00 loaded.
+2026-12-25T16:35:13.973680+00:00 ws1 kernel: [    0.750479] ACPI: bus type USB registered
+2026-12-25T16:35:13.973682+00:00 ws1 kernel: [    0.750667] usbcore: registered new interface driver usbfs
+2026-12-25T16:35:13.973684+00:00 ws1 kernel: [    0.750834] usbcore: registered new interface driver hub
+2026-12-25T16:35:13.973686+00:00 ws1 kernel: [    0.750953] usbcore: registered new device driver usb
+2026-12-25T16:35:13.973688+00:00 ws1 kernel: [    0.751222] pps_core: LinuxPPS API ver. 1 registered
+2026-12-25T16:35:13.973711+00:00 ws1 kernel: [    0.751270] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+2026-12-25T16:35:13.973715+00:00 ws1 kernel: [    0.751669] PTP clock support registered
+2026-12-25T16:35:13.973717+00:00 ws1 kernel: [    0.752089] EDAC MC: Ver: 3.0.0
+2026-12-25T16:35:13.973719+00:00 ws1 kernel: [    0.757330] NetLabel: Initializing
+2026-12-25T16:35:13.973721+00:00 ws1 kernel: [    0.757378] NetLabel:  domain hash size = 128
+2026-12-25T16:35:13.973723+00:00 ws1 kernel: [    0.757424] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+2026-12-25T16:35:13.973746+00:00 ws1 kernel: [    0.758077] NetLabel:  unlabeled traffic allowed by default
+2026-12-25T16:35:13.973750+00:00 ws1 kernel: [    0.758213] audit: type=1409 audit(1798216497.580:2): netlabel: auid=0 ses=0 nlbl_domain=(default) nlbl_protocol=unlbl res=1
+2026-12-25T16:35:13.973752+00:00 ws1 kernel: [    0.758326] audit: type=1406 audit(1798216497.580:3): netlabel: auid=0 ses=0 unlbl_accept=1 old=0
+2026-12-25T16:35:13.973754+00:00 ws1 kernel: [    0.760679] mctp: management component transport protocol core
+2026-12-25T16:35:13.973756+00:00 ws1 kernel: [    0.760737] NET: Registered PF_MCTP protocol family
+2026-12-25T16:35:13.973759+00:00 ws1 kernel: [    0.761014] PCI: Using ACPI for IRQ routing
+2026-12-25T16:35:13.973787+00:00 ws1 kernel: [    0.761148] PCI: pci_cache_line_size set to 64 bytes
+2026-12-25T16:35:13.973792+00:00 ws1 kernel: [    0.761369] e820: reserve RAM buffer [mem 0x0009fc00-0x0009ffff]
+2026-12-25T16:35:13.973794+00:00 ws1 kernel: [    0.761439] e820: reserve RAM buffer [mem 0x7ffdd000-0x7fffffff]
+2026-12-25T16:35:13.973796+00:00 ws1 kernel: [    0.761776] pci 0000:00:02.0: vgaarb: setting as boot VGA device
+2026-12-25T16:35:13.973798+00:00 ws1 kernel: [    0.761864] pci 0000:00:02.0: vgaarb: bridge control possible
+2026-12-25T16:35:13.973800+00:00 ws1 kernel: [    0.761942] pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+2026-12-25T16:35:13.973803+00:00 ws1 kernel: [    0.762027] vgaarb: loaded
+2026-12-25T16:35:13.973837+00:00 ws1 kernel: [    0.762859] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+2026-12-25T16:35:13.973842+00:00 ws1 kernel: [    0.762947] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+2026-12-25T16:35:13.973844+00:00 ws1 kernel: [    0.766435] clocksource: Switched to clocksource tsc-early
+2026-12-25T16:35:13.973846+00:00 ws1 kernel: [    0.858431] VFS: Disk quotas dquot_6.6.0
+2026-12-25T16:35:13.973848+00:00 ws1 kernel: [    0.858623] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+2026-12-25T16:35:13.973850+00:00 ws1 kernel: [    0.860218] pnp: PnP ACPI init
+2026-12-25T16:35:13.973878+00:00 ws1 kernel: [    0.863855] pnp 00:02: [dma 2]
+2026-12-25T16:35:13.973881+00:00 ws1 kernel: [    0.864303] pnp: PnP ACPI: found 6 devices
+2026-12-25T16:35:13.973883+00:00 ws1 kernel: [    0.877403] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+2026-12-25T16:35:13.973886+00:00 ws1 kernel: [    0.878212] NET: Registered PF_INET protocol family
+2026-12-25T16:35:13.973888+00:00 ws1 kernel: [    0.880442] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+2026-12-25T16:35:13.973890+00:00 ws1 kernel: [    0.902344] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+2026-12-25T16:35:13.973892+00:00 ws1 kernel: [    0.903222] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+2026-12-25T16:35:13.973915+00:00 ws1 kernel: [    0.903707] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+2026-12-25T16:35:13.973918+00:00 ws1 kernel: [    0.905488] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+2026-12-25T16:35:13.973920+00:00 ws1 kernel: [    0.905830] TCP: Hash tables configured (established 16384 bind 16384)
+2026-12-25T16:35:13.973922+00:00 ws1 kernel: [    0.908667] MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+2026-12-25T16:35:13.973924+00:00 ws1 kernel: [    0.909071] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+2026-12-25T16:35:13.973926+00:00 ws1 kernel: [    0.909375] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+2026-12-25T16:35:13.973951+00:00 ws1 kernel: [    0.910487] NET: Registered PF_UNIX/PF_LOCAL protocol family
+2026-12-25T16:35:13.973954+00:00 ws1 kernel: [    0.910839] NET: Registered PF_XDP protocol family
+2026-12-25T16:35:13.973957+00:00 ws1 kernel: [    0.911541] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+2026-12-25T16:35:13.973959+00:00 ws1 kernel: [    0.911617] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+2026-12-25T16:35:13.973961+00:00 ws1 kernel: [    0.911674] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+2026-12-25T16:35:13.973963+00:00 ws1 kernel: [    0.911748] pci_bus 0000:00: resource 7 [mem 0x80000000-0xfebfffff window]
+2026-12-25T16:35:13.973987+00:00 ws1 kernel: [    0.911817] pci_bus 0000:00: resource 8 [mem 0x100000000-0x17fffffff window]
+2026-12-25T16:35:13.973990+00:00 ws1 kernel: [    0.912194] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+2026-12-25T16:35:13.973992+00:00 ws1 kernel: [    0.912303] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+2026-12-25T16:35:13.973994+00:00 ws1 kernel: [    0.912461] PCI: CLS 0 bytes, default 64
+2026-12-25T16:35:13.973997+00:00 ws1 kernel: [    0.915049] Trying to unpack rootfs image as initramfs...
+2026-12-25T16:35:13.973999+00:00 ws1 kernel: [    0.922724] Initialise system trusted keyrings
+2026-12-25T16:35:13.974001+00:00 ws1 kernel: [    0.924006] Key type blacklist registered
+2026-12-25T16:35:13.974026+00:00 ws1 kernel: [    0.928898] workingset: timestamp_bits=36 max_order=19 bucket_order=0
+2026-12-25T16:35:13.974029+00:00 ws1 kernel: [    0.945157] zbud: loaded
+2026-12-25T16:35:13.974032+00:00 ws1 kernel: [    0.947932] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+2026-12-25T16:35:13.974034+00:00 ws1 kernel: [    0.954963] fuse: init (API version 7.38)
+2026-12-25T16:35:13.974036+00:00 ws1 kernel: [    0.977034] Key type asymmetric registered
+2026-12-25T16:35:13.974038+00:00 ws1 kernel: [    0.977161] Asymmetric key parser 'x509' registered
+2026-12-25T16:35:13.974061+00:00 ws1 kernel: [    1.345924] Freeing initrd memory: 8684K
+2026-12-25T16:35:13.974064+00:00 ws1 kernel: [    1.444888] alg: self-tests for CTR-KDF (hmac(sha256)) passed
+2026-12-25T16:35:13.974066+00:00 ws1 kernel: [    1.445304] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+2026-12-25T16:35:13.974068+00:00 ws1 kernel: [    1.446140] io scheduler mq-deadline registered
+2026-12-25T16:35:13.974070+00:00 ws1 kernel: [    1.448389] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+2026-12-25T16:35:13.974072+00:00 ws1 kernel: [    1.451217] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+2026-12-25T16:35:13.974074+00:00 ws1 kernel: [    1.453123] ACPI: button: Power Button [PWRF]
+2026-12-25T16:35:13.974104+00:00 ws1 kernel: [    1.534845] ACPI: \_SB_.LNKC: Enabled at IRQ 11
+2026-12-25T16:35:13.974107+00:00 ws1 kernel: [    1.621118] ACPI: \_SB_.LNKD: Enabled at IRQ 10
+2026-12-25T16:35:13.974109+00:00 ws1 kernel: [    1.708261] ACPI: \_SB_.LNKA: Enabled at IRQ 10
+2026-12-25T16:35:13.974112+00:00 ws1 kernel: [    1.709672] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+2026-12-25T16:35:13.974114+00:00 ws1 kernel: [    1.731610] 00:04: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+2026-12-25T16:35:13.974116+00:00 ws1 kernel: [    1.740871] Linux agpgart interface v0.103
+2026-12-25T16:35:13.974139+00:00 ws1 kernel: [    1.756463] loop: module loaded
+2026-12-25T16:35:13.974145+00:00 ws1 kernel: [    1.758164] ata_piix 0000:00:01.1: version 2.13
+2026-12-25T16:35:13.974147+00:00 ws1 kernel: [    1.762526] scsi host0: ata_piix
+2026-12-25T16:35:13.974149+00:00 ws1 kernel: [    1.763852] scsi host1: ata_piix
+2026-12-25T16:35:13.974151+00:00 ws1 kernel: [    1.764109] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc0c0 irq 14
+2026-12-25T16:35:13.974341+00:00 ws1 kernel: [    1.764199] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc0c8 irq 15
+2026-12-25T16:35:13.974373+00:00 ws1 kernel: [    1.765556] tun: Universal TUN/TAP device driver, 1.6
+2026-12-25T16:35:13.974376+00:00 ws1 kernel: [    1.767584] PPP generic driver version 2.4.2
+2026-12-25T16:35:13.974379+00:00 ws1 kernel: [    1.768140] VFIO - User Level meta-driver version: 0.3
+2026-12-25T16:35:13.974381+00:00 ws1 kernel: [    1.769747] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+2026-12-25T16:35:13.974383+00:00 ws1 kernel: [    1.771558] serio: i8042 KBD port at 0x60,0x64 irq 1
+2026-12-25T16:35:13.974385+00:00 ws1 kernel: [    1.771708] serio: i8042 AUX port at 0x60,0x64 irq 12
+2026-12-25T16:35:13.974387+00:00 ws1 kernel: [    1.772518] mousedev: PS/2 mouse device common for all mice
+2026-12-25T16:35:13.974444+00:00 ws1 kernel: [    1.774022] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+2026-12-25T16:35:13.974450+00:00 ws1 kernel: [    1.774828] rtc_cmos 00:05: RTC can wake from S4
+2026-12-25T16:35:13.974460+00:00 ws1 kernel: [    1.777800] rtc_cmos 00:05: registered as rtc0
+2026-12-25T16:35:13.974463+00:00 ws1 kernel: [    1.778147] rtc_cmos 00:05: setting system clock to 2026-12-25T16:34:59 UTC (1798216499)
+2026-12-25T16:35:13.974465+00:00 ws1 kernel: [    1.778926] rtc_cmos 00:05: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+2026-12-25T16:35:13.974493+00:00 ws1 kernel: [    1.779063] i2c_dev: i2c /dev entries driver
+2026-12-25T16:35:13.974522+00:00 ws1 kernel: [    1.779432] device-mapper: uevent: version 1.0.3
+2026-12-25T16:35:13.974525+00:00 ws1 kernel: [    1.779863] device-mapper: ioctl: 4.47.0-ioctl (2022-07-28) initialised: dm-devel@redhat.com
+2026-12-25T16:35:13.974527+00:00 ws1 kernel: [    1.780108] ledtrig-cpu: registered to indicate activity on CPUs
+2026-12-25T16:35:13.974529+00:00 ws1 kernel: [    1.780436] hid: raw HID events driver (C) Jiri Kosina
+2026-12-25T16:35:13.974531+00:00 ws1 kernel: [    1.781030] drop_monitor: Initializing network drop monitor service
+2026-12-25T16:35:13.974534+00:00 ws1 kernel: [    1.840311] NET: Registered PF_INET6 protocol family
+2026-12-25T16:35:13.974536+00:00 ws1 kernel: [    1.906957] Segment Routing with IPv6
+2026-12-25T16:35:13.974559+00:00 ws1 kernel: [    1.907245] In-situ OAM (IOAM) with IPv6
+2026-12-25T16:35:13.974562+00:00 ws1 kernel: [    1.908048] NET: Registered PF_PACKET protocol family
+2026-12-25T16:35:13.974564+00:00 ws1 kernel: [    1.908569] Key type dns_resolver registered
+2026-12-25T16:35:13.974567+00:00 ws1 kernel: [    1.910132] IPI shorthand broadcast: enabled
+2026-12-25T16:35:13.974569+00:00 ws1 kernel: [    1.910512] sched_clock: Marking stable (1892242652, 16501313)->(1915533289, -6789324)
+2026-12-25T16:35:13.974571+00:00 ws1 kernel: [    1.911348] registered taskstats version 1
+2026-12-25T16:35:13.974594+00:00 ws1 kernel: [    1.911715] Loading compiled-in X.509 certificates
+2026-12-25T16:35:13.974597+00:00 ws1 kernel: [    1.926032] ata2: found unknown device (class 0)
+2026-12-25T16:35:13.974599+00:00 ws1 kernel: [    1.929453] ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+2026-12-25T16:35:13.974601+00:00 ws1 kernel: [    1.937790] tsc: Refined TSC clocksource calibration: 999.995 MHz
+2026-12-25T16:35:13.974603+00:00 ws1 kernel: [    1.938065] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x1cd424c4a68, max_idle_ns: 881590510633 ns
+2026-12-25T16:35:13.974606+00:00 ws1 kernel: [    1.938291] clocksource: Switched to clocksource tsc
+2026-12-25T16:35:14.006540+00:00 ws1 rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2302.0]
+2026-12-25T16:35:14.048445+00:00 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="326" x-info="https://www.rsyslog.com"] start
+2026-12-25T16:35:14.049558+00:00 ws1 kernel: [    1.939223] scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+2026-12-25T16:35:14.049583+00:00 ws1 kernel: [    1.983136] sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+2026-12-25T16:35:14.049586+00:00 ws1 kernel: [    1.998631] Loaded X.509 cert 'GK Astra: Astra Linux: 4470d7e3af2e0b81fe8769e4c223da77c5200009'
+2026-12-25T16:35:14.049588+00:00 ws1 kernel: [    2.001861] zswap: loaded using pool lzo/zbud
+2026-12-25T16:35:14.049590+00:00 ws1 kernel: [    2.003037] Key type .fscrypt registered
+2026-12-25T16:35:14.049592+00:00 ws1 kernel: [    2.003094] Key type fscrypt-provisioning registered
+2026-12-25T16:35:14.049596+00:00 ws1 kernel: [    2.017922] cdrom: Uniform CD-ROM driver Revision: 3.20
+2026-12-25T16:35:14.049718+00:00 ws1 kernel: [    2.046054] sr 1:0:0:0: Attached scsi CD-ROM sr0
+2026-12-25T16:35:14.049723+00:00 ws1 kernel: [    2.049009] sr 1:0:0:0: Attached scsi generic sg0 type 5
+2026-12-25T16:35:14.049725+00:00 ws1 kernel: [    2.070937] Key type encrypted registered
+2026-12-25T16:35:14.049727+00:00 ws1 kernel: [    2.084840] powernow_k8: Power state transitions not supported
+2026-12-25T16:35:14.049729+00:00 ws1 kernel: [    2.085840] RAS: Correctable Errors collector initialized.
+2026-12-25T16:35:14.049730+00:00 ws1 kernel: [    2.086933] clk: Disabling unused clocks
+2026-12-25T16:35:14.049760+00:00 ws1 kernel: [    2.157552] parsec: loading out-of-tree module taints kernel.
+2026-12-25T16:35:14.049763+00:00 ws1 kernel: [    2.171875] PARSEC: Initializing...
+2026-12-25T16:35:14.049765+00:00 ws1 kernel: [    2.172416] pdpl_max_idx=2
+2026-12-25T16:35:14.049768+00:00 ws1 kernel: [    2.172560] pdpl_max_idx=3
+2026-12-25T16:35:14.049771+00:00 ws1 kernel: [    2.172804] pdpl_max_idx=4
+2026-12-25T16:35:14.049827+00:00 ws1 kernel: [    2.172846] pdpl_max_idx=5
+2026-12-25T16:35:14.049862+00:00 ws1 kernel: [    2.173525] audit: type=1410 audit(1798216499.892:4): netlabel: auid=4294967295 ses=4294967295 subj=unknown nlbl_domain=(default) res=1
+2026-12-25T16:35:14.049867+00:00 ws1 kernel: [    2.173830] PARSEC: Initialized
+2026-12-25T16:35:14.049869+00:00 ws1 kernel: [    2.173899] audit: type=1418 audit(1798216499.892:5): netlabel: auid=4294967295 ses=4294967295 subj=unknown calipso_doi=1 calipso_type=pass res=1
+2026-12-25T16:35:14.049872+00:00 ws1 kernel: [    2.173982] audit: type=1409 audit(1798216499.892:6): netlabel: auid=4294967295 ses=4294967295 subj=unknown nlbl_domain=(default) nlbl_protocol=calipso calipso_doi=1 res=1
+2026-12-25T16:35:14.049874+00:00 ws1 kernel: [    2.191587] Freeing unused decrypted memory: 2036K
+2026-12-25T16:35:14.049876+00:00 ws1 kernel: [    2.235209] Freeing unused kernel image (initmem) memory: 2952K
+2026-12-25T16:35:14.049906+00:00 ws1 kernel: [    2.235444] Write protecting the kernel read-only data: 32768k
+2026-12-25T16:35:14.049909+00:00 ws1 kernel: [    2.237891] Freeing unused kernel image (text/rodata gap) memory: 2036K
+2026-12-25T16:35:14.049911+00:00 ws1 kernel: [    2.238669] Freeing unused kernel image (rodata/data gap) memory: 1592K
+2026-12-25T16:35:14.049912+00:00 ws1 kernel: [    2.242772] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+2026-12-25T16:35:14.049914+00:00 ws1 kernel: [    2.242978] Run /init as init process
+2026-12-25T16:35:14.049916+00:00 ws1 kernel: [    2.243012]   with arguments:
+2026-12-25T16:35:14.049944+00:00 ws1 kernel: [    2.243024]     /init
+2026-12-25T16:35:14.049946+00:00 ws1 kernel: [    2.243036]   with environment:
+2026-12-25T16:35:14.049948+00:00 ws1 kernel: [    2.243048]     HOME=/
+2026-12-25T16:35:14.049950+00:00 ws1 kernel: [    2.243053]     TERM=linux
+2026-12-25T16:35:14.049952+00:00 ws1 kernel: [    3.846105] virtio_blk virtio2: 1/0/0 default/read/poll queues
+2026-12-25T16:35:14.049954+00:00 ws1 kernel: [    3.900996] virtio_blk virtio2: [vda] 83886080 512-byte logical blocks (42.9 GB/40.0 GiB)
+2026-12-25T16:35:14.049955+00:00 ws1 kernel: [    4.837753] EXT4-fs (vda): mounted filesystem with ordered data mode. Quota mode: none.
+2026-12-25T16:35:14.049976+00:00 ws1 kernel: [    4.997837] input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input3
+2026-12-25T16:35:14.049986+00:00 ws1 kernel: [    5.521837] audit: type=1334 audit(1798216503.236:7): prog-id=1 op=LOAD
+2026-12-25T16:35:14.049988+00:00 ws1 kernel: [    5.522493] audit: type=1300 audit(1798216503.236:7): arch=c000003e syscall=321 success=yes exit=8 a0=5 a1=7fff9821f670 a2=90 a3=7 items=0 ppid=0 pid=1 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd" exe="/usr/lib/systemd/systemd" subj=0:0:0:0:0 key=(null)
+2026-12-25T16:35:14.049992+00:00 ws1 kernel: [    5.522903] audit: type=1327 audit(1798216503.236:7): proctitle="/sbin/init"
+2026-12-25T16:35:14.049994+00:00 ws1 kernel: [    5.523524] audit: type=1334 audit(1798216503.240:8): prog-id=1 op=UNLOAD
+2026-12-25T16:35:14.049996+00:00 ws1 kernel: [    7.364560] kauditd_printk_skb: 4 callbacks suppressed
+2026-12-25T16:35:14.050016+00:00 ws1 kernel: [    7.364648] audit: type=1400 audit(1798216505.080:11): parsec=granted fn=sys_chlbl subject=0:0:0:0:0 object=0:0:0:4:0 path="/" requested=c pid=1 comm="systemd" name="UNIX" dev="sockfs" ino=13901
+2026-12-25T16:35:14.050021+00:00 ws1 kernel: [    7.365196] audit: type=1300 audit(1798216505.080:11): arch=c000003e syscall=16 success=yes exit=0 a0=e a1=15 a2=7fff98220010 a3=773f7e12ef98 items=0 ppid=0 pid=1 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd" exe="/usr/lib/systemd/systemd" subj=0:0:0:0:0 key=(null)
+2026-12-25T16:35:14.050024+00:00 ws1 kernel: [    7.365419] audit: type=1327 audit(1798216505.080:11): proctitle="/sbin/init"
+2026-12-25T16:35:14.050203+00:00 ws1 kernel: [    7.469111] audit: type=1335 audit(1798216505.184:12): pid=1 uid=0 auid=4294967295 tty=(none) ses=4294967295 subj=0:0:0:0:0 comm="systemd" exe="/usr/lib/systemd/systemd" nl-mcgrp=1 op=connect res=1
+2026-12-25T16:35:14.050207+00:00 ws1 kernel: [    7.469631] audit: type=1300 audit(1798216505.184:12): arch=c000003e syscall=49 success=yes exit=0 a0=22 a1=5d5fa2ee2c50 a2=c a3=7fff9821f8c0 items=0 ppid=0 pid=1 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd" exe="/usr/lib/systemd/systemd" subj=0:0:0:0:0 key=(null)
+2026-12-25T16:35:14.050235+00:00 ws1 kernel: [    7.469849] audit: type=1327 audit(1798216505.184:12): proctitle="/sbin/init"
+2026-12-25T16:35:14.050244+00:00 ws1 kernel: [    8.703729] ACPI: bus type drm_connector registered
+2026-12-25T16:35:14.050247+00:00 ws1 kernel: [    8.876402] audit: type=1334 audit(1798216506.572:13): prog-id=3 op=LOAD
+2026-12-25T16:35:14.050249+00:00 ws1 kernel: [    8.884295] audit: type=1300 audit(1798216506.572:13): arch=c000003e syscall=321 success=yes exit=40 a0=5 a1=7fff9821f1d0 a2=90 a3=4 items=0 ppid=0 pid=1 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd" exe="/usr/lib/systemd/systemd" subj=0:0:0:0:0 key=(null)
+2026-12-25T16:35:14.050252+00:00 ws1 kernel: [    8.884860] audit: type=1327 audit(1798216506.572:13): proctitle="/sbin/init"
+2026-12-25T16:35:14.050284+00:00 ws1 kernel: [    8.888065] audit: type=1334 audit(1798216506.604:14): prog-id=4 op=LOAD
+2026-12-25T16:35:14.050334+00:00 ws1 kernel: [   10.037910] EXT4-fs (vda): re-mounted. Quota mode: none.
+2026-12-25T16:35:14.050337+00:00 ws1 kernel: [   12.440943] pdpl_max_idx=6
+2026-12-25T16:35:14.050339+00:00 ws1 kernel: [   12.449789] kauditd_printk_skb: 8 callbacks suppressed
+2026-12-25T16:35:14.050341+00:00 ws1 kernel: [   12.449813] audit: type=1400 audit(1798216510.168:17): parsec=granted fn=sys_chlbl subject=0:0:0:0:0 object=0:0:0:80:0 path="/etc/systemd/system" requested=c pid=274 comm="pdpl-file" name="system" dev="vda" ino=866
+2026-12-25T16:35:14.050344+00:00 ws1 kernel: [   12.864868] audit: type=1400 audit(1798216510.580:18): parsec=granted fn=sys_chlbl subject=0:0:0:0:0 object=0:0:0:80:0 path="/etc/systemd/user" requested=c pid=280 comm="pdpl-file" name="user" dev="vda" ino=900
+2026-12-25T16:35:14.050368+00:00 ws1 kernel: [   14.880522] capability: warning: `(s-daemon)' uses 32-bit capabilities (legacy support in use)
+2026-12-25T16:35:14.116468+00:00 ws1 systemd[1]: Started rsyslog.service - System Logging Service.
+2026-12-25T16:35:15.109551+00:00 ws1 systemd[1]: e2scrub_reap.service: Deactivated successfully.
+2026-12-25T16:35:15.112655+00:00 ws1 systemd[1]: Finished e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots.
+2026-12-25T16:35:15.457157+00:00 ws1 systemd[1]: Finished systemd-user-sessions.service - Permit User Sessions.
+2026-12-25T16:35:15.782761+00:00 ws1 systemd[1]: Found device dev-ttyS0.device - /dev/ttyS0.
+2026-12-25T16:35:16.110981+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-getty.slice/getty@tty1.service
+2026-12-25T16:35:16.156120+00:00 ws1 systemd[1]: Started getty@tty1.service - Getty on tty1.
+2026-12-25T16:35:16.199861+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-serial\x2dgetty.slice/serial-getty@ttyS0.service
+2026-12-25T16:35:16.261499+00:00 ws1 systemd[1]: Started serial-getty@ttyS0.service - Serial Getty on ttyS0.
+2026-12-25T16:35:16.280886+00:00 ws1 systemd[1]: Reached target getty.target - Login Prompts.
+2026-12-25T16:35:16.396896+00:00 ws1 systemd[1]: Started systemd-logind.service - User Login Management.
+2026-12-25T16:35:17.164372+00:00 ws1 lab-node[362]: lo               UNKNOWN        127.0.0.1/8
+2026-12-25T16:35:17.180990+00:00 ws1 lab-node[362]: eth0             UP             10.0.2.15/24
+2026-12-25T16:35:17.185258+00:00 ws1 lab-node[362]: eth1             UP             10.10.0.2/24 192.168.56.11/24
+2026-12-25T16:35:17.197924+00:00 ws1 systemd[1]: Finished lab-node.service - Configure the course lab adapters and SSH key.
+2026-12-25T16:35:17.236680+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/ssh.service
+2026-12-25T16:35:17.281125+00:00 ws1 systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+2026-12-25T16:35:18.144235+00:00 ws1 parsec_systemd_init[325]: Set up PARSEC ENV...done.
+2026-12-25T16:35:18.213144+00:00 ws1 systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+2026-12-25T16:35:18.305454+00:00 ws1 parsec_systemd_init[325]: Clear Private Directory...done.
+2026-12-25T16:35:18.518695+00:00 ws1 parsec_systemd_init[325]: Setting default audit...
+2026-12-25T16:35:18.528502+00:00 ws1 parsec_systemd_init[379]:    1 0:0
+2026-12-25T16:35:18.534094+00:00 ws1 parsec_systemd_init[325]: done.
+2026-12-25T16:35:18.608954+00:00 ws1 parsec_systemd_init[325]: Set NO CHMOD +X flag...done.
+2026-12-25T16:35:18.818106+00:00 ws1 systemd[1]: Reloading.
+2026-12-25T16:35:19.127260+00:00 ws1 (udev-worker)[283]: sr0: Process '/usr/sbin/astra-pdac-helper "log" "usb-storage-connected" "" "" "QEMU_DVD-ROM_QM00003" "QEMU\x20DVD-ROM\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20" "" "" "" "block" "2097151" "512" "" "connect" "/devices/pci0000:00/0000:00:01.1/ata2/host1/target1:0:0/1:0:0:0/block/sr0"' failed with exit code 1.
+2026-12-25T16:35:22.519330+00:00 ws1 kernel: [   24.793241] piix4_smbus 0000:00:01.3: SMBus Host Controller at 0x700, revision 0
+2026-12-25T16:35:22.883271+00:00 ws1 kernel: [   25.158709] cryptd: max_cpu_qlen set to 1000
+2026-12-25T16:35:23.091372+00:00 ws1 kernel: [   25.367896] Floppy drive(s): fd0 is 2.88M AMI BIOS
+2026-12-25T16:35:23.139663+00:00 ws1 kernel: [   25.413713] FDC 0 is a S82078B
+2026-12-25T16:35:23.199098+00:00 ws1 kernel: [   25.474417] parport_pc 00:03: reported by Plug and Play ACPI
+2026-12-25T16:35:23.199187+00:00 ws1 kernel: [   25.474985] parport0: PC-style at 0x378, irq 7 [PCSPP,TRISTATE]
+2026-12-25T16:35:23.211740+00:00 ws1 kernel: [   25.489057] AVX2 version of gcm_enc/dec engaged.
+2026-12-25T16:35:23.267665+00:00 ws1 kernel: [   25.541850] AES CTR mode by8 optimization enabled
+2026-12-25T16:35:24.147005+00:00 ws1 kernel: [   26.424159] bochs-drm 0000:00:02.0: vgaarb: deactivate vga console
+2026-12-25T16:35:24.167343+00:00 ws1 kernel: [   26.442103] Console: switching to colour dummy device 80x25
+2026-12-25T16:35:24.183378+00:00 ws1 kernel: [   26.459113] [drm] Found bochs VGA, ID 0xb0c5.
+2026-12-25T16:35:24.183476+00:00 ws1 kernel: [   26.459230] [drm] Framebuffer size 16384 kB @ 0xfd000000, mmio @ 0xfebd0000.
+2026-12-25T16:35:24.283687+00:00 ws1 kernel: [   26.557711] [drm] Found EDID data blob.
+2026-12-25T16:35:24.335632+00:00 ws1 kernel: [   26.612942] [drm] Initialized bochs-drm 1.0.0 20130925 for 0000:00:02.0 on minor 0
+2026-12-25T16:35:25.011682+00:00 ws1 kernel: [   27.284888] ppdev: user-space parallel port driver
+2026-12-25T16:35:25.211625+00:00 ws1 kernel: [   27.487288] fbcon: bochs-drmdrmfb (fb0) is primary device
+2026-12-25T16:35:25.271640+00:00 ws1 kernel: [   27.547387] Console: switching to colour frame buffer device 160x50
+2026-12-25T16:35:25.287458+00:00 ws1 kernel: [   27.561658] bochs-drm 0000:00:02.0: [drm] fb0: bochs-drmdrmfb frame buffer device
+2026-12-25T16:35:25.357136+00:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+2026-12-25T16:35:25.374376+00:00 ws1 (udev-worker)[302]: fd0: Process '/usr/sbin/astra-pdac-helper "log" "usb-storage-connected" "" "" "" "" "" "" "" "block" "8" "512" "" "connect" "/devices/platform/floppy.0/block/fd0"' failed with exit code 1.
+2026-12-25T16:35:25.499595+00:00 ws1 systemd[1]: Finished parsec.service - Initialize Parsec Subsystem.
+2026-12-25T16:35:25.632302+00:00 ws1 systemd[1]: Reached target multi-user.target - Multi-User System.
+2026-12-25T16:35:25.640158+00:00 ws1 systemd[1]: Listening on systemd-rfkill.socket - Load/Save RF Kill Switch Status /dev/rfkill Watch.
+2026-12-25T16:35:25.652251+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-update-utmp-runlevel.service
+2026-12-25T16:35:25.684319+00:00 ws1 systemd[1]: Starting systemd-update-utmp-runlevel.service - Record Runlevel Change in UTMP...
+2026-12-25T16:35:25.903636+00:00 ws1 kernel: [   28.177898] kvm: Nested Virtualization enabled
+2026-12-25T16:35:25.903729+00:00 ws1 kernel: [   28.178062] SVM: kvm: Nested Paging enabled
+2026-12-25T16:35:25.903735+00:00 ws1 kernel: [   28.178286] SVM: Virtual GIF supported
+2026-12-25T16:35:25.903738+00:00 ws1 kernel: [   28.178336] SVM: PMU virtualization is disabled
+2026-12-25T16:35:25.909841+00:00 ws1 systemd[1]: systemd-update-utmp-runlevel.service: Deactivated successfully.
+2026-12-25T16:35:25.916282+00:00 ws1 systemd[1]: Finished systemd-update-utmp-runlevel.service - Record Runlevel Change in UTMP.
+2026-12-25T16:35:25.929458+00:00 ws1 systemd[1]: Startup finished in 5.166s (kernel) + 23.023s (userspace) = 28.189s.
+2026-12-25T16:35:26.882337+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:35:26.888002+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f846c0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:35:26.994871+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+2026-12-25T16:35:27.000167+00:00 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:35:27.005112+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:35:27.027477+00:00 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:35:27.113407+00:00 ws1 systemd-user-runtime-dir[445]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+2026-12-25T16:35:27.124426+00:00 ws1 systemd-user-runtime-dir[445]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:35:27.147256+00:00 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:35:27.162384+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+2026-12-25T16:35:27.189552+00:00 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:35:28.943165+00:00 ws1 systemd[446]: Queued start job for default target default.target.
+2026-12-25T16:35:29.000210+00:00 ws1 systemd[446]: Created slice app.slice - User Application Slice.
+2026-12-25T16:35:29.003356+00:00 ws1 systemd[446]: Reached target paths.target - Paths.
+2026-12-25T16:35:29.005273+00:00 ws1 systemd[446]: Reached target timers.target - Timers.
+2026-12-25T16:35:29.033111+00:00 ws1 systemd[446]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:35:29.041208+00:00 ws1 systemd[446]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:35:29.044916+00:00 ws1 systemd[446]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:35:29.049405+00:00 ws1 systemd[446]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:35:29.053121+00:00 ws1 systemd[446]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:35:29.057183+00:00 ws1 systemd[446]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:35:29.180452+00:00 ws1 systemd[446]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:35:29.185098+00:00 ws1 systemd[446]: Reached target sockets.target - Sockets.
+2026-12-25T16:35:29.187022+00:00 ws1 systemd[446]: Reached target basic.target - Basic System.
+2026-12-25T16:35:29.194039+00:00 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:35:29.214874+00:00 ws1 systemd[446]: Reached target default.target - Main User Target.
+2026-12-25T16:35:29.220080+00:00 ws1 systemd[446]: Startup finished in 1.332s.
+2026-12-25T16:35:29.221409+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-1.scope
+2026-12-25T16:35:29.232155+00:00 ws1 systemd[1]: Started session-1.scope - Session 1 of User lab.
+2026-12-25T16:35:30.270381+00:00 ws1 systemd[1]: session-1.scope: Deactivated successfully.
+2026-12-25T16:35:35.624506+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-3.scope
+2026-12-25T16:35:35.627783+00:00 ws1 systemd[1]: Started session-3.scope - Session 3 of User lab.
+2026-12-25T16:35:38.145081+00:00 ws1 systemd[1]: session-3.scope: Deactivated successfully.
+2026-12-25T16:35:38.149546+00:00 ws1 systemd[1]: session-3.scope: Consumed 2.130s CPU time.
+2026-12-25T16:35:42.090908+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-4.scope
+2026-12-25T16:35:42.122405+00:00 ws1 systemd[1]: Started session-4.scope - Session 4 of User lab.
+2026-12-25T16:35:44.000537+00:00 ws1 systemd[1]: session-4.scope: Deactivated successfully.
+2026-12-25T16:35:44.663959+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-5.scope
+2026-12-25T16:35:44.678931+00:00 ws1 systemd[1]: Started session-5.scope - Session 5 of User lab.
+2026-12-25T16:35:53.446440+00:00 ws1 systemd[1]: session-5.scope: Deactivated successfully.
+2026-12-25T16:35:53.461226+00:00 ws1 systemd[1]: session-5.scope: Consumed 7.979s CPU time.
+2026-12-25T16:36:01.100914+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-6.scope
+2026-12-25T16:36:01.125356+00:00 ws1 systemd[1]: Started session-6.scope - Session 6 of User lab.
+2026-12-25T16:36:02.121571+00:00 ws1 systemd[1]: session-6.scope: Deactivated successfully.
+2026-12-25T16:36:12.399999+00:00 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:36:12.476807+00:00 ws1 systemd[446]: Activating special unit exit.target...
+2026-12-25T16:36:12.499870+00:00 ws1 systemd[446]: Stopped target default.target - Main User Target.
+2026-12-25T16:36:12.507218+00:00 ws1 systemd[446]: Stopped target basic.target - Basic System.
+2026-12-25T16:36:12.514463+00:00 ws1 systemd[446]: Stopped target paths.target - Paths.
+2026-12-25T16:36:12.521825+00:00 ws1 systemd[446]: Stopped target sockets.target - Sockets.
+2026-12-25T16:36:12.522980+00:00 ws1 systemd[446]: Stopped target timers.target - Timers.
+2026-12-25T16:36:12.534222+00:00 ws1 systemd[446]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:36:12.541847+00:00 ws1 systemd[446]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:36:12.546577+00:00 ws1 systemd[446]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:36:12.549623+00:00 ws1 systemd[446]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:36:12.553055+00:00 ws1 systemd[446]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:36:12.557253+00:00 ws1 systemd[446]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:36:12.566469+00:00 ws1 systemd[446]: Removed slice app.slice - User Application Slice.
+2026-12-25T16:36:12.570545+00:00 ws1 systemd[446]: Reached target shutdown.target - Shutdown.
+2026-12-25T16:36:12.578918+00:00 ws1 systemd[446]: Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:36:12.584387+00:00 ws1 systemd[446]: Reached target exit.target - Exit the Session.
+2026-12-25T16:36:12.660517+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:36:12.668278+00:00 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:36:12.687821+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 2.000s CPU time.
+2026-12-25T16:36:12.790545+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:36:12.840642+00:00 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:36:12.916636+00:00 ws1 systemd-user-runtime-dir[654]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:36:12.934060+00:00 ws1 systemd-user-runtime-dir[654]: pdpl-setup: Will remove soft link /run/user/1000
+2026-12-25T16:36:12.954543+00:00 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:36:12.969157+00:00 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:36:12.972782+00:00 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:36:12.995813+00:00 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:36:13.000408+00:00 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 14.688s CPU time.
+2026-12-25T16:36:32.660900+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:36:32.664189+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f7b070), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:36:32.779417+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+2026-12-25T16:36:32.786759+00:00 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:36:32.793057+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:36:32.827038+00:00 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:36:32.922954+00:00 ws1 systemd-user-runtime-dir[658]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+2026-12-25T16:36:32.936694+00:00 ws1 systemd-user-runtime-dir[658]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:36:32.967199+00:00 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:36:32.982126+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+2026-12-25T16:36:33.012316+00:00 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:36:34.658361+00:00 ws1 systemd[659]: Queued start job for default target default.target.
+2026-12-25T16:36:34.698638+00:00 ws1 systemd[659]: Created slice app.slice - User Application Slice.
+2026-12-25T16:36:34.706209+00:00 ws1 systemd[659]: Reached target paths.target - Paths.
+2026-12-25T16:36:34.711914+00:00 ws1 systemd[659]: Reached target timers.target - Timers.
+2026-12-25T16:36:34.753199+00:00 ws1 systemd[659]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:36:34.758781+00:00 ws1 systemd[659]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:36:34.766453+00:00 ws1 systemd[659]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:36:34.774475+00:00 ws1 systemd[659]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:36:34.783770+00:00 ws1 systemd[659]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:36:34.792705+00:00 ws1 systemd[659]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:36:34.915157+00:00 ws1 systemd[659]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:36:34.919210+00:00 ws1 systemd[659]: Reached target sockets.target - Sockets.
+2026-12-25T16:36:34.921591+00:00 ws1 systemd[659]: Reached target basic.target - Basic System.
+2026-12-25T16:36:34.949266+00:00 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:36:34.950689+00:00 ws1 systemd[659]: Reached target default.target - Main User Target.
+2026-12-25T16:36:34.952001+00:00 ws1 systemd[659]: Startup finished in 1.176s.
+2026-12-25T16:36:34.952993+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-7.scope
+2026-12-25T16:36:34.972982+00:00 ws1 systemd[1]: Started session-7.scope - Session 7 of User lab.
+2026-12-25T16:36:35.832810+00:00 ws1 systemd[1]: session-7.scope: Deactivated successfully.
+2026-12-25T16:36:46.121423+00:00 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:36:46.130507+00:00 ws1 systemd[659]: Activating special unit exit.target...
+2026-12-25T16:36:46.144709+00:00 ws1 systemd[659]: Stopped target default.target - Main User Target.
+2026-12-25T16:36:46.153653+00:00 ws1 systemd[659]: Stopped target basic.target - Basic System.
+2026-12-25T16:36:46.161443+00:00 ws1 systemd[659]: Stopped target paths.target - Paths.
+2026-12-25T16:36:46.166632+00:00 ws1 systemd[659]: Stopped target sockets.target - Sockets.
+2026-12-25T16:36:46.173299+00:00 ws1 systemd[659]: Stopped target timers.target - Timers.
+2026-12-25T16:36:46.176379+00:00 ws1 systemd[659]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:36:46.180542+00:00 ws1 systemd[659]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:36:46.188118+00:00 ws1 systemd[659]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:36:46.190618+00:00 ws1 systemd[659]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:36:46.197933+00:00 ws1 systemd[659]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:36:46.200849+00:00 ws1 systemd[659]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:36:46.204779+00:00 ws1 systemd[659]: Removed slice app.slice - User Application Slice.
+2026-12-25T16:36:46.205600+00:00 ws1 systemd[659]: Reached target shutdown.target - Shutdown.
+2026-12-25T16:36:46.208362+00:00 ws1 systemd[659]: Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:36:46.209148+00:00 ws1 systemd[659]: Reached target exit.target - Exit the Session.
+2026-12-25T16:36:46.230655+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:36:46.234360+00:00 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:36:46.241963+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 1.833s CPU time.
+2026-12-25T16:36:46.307031+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:36:46.337517+00:00 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:36:46.386698+00:00 ws1 systemd-user-runtime-dir[712]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:36:46.396522+00:00 ws1 systemd-user-runtime-dir[712]: pdpl-setup: Will remove soft link /run/user/1000
+2026-12-25T16:36:46.399249+00:00 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:36:46.414057+00:00 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:36:46.417026+00:00 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:36:46.435709+00:00 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:36:46.439201+00:00 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 2.721s CPU time.
+2026-12-25T16:37:06.533512+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:06.540234+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f32100), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:37:06.655423+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+2026-12-25T16:37:06.662222+00:00 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:37:06.667746+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:06.697790+00:00 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:37:06.815498+00:00 ws1 systemd-user-runtime-dir[716]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+2026-12-25T16:37:06.825567+00:00 ws1 systemd-user-runtime-dir[716]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:37:06.856550+00:00 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:37:06.871488+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:06.899419+00:00 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:37:08.608228+00:00 ws1 systemd[717]: Queued start job for default target default.target.
+2026-12-25T16:37:08.653319+00:00 ws1 systemd[717]: Created slice app.slice - User Application Slice.
+2026-12-25T16:37:08.655851+00:00 ws1 systemd[717]: Reached target paths.target - Paths.
+2026-12-25T16:37:08.657471+00:00 ws1 systemd[717]: Reached target timers.target - Timers.
+2026-12-25T16:37:08.684819+00:00 ws1 systemd[717]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:37:08.693086+00:00 ws1 systemd[717]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:37:08.696775+00:00 ws1 systemd[717]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:37:08.701717+00:00 ws1 systemd[717]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:37:08.708254+00:00 ws1 systemd[717]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:37:08.710729+00:00 ws1 systemd[717]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:37:08.834264+00:00 ws1 systemd[717]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:37:08.838918+00:00 ws1 systemd[717]: Reached target sockets.target - Sockets.
+2026-12-25T16:37:08.840600+00:00 ws1 systemd[717]: Reached target basic.target - Basic System.
+2026-12-25T16:37:08.867938+00:00 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:37:08.869829+00:00 ws1 systemd[717]: Reached target default.target - Main User Target.
+2026-12-25T16:37:08.872560+00:00 ws1 systemd[717]: Startup finished in 1.273s.
+2026-12-25T16:37:08.873923+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-9.scope
+2026-12-25T16:37:08.892704+00:00 ws1 systemd[1]: Started session-9.scope - Session 9 of User lab.
+2026-12-25T16:37:09.775154+00:00 ws1 systemd[1]: session-9.scope: Deactivated successfully.
+2026-12-25T16:37:19.889125+00:00 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:37:19.910402+00:00 ws1 systemd[717]: Activating special unit exit.target...
+2026-12-25T16:37:19.926800+00:00 ws1 systemd[717]: Stopped target default.target - Main User Target.
+2026-12-25T16:37:19.937941+00:00 ws1 systemd[717]: Stopped target basic.target - Basic System.
+2026-12-25T16:37:19.945518+00:00 ws1 systemd[717]: Stopped target paths.target - Paths.
+2026-12-25T16:37:19.957848+00:00 ws1 systemd[717]: Stopped target sockets.target - Sockets.
+2026-12-25T16:37:19.969147+00:00 ws1 systemd[717]: Stopped target timers.target - Timers.
+2026-12-25T16:37:19.978417+00:00 ws1 systemd[717]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:37:19.984790+00:00 ws1 systemd[717]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:37:19.991945+00:00 ws1 systemd[717]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:37:20.000346+00:00 ws1 systemd[717]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:37:20.012877+00:00 ws1 systemd[717]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:37:20.017551+00:00 ws1 systemd[717]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:37:20.033327+00:00 ws1 systemd[717]: Removed slice app.slice - User Application Slice.
+2026-12-25T16:37:20.039974+00:00 ws1 systemd[717]: Reached target shutdown.target - Shutdown.
+2026-12-25T16:37:20.041411+00:00 ws1 systemd[717]: Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:37:20.042375+00:00 ws1 systemd[717]: Reached target exit.target - Exit the Session.
+2026-12-25T16:37:20.057782+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:37:20.060384+00:00 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:37:20.065842+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 1.884s CPU time.
+2026-12-25T16:37:20.122620+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:20.153542+00:00 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:37:20.205271+00:00 ws1 systemd-user-runtime-dir[770]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:37:20.216896+00:00 ws1 systemd-user-runtime-dir[770]: pdpl-setup: Will remove soft link /run/user/1000
+2026-12-25T16:37:20.221006+00:00 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:37:20.237990+00:00 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:37:20.241016+00:00 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:37:20.264148+00:00 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:37:20.269465+00:00 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 2.806s CPU time.
+2026-12-25T16:37:40.349862+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:40.351913+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f846c0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:37:40.458877+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+2026-12-25T16:37:40.466790+00:00 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:37:40.475312+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:40.508605+00:00 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:37:40.615235+00:00 ws1 systemd-user-runtime-dir[774]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+2026-12-25T16:37:40.629051+00:00 ws1 systemd-user-runtime-dir[774]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:37:40.660512+00:00 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:37:40.675036+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+2026-12-25T16:37:40.701588+00:00 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:37:42.482491+00:00 ws1 systemd[775]: Queued start job for default target default.target.
+2026-12-25T16:37:42.526088+00:00 ws1 systemd[775]: Created slice app.slice - User Application Slice.
+2026-12-25T16:37:42.529770+00:00 ws1 systemd[775]: Reached target paths.target - Paths.
+2026-12-25T16:37:42.531690+00:00 ws1 systemd[775]: Reached target timers.target - Timers.
+2026-12-25T16:37:42.561005+00:00 ws1 systemd[775]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:37:42.565819+00:00 ws1 systemd[775]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:37:42.573039+00:00 ws1 systemd[775]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:37:42.580327+00:00 ws1 systemd[775]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:37:42.584076+00:00 ws1 systemd[775]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:37:42.587483+00:00 ws1 systemd[775]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:37:42.705917+00:00 ws1 systemd[775]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:37:42.711382+00:00 ws1 systemd[775]: Reached target sockets.target - Sockets.
+2026-12-25T16:37:42.714010+00:00 ws1 systemd[775]: Reached target basic.target - Basic System.
+2026-12-25T16:37:42.721400+00:00 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:37:42.750661+00:00 ws1 systemd[775]: Reached target default.target - Main User Target.
+2026-12-25T16:37:42.756774+00:00 ws1 systemd[775]: Startup finished in 1.330s.
+2026-12-25T16:37:42.757800+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-11.scope
+2026-12-25T16:37:42.772765+00:00 ws1 systemd[1]: Started session-11.scope - Session 11 of User lab.
+2026-12-25T16:37:43.698711+00:00 ws1 systemd[1]: session-11.scope: Deactivated successfully.
+2026-12-25T16:37:45.093453+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-13.scope
+2026-12-25T16:37:45.107600+00:00 ws1 systemd[1]: Started session-13.scope - Session 13 of User lab.
+2026-12-25T16:38:13.373851+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-14.scope
+2026-12-25T16:38:13.421216+00:00 ws1 systemd[1]: Started session-14.scope - Session 14 of User lab.
+2026-12-25T16:38:14.787906+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-15.scope
+2026-12-25T16:38:14.797602+00:00 ws1 systemd[1]: Started session-15.scope - Session 15 of User lab.
+2026-12-25T16:38:16.472641+00:00 ws1 systemd[1]: Stopping session-15.scope - Session 15 of User lab...
+2026-12-25T16:38:16.484781+00:00 ws1 systemd[1]: session-15.scope: Deactivated successfully.
+2026-12-25T16:38:16.488165+00:00 ws1 systemd[1]: Stopped session-15.scope - Session 15 of User lab.
+2026-12-25T16:38:20.330010+00:00 ws1 systemd[1]: session-14.scope: Deactivated successfully.
+2026-12-25T16:38:20.337743+00:00 ws1 systemd[1]: session-14.scope: Consumed 3.810s CPU time.
+2026-12-25T16:38:47.172883+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-16.scope
+2026-12-25T16:38:47.183638+00:00 ws1 systemd[1]: Started session-16.scope - Session 16 of User lab.
+2026-12-25T16:38:47.973713+00:00 ws1 systemd[1]: session-16.scope: Deactivated successfully.
+2026-12-25T16:39:18.491599+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-17.scope
+2026-12-25T16:39:18.509981+00:00 ws1 systemd[1]: Started session-17.scope - Session 17 of User lab.
+2026-12-25T16:39:19.327678+00:00 ws1 systemd[1]: session-17.scope: Deactivated successfully.
+2026-12-25T16:39:49.903494+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-18.scope
+2026-12-25T16:39:49.922491+00:00 ws1 systemd[1]: Started session-18.scope - Session 18 of User lab.
+2026-12-25T16:39:50.699595+00:00 ws1 systemd[1]: session-18.scope: Deactivated successfully.
+2026-12-25T16:40:21.380732+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-19.scope
+2026-12-25T16:40:21.397042+00:00 ws1 systemd[1]: Started session-19.scope - Session 19 of User lab.
+2026-12-25T16:40:22.190274+00:00 ws1 systemd[1]: session-19.scope: Deactivated successfully.
+2026-12-25T16:40:22.197112+00:00 ws1 systemd[1]: Stopped session-19.scope - Session 19 of User lab.
+2026-12-25T16:40:52.702486+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-20.scope
+2026-12-25T16:40:52.714473+00:00 ws1 systemd[1]: Started session-20.scope - Session 20 of User lab.
+2026-12-25T16:40:53.370580+00:00 ws1 systemd[1]: session-20.scope: Deactivated successfully.
+2026-12-25T16:40:53.375520+00:00 ws1 systemd[1]: Stopped session-20.scope - Session 20 of User lab.
+2026-12-25T16:41:23.961000+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-21.scope
+2026-12-25T16:41:23.970354+00:00 ws1 systemd[1]: Started session-21.scope - Session 21 of User lab.
+2026-12-25T16:41:24.591622+00:00 ws1 systemd[1]: session-21.scope: Deactivated successfully.
+2026-12-25T16:41:55.186370+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-22.scope
+2026-12-25T16:41:55.198185+00:00 ws1 systemd[1]: Started session-22.scope - Session 22 of User lab.
+2026-12-25T16:41:55.858584+00:00 ws1 systemd[1]: session-22.scope: Deactivated successfully.
+2026-12-25T16:42:26.394348+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-23.scope
+2026-12-25T16:42:26.406240+00:00 ws1 systemd[1]: Started session-23.scope - Session 23 of User lab.
+2026-12-25T16:42:27.039567+00:00 ws1 systemd[1]: session-23.scope: Deactivated successfully.
+2026-12-25T16:42:57.584586+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-24.scope
+2026-12-25T16:42:57.602929+00:00 ws1 systemd[1]: Started session-24.scope - Session 24 of User lab.
+2026-12-25T16:42:58.242466+00:00 ws1 systemd[1]: session-24.scope: Deactivated successfully.
+2026-12-25T16:43:28.856996+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-25.scope
+2026-12-25T16:43:28.871755+00:00 ws1 systemd[1]: Started session-25.scope - Session 25 of User lab.
+2026-12-25T16:43:30.051592+00:00 ws1 systemd[1]: session-25.scope: Deactivated successfully.
+2026-12-25T16:43:43.338363+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-26.scope
+2026-12-25T16:43:43.370469+00:00 ws1 systemd[1]: Started session-26.scope - Session 26 of User lab.
+2026-12-25T16:43:47.404837+00:00 ws1 systemd[1]: session-26.scope: Deactivated successfully.
+2026-12-25T16:43:47.409055+00:00 ws1 systemd[1]: Stopped session-26.scope - Session 26 of User lab.
+2026-12-25T16:43:47.414129+00:00 ws1 systemd[1]: session-26.scope: Consumed 3.885s CPU time.
+2026-12-25T16:43:49.098614+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-27.scope
+2026-12-25T16:43:49.116807+00:00 ws1 systemd[1]: Started session-27.scope - Session 27 of User lab.
+2026-12-25T16:43:51.020514+00:00 ws1 systemd[1]: session-27.scope: Deactivated successfully.
+2026-12-25T16:43:51.028893+00:00 ws1 systemd[1]: session-27.scope: Consumed 1.438s CPU time.
+2026-12-25T16:43:51.787458+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-28.scope
+2026-12-25T16:43:51.806861+00:00 ws1 systemd[1]: Started session-28.scope - Session 28 of User lab.
+2026-12-25T16:43:57.717552+00:00 ws1 systemd[1]: Stopping rsyslog.service - System Logging Service...
+2026-12-25T16:43:57.741904+00:00 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="326" x-info="https://www.rsyslog.com"] exiting on signal 15.
+2026-12-25T16:43:57.772659+00:00 ws1 systemd[1]: rsyslog.service: Deactivated successfully.
+2026-12-25T16:43:57.779952+00:00 ws1 systemd[1]: Stopped rsyslog.service - System Logging Service.
+2026-12-25T16:43:57.795634+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/rsyslog.service
+2026-12-25T16:43:57.836359+00:00 ws1 systemd[1]: Starting rsyslog.service - System Logging Service...
+2026-12-25T16:43:58.008540+00:00 ws1 systemd[1]: Started rsyslog.service - System Logging Service.
+2026-12-25T16:43:58.034035+00:00 ws1 rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2302.0]
+2026-12-25T16:43:58.059337+00:00 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="1430" x-info="https://www.rsyslog.com"] start
+2026-12-25T16:44:01.154891+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-29.scope
+2026-12-25T16:44:01.181061+00:00 ws1 systemd[1]: Started session-29.scope - Session 29 of User lab.
+2026-12-25T16:44:01.626547+00:00 ws1 systemd[1]: session-28.scope: Deactivated successfully.
+2026-12-25T16:44:01.647597+00:00 ws1 systemd[1]: Stopped session-28.scope - Session 28 of User lab.
+2026-12-25T16:44:01.648805+00:00 ws1 systemd[1]: session-28.scope: Consumed 6.772s CPU time.
+2026-12-25T16:44:02.345338+00:00 ws1 systemd[1]: Stopping session-29.scope - Session 29 of User lab...
+2026-12-25T16:44:02.355781+00:00 ws1 systemd[1]: session-29.scope: Deactivated successfully.
+2026-12-25T16:44:02.358635+00:00 ws1 systemd[1]: Stopped session-29.scope - Session 29 of User lab.
+2026-12-25T16:44:20.250031+00:00 ws1 lab: Test message from Astra Linux to MaxPatrol
+2026-12-25T16:44:21.840101+00:00 ws1 lab: Astra Linux -> MaxPatrol: тестовое событие
+2026-12-25T16:44:28.925081+00:00 ws1 systemd[1]: Stopping rsyslog.service - System Logging Service...
+2026-12-25T16:44:28.927041+00:00 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="1430" x-info="https://www.rsyslog.com"] exiting on signal 15.
+2026-12-25T16:44:28.952893+00:00 ws1 systemd[1]: rsyslog.service: Deactivated successfully.
+2026-12-25T16:44:28.953364+00:00 ws1 systemd[1]: Stopped rsyslog.service - System Logging Service.
+2026-12-25T16:44:28.957468+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/rsyslog.service
+2026-12-25T16:44:28.984363+00:00 ws1 systemd[1]: Starting rsyslog.service - System Logging Service...
+2026-12-25T16:44:29.047634+00:00 ws1 systemd[1]: Started rsyslog.service - System Logging Service.
+2026-12-25T16:44:29.073150+00:00 ws1 rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2302.0]
+2026-12-25T16:44:29.090975+00:00 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="1581" x-info="https://www.rsyslog.com"] start
+2026-12-25T16:44:31.872543+00:00 ws1 systemd[1]: Reloading.
+2026-12-25T16:44:33.638645+00:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+2026-12-25T16:44:33.948891+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:44:33.950910+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f4be70), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:44:34.970564+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-30.scope
+2026-12-25T16:44:34.999391+00:00 ws1 systemd[1]: Started session-30.scope - Session 30 of User lab.
+2026-12-25T16:44:35.787093+00:00 ws1 systemd[1]: session-30.scope: Deactivated successfully.
+2026-12-25T16:44:37.979841+00:00 ws1 systemd[1]: Reloading.
+2026-12-25T16:44:39.496803+00:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+2026-12-25T16:44:39.791243+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:44:39.795365+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f331e0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:44:40.098622+00:00 ws1 systemd[1]: Reached target network-online.target - Network is Online.
+2026-12-25T16:44:40.120322+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit.socket
+2026-12-25T16:44:40.189190+00:00 ws1 systemd[1]: Starting cockpit.socket - Cockpit Web Service Socket...
+2026-12-25T16:44:40.505124+00:00 ws1 systemd[1]: Listening on cockpit.socket - Cockpit Web Service Socket.
+2026-12-25T16:44:40.549518+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit-issue.service
+2026-12-25T16:44:40.581996+00:00 ws1 systemd[1]: Starting cockpit-issue.service - Cockpit issue updater service...
+2026-12-25T16:44:40.872367+00:00 ws1 systemd[1]: cockpit-issue.service: Deactivated successfully.
+2026-12-25T16:44:40.876147+00:00 ws1 systemd[1]: Finished cockpit-issue.service - Cockpit issue updater service.
+2026-12-25T16:44:42.230130+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit-wsinstance-socket-user.service
+2026-12-25T16:44:42.282947+00:00 ws1 systemd[1]: Starting cockpit-wsinstance-socket-user.service - Dynamic user for /run/cockpit/wsinstance/ sockets...
+2026-12-25T16:44:42.378610+00:00 ws1 systemd[1]: Finished cockpit-wsinstance-socket-user.service - Dynamic user for /run/cockpit/wsinstance/ sockets.
+2026-12-25T16:44:42.396396+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit-wsinstance-http.socket
+2026-12-25T16:44:42.408149+00:00 ws1 systemd[1]: Starting cockpit-wsinstance-http.socket - Socket for Cockpit Web Service http instance...
+2026-12-25T16:44:42.443947+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit-wsinstance-https-factory.socket
+2026-12-25T16:44:42.454736+00:00 ws1 systemd[1]: Starting cockpit-wsinstance-https-factory.socket - Socket for Cockpit Web Service https instance factory...
+2026-12-25T16:44:42.506834+00:00 ws1 systemd[1]: Listening on cockpit-wsinstance-https-factory.socket - Socket for Cockpit Web Service https instance factory.
+2026-12-25T16:44:42.521150+00:00 ws1 systemd[1]: Listening on cockpit-wsinstance-http.socket - Socket for Cockpit Web Service http instance.
+2026-12-25T16:44:42.528626+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit.service
+2026-12-25T16:44:42.562696+00:00 ws1 systemd[1]: Starting cockpit.service - Cockpit Web Service...
+2026-12-25T16:44:42.818001+00:00 ws1 cockpit-certificate-ensure[1730]: /usr/lib/cockpit/cockpit-certificate-helper: line 31: sscg: command not found
+2026-12-25T16:44:42.975200+00:00 ws1 cockpit-certificate-ensure[1731]: .....+.+...+.....+.+........+..........+..+.+........+......+....+......+.....+.............+.....+...+++++++++++++++++++++++++++++++++++++++*.......+.+...+.........+...+..+.......+..............+.......+...+...........+...+++++++++++++++++++++++++++++++++++++++*..+.+......+.........+......+.....++++++
+2026-12-25T16:44:43.035609+00:00 ws1 cockpit-certificate-ensure[1731]: ...+...+.+.....+....+..+..........+...+.....................+...+............+......+...............+..+.+.....+.+...........+...+++++++++++++++++++++++++++++++++++++++*.....+.........+...+.......+...+..+......+++++++++++++++++++++++++++++++++++++++*....+.+..+...+......+....++++++
+2026-12-25T16:44:43.062208+00:00 ws1 cockpit-certificate-ensure[1731]: -----
+2026-12-25T16:44:43.268284+00:00 ws1 systemd[1]: Started cockpit.service - Cockpit Web Service.
+2026-12-25T16:44:53.457107+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-31.scope
+2026-12-25T16:44:53.473228+00:00 ws1 systemd[1]: Started session-31.scope - Session 31 of User lab.
+2026-12-25T16:44:54.221026+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dwsinstance\x2dhttps\x2dfactory.slice
+2026-12-25T16:44:54.232001+00:00 ws1 systemd[1]: Created slice system-cockpit\x2dwsinstance\x2dhttps\x2dfactory.slice - Slice /system/cockpit-wsinstance-https-factory.
+2026-12-25T16:44:54.246335+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dwsinstance\x2dhttps\x2dfactory.slice/cockpit-wsinstance-https-factory@0-1738-61789.service
+2026-12-25T16:44:54.280820+00:00 ws1 systemd[1]: Started cockpit-wsinstance-https-factory@0-1738-61789.service - Cockpit Web Service https instance factory (PID 1738/UID 61789).
+2026-12-25T16:44:54.545515+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dwsinstance\x2dhttps.slice
+2026-12-25T16:44:54.553247+00:00 ws1 systemd[1]: Created slice system-cockpit\x2dwsinstance\x2dhttps.slice - Slice /system/cockpit-wsinstance-https.
+2026-12-25T16:44:54.558268+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpithttps.slice
+2026-12-25T16:44:54.568719+00:00 ws1 systemd[1]: Created slice system-cockpithttps.slice - Resource limits for all cockpit-ws-https@.service instances.
+2026-12-25T16:44:54.578064+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dwsinstance\x2dhttps.slice/cockpit-wsinstance-https@e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.socket
+2026-12-25T16:44:54.609065+00:00 ws1 systemd[1]: Starting cockpit-wsinstance-https@e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.socket - Socket for Cockpit Web Service https instance e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855...
+2026-12-25T16:44:54.636093+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit-session-socket-user.service
+2026-12-25T16:44:54.669274+00:00 ws1 systemd[1]: Starting cockpit-session-socket-user.service - Dynamic user for /run/cockpit/session socket...
+2026-12-25T16:44:54.719083+00:00 ws1 systemd[1]: Listening on cockpit-wsinstance-https@e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.socket - Socket for Cockpit Web Service https instance e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.
+2026-12-25T16:44:54.759904+00:00 ws1 systemd[1]: cockpit-wsinstance-https-factory@0-1738-61789.service: Deactivated successfully.
+2026-12-25T16:44:54.907869+00:00 ws1 systemd[1]: Finished cockpit-session-socket-user.service - Dynamic user for /run/cockpit/session socket.
+2026-12-25T16:44:54.943854+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/cockpit-session.socket
+2026-12-25T16:44:54.954402+00:00 ws1 systemd[1]: Starting cockpit-session.socket - Initiator socket for Cockpit sessions...
+2026-12-25T16:44:55.013986+00:00 ws1 systemd[1]: Listening on cockpit-session.socket - Initiator socket for Cockpit sessions.
+2026-12-25T16:44:55.028771+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpithttps.slice/cockpit-wsinstance-https@e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.service
+2026-12-25T16:44:55.092136+00:00 ws1 systemd[1]: Started cockpit-wsinstance-https@e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.service - Cockpit Web Service https instance e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.
+2026-12-25T16:44:57.557576+00:00 ws1 systemd[1]: session-31.scope: Deactivated successfully.
+2026-12-25T16:44:57.564646+00:00 ws1 systemd[1]: session-31.scope: Consumed 2.543s CPU time.
+2026-12-25T16:44:58.217081+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-32.scope
+2026-12-25T16:44:58.236169+00:00 ws1 systemd[1]: Started session-32.scope - Session 32 of User lab.
+2026-12-25T16:45:06.456547+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-33.scope
+2026-12-25T16:45:06.461977+00:00 ws1 systemd[1]: Started session-33.scope - Session 33 of User lab.
+2026-12-25T16:45:07.374483+00:00 ws1 systemd[1]: session-33.scope: Deactivated successfully.
+2026-12-25T16:45:08.794983+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:09.563884+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:09.578114+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:09.596188+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:09.722211+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dsession.slice
+2026-12-25T16:45:09.744381+00:00 ws1 systemd[1]: Created slice system-cockpit\x2dsession.slice - Slice /system/cockpit-session.
+2026-12-25T16:45:09.764247+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dsession.slice/cockpit-session@0-1781-63714.service
+2026-12-25T16:45:09.813518+00:00 ws1 systemd[1]: Started cockpit-session@0-1781-63714.service - Cockpit session 0/1781/63714 (PID 1781/UID 63714).
+2026-12-25T16:45:09.962659+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:09.976701+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:10.224478+00:00 ws1 systemd[1]: cockpit-session@0-1781-63714.service: Deactivated successfully.
+2026-12-25T16:45:12.306171+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dsession.slice/cockpit-session@1-1781-63714.service
+2026-12-25T16:45:12.333440+00:00 ws1 systemd[1]: Started cockpit-session@1-1781-63714.service - Cockpit session 1/1781/63714 (PID 1781/UID 63714).
+2026-12-25T16:45:13.364868+00:00 ws1 cockpit-session: pam_ssh_add: Failed adding some keys
+2026-12-25T16:45:13.473242+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1001z0_0_0x0_0x0.service
+2026-12-25T16:45:13.477336+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f8ecb0), instance (1001z0_0_0x0_0x0), id (user@1001z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:45:13.568053+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice
+2026-12-25T16:45:13.576139+00:00 ws1 systemd[1]: Created slice user-1001z0_0_0x0_0x0.slice - User Slice of UID 1001z0_0_0x0_0x0.
+2026-12-25T16:45:13.584019+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/user-runtime-dir@1001z0_0_0x0_0x0.service
+2026-12-25T16:45:13.609699+00:00 ws1 systemd[1]: Starting user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0...
+2026-12-25T16:45:13.689301+00:00 ws1 systemd-user-runtime-dir[1950]: pdpl-setup: Will mount /run/user/1001z0_0_0x0_0x0 owned by 1001:1001 and 1001z0_0_0x0_0x0
+2026-12-25T16:45:13.709000+00:00 ws1 systemd-user-runtime-dir[1950]: pdpl-setup: Will create soft link /run/user/1001 to /run/user/1001z0_0_0x0_0x0
+2026-12-25T16:45:13.748587+00:00 ws1 systemd[1]: Finished user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0.
+2026-12-25T16:45:13.769670+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/user@1001z0_0_0x0_0x0.service
+2026-12-25T16:45:13.797916+00:00 ws1 systemd[1]: Starting user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0...
+2026-12-25T16:45:15.763088+00:00 ws1 systemd[1951]: Queued start job for default target default.target.
+2026-12-25T16:45:15.870394+00:00 ws1 systemd[1951]: Created slice app.slice - User Application Slice.
+2026-12-25T16:45:15.876866+00:00 ws1 systemd[1951]: Reached target paths.target - Paths.
+2026-12-25T16:45:15.878801+00:00 ws1 systemd[1951]: Reached target timers.target - Timers.
+2026-12-25T16:45:15.895635+00:00 ws1 systemd[1951]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:45:15.896804+00:00 ws1 systemd[1951]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:45:15.897957+00:00 ws1 systemd[1951]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:45:15.903827+00:00 ws1 systemd[1951]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:45:15.904801+00:00 ws1 systemd[1951]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:45:15.905731+00:00 ws1 systemd[1951]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:45:16.009732+00:00 ws1 systemd[1951]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:45:16.012739+00:00 ws1 systemd[1951]: Reached target sockets.target - Sockets.
+2026-12-25T16:45:16.014202+00:00 ws1 systemd[1951]: Reached target basic.target - Basic System.
+2026-12-25T16:45:16.020869+00:00 ws1 systemd[1]: Started user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0.
+2026-12-25T16:45:16.028951+00:00 ws1 systemd[1951]: Reached target default.target - Main User Target.
+2026-12-25T16:45:16.030391+00:00 ws1 systemd[1951]: Startup finished in 1.272s.
+2026-12-25T16:45:16.088148+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/session-34.scope
+2026-12-25T16:45:16.110151+00:00 ws1 systemd[1]: Started session-34.scope - Session 34 of User observer.
+2026-12-25T16:45:19.094061+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:19.097165+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:19.104431+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:19.228937+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:19.569932+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:19.632521+00:00 ws1 dbus-daemon[321]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.97' (uid=1001 pid=2002 comm="/usr/bin/python3 /usr/bin/cockpit-bridge")
+2026-12-25T16:45:19.821501+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-hostnamed.service
+2026-12-25T16:45:19.985702+00:00 ws1 systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+2026-12-25T16:45:20.138375+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:20.180922+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:20.388821+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:20.427896+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:45:21.649586+00:00 ws1 systemd[1951]: Created slice session.slice - User Core Session Slice.
+2026-12-25T16:45:21.772149+00:00 ws1 systemd[1951]: Starting dbus.service - D-Bus User Message Bus...
+2026-12-25T16:45:21.838071+00:00 ws1 (s-daemon)[2026]: dbus.service: check_parsec_privsock_conf() failed : Operation not permitted
+2026-12-25T16:45:21.906182+00:00 ws1 dbus-daemon[321]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2026-12-25T16:45:21.930018+00:00 ws1 systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+2026-12-25T16:45:22.482051+00:00 ws1 systemd[1951]: Started dbus.service - D-Bus User Message Bus.
+2026-12-25T16:45:23.263294+00:00 ws1 dbus-daemon[321]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.97' (uid=1001 pid=2002 comm="/usr/bin/python3 /usr/bin/cockpit-bridge")
+2026-12-25T16:45:23.349036+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-timedated.service
+2026-12-25T16:45:23.429773+00:00 ws1 systemd[1]: Starting systemd-timedated.service - Time & Date Service...
+2026-12-25T16:45:24.289477+00:00 ws1 dbus-daemon[321]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2026-12-25T16:45:24.316611+00:00 ws1 systemd[1]: Started systemd-timedated.service - Time & Date Service.
+2026-12-25T16:45:38.032890+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-36.scope
+2026-12-25T16:45:38.064815+00:00 ws1 systemd[1]: Started session-36.scope - Session 36 of User lab.
+2026-12-25T16:45:39.257441+00:00 ws1 systemd[1]: session-36.scope: Deactivated successfully.
+2026-12-25T16:45:43.989740+00:00 ws1 systemd[1]: session-32.scope: Deactivated successfully.
+2026-12-25T16:45:44.001052+00:00 ws1 systemd[1]: session-32.scope: Consumed 1.626s CPU time.
+2026-12-25T16:45:44.631968+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-37.scope
+2026-12-25T16:45:44.648625+00:00 ws1 systemd[1]: Started session-37.scope - Session 37 of User lab.
+2026-12-25T16:45:46.160762+00:00 ws1 systemd[1]: session-37.scope: Deactivated successfully.
+2026-12-25T16:45:46.165340+00:00 ws1 systemd[1]: session-37.scope: Consumed 1.345s CPU time.
+2026-12-25T16:45:54.606495+00:00 ws1 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-25T16:45:58.980040+00:00 ws1 systemd[1]: cockpit-session@1-1781-63714.service: Deactivated successfully.
+2026-12-25T16:45:58.986002+00:00 ws1 systemd[1]: cockpit-session@1-1781-63714.service: Consumed 1.023s CPU time.
+2026-12-25T16:45:59.001589+00:00 ws1 systemd[1]: session-34.scope: Deactivated successfully.
+2026-12-25T16:45:59.006116+00:00 ws1 systemd[1]: session-34.scope: Consumed 6.208s CPU time.
+2026-12-25T16:46:03.004253+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-38.scope
+2026-12-25T16:46:03.023813+00:00 ws1 systemd[1]: Started session-38.scope - Session 38 of User lab.
+2026-12-25T16:46:05.066433+00:00 ws1 systemd[1]: session-38.scope: Deactivated successfully.
+2026-12-25T16:46:05.088938+00:00 ws1 systemd[1]: session-38.scope: Consumed 1.869s CPU time.
+2026-12-25T16:46:05.996091+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-39.scope
+2026-12-25T16:46:06.011416+00:00 ws1 systemd[1]: Started session-39.scope - Session 39 of User lab.
+2026-12-25T16:46:09.148928+00:00 ws1 systemd[1]: Stopping user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0...
+2026-12-25T16:46:09.173722+00:00 ws1 systemd[1951]: Activating special unit exit.target...
+2026-12-25T16:46:09.189308+00:00 ws1 systemd[1951]: Stopped target default.target - Main User Target.
+2026-12-25T16:46:09.245952+00:00 ws1 systemd[1951]: Stopping dbus.service - D-Bus User Message Bus...
+2026-12-25T16:46:09.286378+00:00 ws1 systemd[1951]: Stopped dbus.service - D-Bus User Message Bus.
+2026-12-25T16:46:09.292139+00:00 ws1 systemd[1951]: Removed slice session.slice - User Core Session Slice.
+2026-12-25T16:46:09.293081+00:00 ws1 systemd[1951]: Stopped target basic.target - Basic System.
+2026-12-25T16:46:09.293617+00:00 ws1 systemd[1951]: Stopped target paths.target - Paths.
+2026-12-25T16:46:09.294485+00:00 ws1 systemd[1951]: Stopped target sockets.target - Sockets.
+2026-12-25T16:46:09.295043+00:00 ws1 systemd[1951]: Stopped target timers.target - Timers.
+2026-12-25T16:46:09.309559+00:00 ws1 systemd[1951]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:46:09.312005+00:00 ws1 systemd[1951]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:46:09.320760+00:00 ws1 systemd[1951]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:46:09.324089+00:00 ws1 systemd[1951]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:46:09.337003+00:00 ws1 systemd[1951]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:46:09.343690+00:00 ws1 systemd[1951]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:46:09.345480+00:00 ws1 systemd[1951]: Removed slice app.slice - User Application Slice.
+2026-12-25T16:46:09.352046+00:00 ws1 systemd[1951]: Reached target shutdown.target - Shutdown.
+2026-12-25T16:46:09.365210+00:00 ws1 systemd[1951]: Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:46:09.384795+00:00 ws1 systemd[1951]: Reached target exit.target - Exit the Session.
+2026-12-25T16:46:09.396115+00:00 ws1 systemd[1]: user@1001z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:46:09.405392+00:00 ws1 systemd[1]: Stopped user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0.
+2026-12-25T16:46:09.414884+00:00 ws1 systemd[1]: user@1001z0_0_0x0_0x0.service: Consumed 2.271s CPU time.
+2026-12-25T16:46:09.432895+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/user-runtime-dir@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:09.461817+00:00 ws1 systemd[1]: Stopping user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0...
+2026-12-25T16:46:09.562019+00:00 ws1 systemd-user-runtime-dir[2240]: pdpl-setup: Will remove /run/user/1001z0_0_0x0_0x0
+2026-12-25T16:46:09.587857+00:00 ws1 systemd-user-runtime-dir[2240]: pdpl-setup: Will remove soft link /run/user/1001
+2026-12-25T16:46:09.607277+00:00 ws1 systemd[1]: run-user-1001z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:46:09.617724+00:00 ws1 systemd[1]: user-runtime-dir@1001z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:46:09.645273+00:00 ws1 systemd[1]: Stopped user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0.
+2026-12-25T16:46:09.669803+00:00 ws1 systemd[1]: Removed slice user-1001z0_0_0x0_0x0.slice - User Slice of UID 1001z0_0_0x0_0x0.
+2026-12-25T16:46:09.678175+00:00 ws1 systemd[1]: user-1001z0_0_0x0_0x0.slice: Consumed 8.616s CPU time.
+2026-12-25T16:46:10.410279+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-40.scope
+2026-12-25T16:46:10.427721+00:00 ws1 systemd[1]: Started session-40.scope - Session 40 of User lab.
+2026-12-25T16:46:10.932735+00:00 ws1 systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-25T16:46:11.253229+00:00 ws1 systemd[1]: session-40.scope: Deactivated successfully.
+2026-12-25T16:46:11.493467+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:11.787693+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:11.793107+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:11.802259+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:11.941186+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dsession.slice/cockpit-session@2-1781-63714.service
+2026-12-25T16:46:11.982864+00:00 ws1 systemd[1]: Started cockpit-session@2-1781-63714.service - Cockpit session 2/1781/63714 (PID 1781/UID 63714).
+2026-12-25T16:46:12.043650+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:12.064898+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:12.150048+00:00 ws1 systemd[1]: cockpit-session@2-1781-63714.service: Deactivated successfully.
+2026-12-25T16:46:14.380118+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/system-cockpit\x2dsession.slice/cockpit-session@3-1781-63714.service
+2026-12-25T16:46:14.415069+00:00 ws1 systemd[1]: Started cockpit-session@3-1781-63714.service - Cockpit session 3/1781/63714 (PID 1781/UID 63714).
+2026-12-25T16:46:15.402058+00:00 ws1 cockpit-session: pam_ssh_add: Failed adding some keys
+2026-12-25T16:46:15.537422+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:15.542685+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f8ec70), instance (1001z0_0_0x0_0x0), id (user@1001z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:46:15.873230+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice
+2026-12-25T16:46:15.892216+00:00 ws1 systemd[1]: Created slice user-1001z0_0_0x0_0x0.slice - User Slice of UID 1001z0_0_0x0_0x0.
+2026-12-25T16:46:15.901887+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/user-runtime-dir@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:15.960480+00:00 ws1 systemd[1]: Starting user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0...
+2026-12-25T16:46:16.166031+00:00 ws1 systemd-user-runtime-dir[2288]: pdpl-setup: Will mount /run/user/1001z0_0_0x0_0x0 owned by 1001:1001 and 1001z0_0_0x0_0x0
+2026-12-25T16:46:16.192740+00:00 ws1 systemd-user-runtime-dir[2288]: pdpl-setup: Will create soft link /run/user/1001 to /run/user/1001z0_0_0x0_0x0
+2026-12-25T16:46:16.242909+00:00 ws1 systemd[1]: Finished user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0.
+2026-12-25T16:46:16.268000+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/user@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:16.300291+00:00 ws1 systemd[1]: Starting user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0...
+2026-12-25T16:46:19.972837+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-43.scope
+2026-12-25T16:46:20.014594+00:00 ws1 systemd[1]: Started session-43.scope - Session 43 of User lab.
+2026-12-25T16:46:21.047901+00:00 ws1 systemd[2289]: Queued start job for default target default.target.
+2026-12-25T16:46:21.126588+00:00 ws1 systemd[2289]: Created slice app.slice - User Application Slice.
+2026-12-25T16:46:21.133712+00:00 ws1 systemd[2289]: Reached target paths.target - Paths.
+2026-12-25T16:46:21.136600+00:00 ws1 systemd[2289]: Reached target timers.target - Timers.
+2026-12-25T16:46:21.200954+00:00 ws1 systemd[2289]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:46:21.214868+00:00 ws1 systemd[2289]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:46:21.230520+00:00 ws1 systemd[2289]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:46:21.238960+00:00 ws1 systemd[2289]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:46:21.254904+00:00 ws1 systemd[2289]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:46:21.270553+00:00 ws1 systemd[2289]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:46:21.555671+00:00 ws1 systemd[2289]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:46:21.560938+00:00 ws1 systemd[2289]: Reached target sockets.target - Sockets.
+2026-12-25T16:46:21.568813+00:00 ws1 systemd[2289]: Reached target basic.target - Basic System.
+2026-12-25T16:46:21.575055+00:00 ws1 systemd[1]: Started user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0.
+2026-12-25T16:46:21.596844+00:00 ws1 systemd[2289]: Reached target default.target - Main User Target.
+2026-12-25T16:46:21.613498+00:00 ws1 systemd[2289]: Startup finished in 2.894s.
+2026-12-25T16:46:21.625038+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/session-41.scope
+2026-12-25T16:46:21.649925+00:00 ws1 systemd[1]: Started session-41.scope - Session 41 of User observer.
+2026-12-25T16:46:26.831013+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:26.845776+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:26.852199+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:27.038148+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:27.522041+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:27.541451+00:00 ws1 dbus-daemon[321]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.118' (uid=1001 pid=2397 comm="/usr/bin/python3 /usr/bin/cockpit-bridge")
+2026-12-25T16:46:27.685565+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-hostnamed.service
+2026-12-25T16:46:27.883665+00:00 ws1 systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+2026-12-25T16:46:28.062507+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:28.080525+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:28.618989+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:28.621543+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:29.963265+00:00 ws1 dbus-daemon[321]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2026-12-25T16:46:29.996630+00:00 ws1 systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+2026-12-25T16:46:30.799997+00:00 ws1 dbus-daemon[321]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.118' (uid=1001 pid=2397 comm="/usr/bin/python3 /usr/bin/cockpit-bridge")
+2026-12-25T16:46:30.896071+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/systemd-timedated.service
+2026-12-25T16:46:30.988716+00:00 ws1 systemd[1]: Starting systemd-timedated.service - Time & Date Service...
+2026-12-25T16:46:32.090620+00:00 ws1 dbus-daemon[321]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2026-12-25T16:46:32.102419+00:00 ws1 systemd[1]: Started systemd-timedated.service - Time & Date Service.
+2026-12-25T16:46:32.870599+00:00 ws1 systemd[2289]: Created slice session.slice - User Core Session Slice.
+2026-12-25T16:46:33.200803+00:00 ws1 (s-daemon)[2485]: dbus.service: check_parsec_privsock_conf() failed : Operation not permitted
+2026-12-25T16:46:33.227040+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:33.239845+00:00 ws1 cockpit-tls[1738]: cockpit-tls: gnutls_handshake failed: A TLS fatal alert has been received.
+2026-12-25T16:46:33.317491+00:00 ws1 systemd[2289]: Starting dbus.service - D-Bus User Message Bus...
+2026-12-25T16:46:33.926147+00:00 ws1 systemd[2289]: Started dbus.service - D-Bus User Message Bus.
+2026-12-25T16:46:42.315163+00:00 ws1 systemd[1]: Reloading.
+2026-12-25T16:46:45.941002+00:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+2026-12-25T16:46:46.217647+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:46:46.224294+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2eb7180), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:46:46.316456+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:46.318479+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f3a780), instance (1001z0_0_0x0_0x0), id (user@1001z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:46:47.405273+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-44.scope
+2026-12-25T16:46:47.419643+00:00 ws1 systemd[1]: Started session-44.scope - Session 44 of User lab.
+2026-12-25T16:46:49.136599+00:00 ws1 systemd[1]: Reloading.
+2026-12-25T16:46:53.064589+00:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+2026-12-25T16:46:53.338495+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:46:53.341081+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2e99940), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:46:53.434097+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:53.439714+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2fa39c0), instance (1001z0_0_0x0_0x0), id (user@1001z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:46:54.824712+00:00 ws1 systemd[1]: Reloading.
+2026-12-25T16:46:58.301437+00:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+2026-12-25T16:46:58.552916+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:46:58.560124+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2e9ec20), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:46:58.659148+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1001z0_0_0x0_0x0.service
+2026-12-25T16:46:58.661877+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2f434e0), instance (1001z0_0_0x0_0x0), id (user@1001z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:47:00.216396+00:00 ws1 systemd[1]: session-44.scope: Deactivated successfully.
+2026-12-25T16:47:01.662858+00:00 ws1 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-25T16:47:03.804639+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/filebeat.service
+2026-12-25T16:47:03.877130+00:00 ws1 systemd[1]: Started filebeat.service - Filebeat sends log files to Logstash or directly to Elasticsearch..
+2026-12-25T16:47:04.581557+00:00 ws1 systemd[1]: session-43.scope: Deactivated successfully.
+2026-12-25T16:47:04.605117+00:00 ws1 systemd[1]: session-43.scope: Consumed 8.864s CPU time.
+2026-12-25T16:47:05.828581+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.810Z","log.origin":{"file.name":"instance/beat.go","file.line":806},"message":"Home path: [/usr/share/filebeat] Config path: [/etc/filebeat] Data path: [/var/lib/filebeat] Logs path: [/var/log/filebeat]","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:05.841028+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.833Z","log.origin":{"file.name":"instance/beat.go","file.line":814},"message":"Beat ID: 14fa869a-4145-4b46-b6ac-1db9d6592a35","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:05.906095+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.905Z","log.logger":"seccomp","log.origin":{"file.name":"seccomp/seccomp.go","file.line":125},"message":"Syscall filter successfully installed","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:05.924108+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.918Z","log.logger":"beat","log.origin":{"file.name":"instance/beat.go","file.line":1332},"message":"Beat info","service.name":"filebeat","system_info":{"beat":{"path":{"config":"/etc/filebeat","data":"/var/lib/filebeat","home":"/usr/share/filebeat","logs":"/var/log/filebeat"},"type":"filebeat","uuid":"14fa869a-4145-4b46-b6ac-1db9d6592a35"},"ecs.version":"1.6.0"}}
+2026-12-25T16:47:05.927353+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.926Z","log.logger":"beat","log.origin":{"file.name":"instance/beat.go","file.line":1341},"message":"Build info","service.name":"filebeat","system_info":{"build":{"commit":"unknown","libbeat":"8.11.4","time":"2026-09-21T21:19:37.000Z","version":"8.11.4"},"ecs.version":"1.6.0"}}
+2026-12-25T16:47:05.940307+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.934Z","log.logger":"beat","log.origin":{"file.name":"instance/beat.go","file.line":1344},"message":"Go runtime info","service.name":"filebeat","system_info":{"go":{"os":"linux","arch":"amd64","max_procs":1,"version":"go1.21.10"},"ecs.version":"1.6.0"}}
+2026-12-25T16:47:05.956104+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:05.951Z","log.logger":"beat","log.origin":{"file.name":"instance/beat.go","file.line":1350},"message":"Host info","service.name":"filebeat","system_info":{"host":{"architecture":"x86_64","boot_time":"2026-12-25T16:34:57Z","containerized":false,"name":"ws1","ip":["127.0.0.1","::1","10.0.2.15","fec0::5054:ff:feaa:2","fe80::5054:ff:feaa:2","10.10.0.2","192.168.56.11","fe80::5054:ff:febb:2"],"kernel_version":"6.1.177-1-generic","mac":["52:54:00:aa:00:02","52:54:00:bb:00:02"],"os":{"type":"linux","family":"debian","platform":"astra","name":"Astra Linux","version":"1.8_x86-64","major":1,"minor":8,"patch":0,"codename":"1.8_x86-64"},"timezone":"UTC","timezone_offset_sec":0,"id":"0a49c828b1df47c4ab2b368580122f09"},"ecs.version":"1.6.0"}}
+2026-12-25T16:47:06.008485+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.005Z","log.logger":"beat","log.origin":{"file.name":"instance/beat.go","file.line":1379},"message":"Process info","service.name":"filebeat","system_info":{"process":{"capabilities":{"inheritable":null,"permitted":["chown","dac_override","dac_read_search","fowner","fsetid","kill","setgid","setuid","setpcap","linux_immutable","net_bind_service","net_broadcast","net_admin","net_raw","ipc_lock","ipc_owner","sys_module","sys_rawio","sys_chroot","sys_ptrace","sys_pacct","sys_admin","sys_boot","sys_nice","sys_resource","sys_time","sys_tty_config","mknod","lease","audit_write","audit_control","setfcap","mac_override","mac_admin","syslog","wake_alarm","block_suspend","audit_read","perfmon","bpf","checkpoint_restore"],"effective":["chown","dac_override","dac_read_search","fowner","fsetid","kill","setgid","setuid","setpcap","linux_immutable","net_bind_service","net_broadcast","net_admin","net_raw","ipc_lock","ipc_owner","sys_module","sys_rawio","sys_chroot","sys_ptrace","sys_pacct","sys_admin","sys_boot","sys_nice","sys_resource","sys_time","sys_tty_config","mknod","lease","audit_write","audit_control","setfcap","mac_override","mac_admin","syslog","wake_alarm","block_suspend","audit_read","perfmon","bpf","checkpoint_restore"],"bounding":["chown","dac_override","dac_read_search","fowner","fsetid","kill","setgid","setuid","setpcap","linux_immutable","net_bind_service","net_broadcast","net_admin","net_raw","ipc_lock","ipc_owner","sys_module","sys_rawio","sys_chroot","sys_ptrace","sys_pacct","sys_admin","sys_boot","sys_nice","sys_resource","sys_time","sys_tty_config","mknod","lease","audit_write","audit_control","setfcap","mac_override","mac_admin","syslog","wake_alarm","block_suspend","audit_read","perfmon","bpf","checkpoint_restore"],"ambient":null},"cwd":"/","exe":"/usr/share/filebeat/bin/filebeat","name":"filebeat","pid":2676,"ppid":1,"seccomp":{"mode":"filter","no_new_privs":true},"start_time":"2026-12-25T16:47:03.090Z"},"ecs.version":"1.6.0"}}
+2026-12-25T16:47:06.020258+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.019Z","log.origin":{"file.name":"instance/beat.go","file.line":333},"message":"Setup Beat: filebeat; Version: 8.11.4","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.159696+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.153Z","log.logger":"publisher","log.origin":{"file.name":"pipeline/module.go","file.line":105},"message":"Beat name: ws1","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.172008+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.171Z","log.logger":"modules","log.origin":{"file.name":"fileset/modules.go","file.line":135},"message":"Enabled modules/filesets: ","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.181412+00:00 ws1 filebeat[2676]: {"log.level":"warn","@timestamp":"2026-12-25T16:47:06.180Z","log.origin":{"file.name":"beater/filebeat.go","file.line":193},"message":"Filebeat is unable to load the ingest pipelines for the configured modules because the Elasticsearch output is not configured/enabled. If you have already loaded the ingest pipelines or are using Logstash pipelines, you can ignore this warning.","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.216839+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.215Z","log.origin":{"file.name":"instance/beat.go","file.line":519},"message":"filebeat start running.","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.237569+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.192Z","log.logger":"monitoring","log.origin":{"file.name":"log/log.go","file.line":145},"message":"Starting metrics logging every 30s","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.283581+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.282Z","log.origin":{"file.name":"memlog/store.go","file.line":134},"message":"Finished loading transaction log file for '/var/lib/filebeat/registry/filebeat'. Active transaction id=0","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.302239+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.301Z","log.origin":{"file.name":"memlog/store.go","file.line":134},"message":"Finished loading transaction log file for '/var/lib/filebeat/registry/filebeat'. Active transaction id=0","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.311858+00:00 ws1 filebeat[2676]: {"log.level":"warn","@timestamp":"2026-12-25T16:47:06.311Z","log.origin":{"file.name":"beater/filebeat.go","file.line":331},"message":"Filebeat is unable to load the ingest pipelines for the configured modules because the Elasticsearch output is not configured/enabled. If you have already loaded the ingest pipelines or are using Logstash pipelines, you can ignore this warning.","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.324632+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.323Z","log.logger":"registrar","log.origin":{"file.name":"registrar/registrar.go","file.line":107},"message":"States Loaded from registrar: 0","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.332725+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.332Z","log.logger":"crawler","log.origin":{"file.name":"beater/crawler.go","file.line":71},"message":"Loading Inputs: 1","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.335805+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.335Z","log.logger":"crawler","log.origin":{"file.name":"beater/crawler.go","file.line":117},"message":"starting input, keys present on the config: [filebeat.inputs.0.enabled filebeat.inputs.0.paths.0 filebeat.inputs.0.paths.1 filebeat.inputs.0.type]","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.366069+00:00 ws1 filebeat[2676]: {"log.level":"warn","@timestamp":"2026-12-25T16:47:06.357Z","log.logger":"cfgwarn","log.origin":{"file.name":"log/input.go","file.line":90},"message":"DEPRECATED: Log input. Use Filestream input instead.","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.394188+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.393Z","log.logger":"input","log.origin":{"file.name":"log/input.go","file.line":174},"message":"Configured paths: [/var/log/auth.log /var/log/syslog]","service.name":"filebeat","input_id":"48b0dad8-a155-452a-86b9-0bcd408188dd","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.400465+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.399Z","log.logger":"crawler","log.origin":{"file.name":"beater/crawler.go","file.line":148},"message":"Starting input (ID: 5847693147757381162)","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.416149+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.402Z","log.logger":"crawler","log.origin":{"file.name":"beater/crawler.go","file.line":106},"message":"Loading and starting Inputs completed. Enabled inputs: 1","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.433524+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.432Z","log.logger":"input.harvester","log.origin":{"file.name":"log/harvester.go","file.line":311},"message":"Harvester started for paths: [/var/log/auth.log /var/log/syslog]","service.name":"filebeat","input_id":"48b0dad8-a155-452a-86b9-0bcd408188dd","source_file":"/var/log/auth.log","state_id":"native::58661-64512","finished":false,"os_id":"58661-64512","harvester_id":"1469fa7c-f012-4bd1-8481-11470c291cbc","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.471778+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.466Z","log.logger":"input.harvester","log.origin":{"file.name":"log/harvester.go","file.line":311},"message":"Harvester started for paths: [/var/log/auth.log /var/log/syslog]","service.name":"filebeat","input_id":"48b0dad8-a155-452a-86b9-0bcd408188dd","source_file":"/var/log/syslog","state_id":"native::58658-64512","finished":false,"os_id":"58658-64512","harvester_id":"b387763f-0a76-469a-961f-63d86a8fea7f","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.589516+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.587Z","log.logger":"publisher_pipeline_output","log.origin":{"file.name":"pipeline/client_worker.go","file.line":137},"message":"Connecting to backoff(async(tcp://192.168.56.10:5044))","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:06.603453+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:06.602Z","log.logger":"publisher_pipeline_output","log.origin":{"file.name":"pipeline/client_worker.go","file.line":145},"message":"Connection to backoff(async(tcp://192.168.56.10:5044)) established","service.name":"filebeat","ecs.version":"1.6.0"}
+2026-12-25T16:47:24.949407+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-45.scope
+2026-12-25T16:47:24.970309+00:00 ws1 systemd[1]: Started session-45.scope - Session 45 of User lab.
+2026-12-25T16:47:28.871142+00:00 ws1 systemd[1]: session-45.scope: Deactivated successfully.
+2026-12-25T16:47:28.882375+00:00 ws1 systemd[1]: Stopped session-45.scope - Session 45 of User lab.
+2026-12-25T16:47:31.057895+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-46.scope
+2026-12-25T16:47:31.087853+00:00 ws1 systemd[1]: Started session-46.scope - Session 46 of User lab.
+2026-12-25T16:47:36.402974+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:47:36.384Z","log.logger":"monitoring","log.origin":{"file.name":"log/log.go","file.line":187},"message":"Non-zero metrics in the last 30s","service.name":"filebeat","monitoring":{"metrics":{"beat":{"cgroup":{"cpu":{"id":"filebeat.service"},"memory":{"id":"filebeat.service","mem":{"usage":{"bytes":30580736}}}},"cpu":{"system":{"ticks":390,"time":{"ms":390}},"total":{"ticks":1510,"time":{"ms":1510},"value":1510},"user":{"ticks":1120,"time":{"ms":1120}}},"handles":{"limit":{"hard":524288,"soft":524288},"open":12},"info":{"ephemeral_id":"57a814b9-bc5b-4689-8198-35104210df38","name":"filebeat","uptime":{"ms":30965},"version":"8.11.4"},"memstats":{"gc_next":17636728,"memory_alloc":12556040,"memory_sys":27628808,"memory_total":37908376,"rss":74899456},"runtime":{"goroutines":32}},"filebeat":{"events":{"active":8,"added":2150,"done":2142},"harvester":{"open_files":2,"running":2,"started":2}},"libbeat":{"config":{"module":{"running":0}},"output":{"events":{"acked":2148,"active":0,"batches":13,"total":2148},"read":{"bytes":78},"type":"logstash","write":{"bytes":114225}},"pipeline":{"clients":1,"events":{"active":0,"filtered":2,"published":2148,"retry":2048,"total":2150},"queue":{"acked":2148,"max_events":4096}}},"registrar":{"states":{"current":2,"update":2150},"writes":{"success":10,"total":10}},"system":{"cpu":{"cores":1},"load":{"1":3.19,"15":0.68,"5":1.42,"norm":{"1":3.19,"15":0.68,"5":1.42}}}},"ecs.version":"1.6.0"}}
+2026-12-25T16:47:38.386152+00:00 ws1 systemd[1]: session-46.scope: Deactivated successfully.
+2026-12-25T16:47:38.405731+00:00 ws1 systemd[1]: session-46.scope: Consumed 1.792s CPU time.
+2026-12-25T16:47:39.219101+00:00 ws1 cockpit-ws[1781]: connection unexpectedly closed by peer
+2026-12-25T16:47:39.599697+00:00 ws1 systemd[1]: session-39.scope: Deactivated successfully.
+2026-12-25T16:47:39.619884+00:00 ws1 systemd[1]: session-39.scope: Consumed 2.758s CPU time.
+2026-12-25T16:47:40.113350+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-47.scope
+2026-12-25T16:47:40.132896+00:00 ws1 systemd[1]: Started session-47.scope - Session 47 of User lab.
+2026-12-25T16:47:41.321697+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-48.scope
+2026-12-25T16:47:41.351822+00:00 ws1 systemd[1]: Started session-48.scope - Session 48 of User lab.
+2026-12-25T16:47:44.101955+00:00 ws1 systemd[1]: session-47.scope: Deactivated successfully.
+2026-12-25T16:47:44.135409+00:00 ws1 systemd[1]: session-47.scope: Consumed 1.517s CPU time.
+2026-12-25T16:47:44.937675+00:00 ws1 systemd[1]: session-48.scope: Deactivated successfully.
+2026-12-25T16:47:44.947703+00:00 ws1 systemd[1]: Stopped session-48.scope - Session 48 of User lab.
+2026-12-25T16:47:44.958143+00:00 ws1 systemd[1]: session-48.scope: Consumed 1.626s CPU time.
+2026-12-25T16:47:55.102934+00:00 ws1 systemd[1]: cockpit-session@3-1781-63714.service: Deactivated successfully.
+2026-12-25T16:47:55.133808+00:00 ws1 systemd[1]: session-41.scope: Deactivated successfully.
+2026-12-25T16:47:55.137548+00:00 ws1 systemd[1]: session-41.scope: Consumed 19.498s CPU time.
+2026-12-25T16:47:59.573250+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-49.scope
+2026-12-25T16:47:59.592201+00:00 ws1 systemd[1]: Started session-49.scope - Session 49 of User lab.
+2026-12-25T16:48:00.497357+00:00 ws1 systemd[1]: session-49.scope: Deactivated successfully.
+2026-12-25T16:48:05.366561+00:00 ws1 systemd[1]: Stopping user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0...
+2026-12-25T16:48:05.427793+00:00 ws1 systemd[2289]: Activating special unit exit.target...
+2026-12-25T16:48:05.444063+00:00 ws1 systemd[2289]: Stopped target default.target - Main User Target.
+2026-12-25T16:48:05.485005+00:00 ws1 systemd[2289]: Stopping dbus.service - D-Bus User Message Bus...
+2026-12-25T16:48:05.502167+00:00 ws1 systemd[2289]: Stopped dbus.service - D-Bus User Message Bus.
+2026-12-25T16:48:05.512035+00:00 ws1 systemd[2289]: Removed slice session.slice - User Core Session Slice.
+2026-12-25T16:48:05.514577+00:00 ws1 systemd[2289]: Stopped target basic.target - Basic System.
+2026-12-25T16:48:05.520040+00:00 ws1 systemd[2289]: Stopped target paths.target - Paths.
+2026-12-25T16:48:05.524650+00:00 ws1 systemd[2289]: Stopped target sockets.target - Sockets.
+2026-12-25T16:48:05.529581+00:00 ws1 systemd[2289]: Stopped target timers.target - Timers.
+2026-12-25T16:48:05.540885+00:00 ws1 systemd[2289]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:48:05.543069+00:00 ws1 systemd[2289]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:48:05.544607+00:00 ws1 systemd[2289]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:48:05.547598+00:00 ws1 systemd[2289]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:48:05.552665+00:00 ws1 systemd[2289]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:48:05.554162+00:00 ws1 systemd[2289]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:48:05.564970+00:00 ws1 systemd[2289]: Removed slice app.slice - User Application Slice.
+2026-12-25T16:48:05.567342+00:00 ws1 systemd[2289]: Reached target shutdown.target - Shutdown.
+2026-12-25T16:48:05.572994+00:00 ws1 systemd[2289]: Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:48:05.580169+00:00 ws1 systemd[2289]: Reached target exit.target - Exit the Session.
+2026-12-25T16:48:05.635932+00:00 ws1 systemd[1]: user@1001z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:48:05.641804+00:00 ws1 systemd[1]: Stopped user@1001z0_0_0x0_0x0.service - User Manager for UID 1001z0_0_0x0_0x0.
+2026-12-25T16:48:05.656303+00:00 ws1 systemd[1]: user@1001z0_0_0x0_0x0.service: Consumed 2.657s CPU time.
+2026-12-25T16:48:05.692201+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1001z0_0_0x0_0x0.slice/user-runtime-dir@1001z0_0_0x0_0x0.service
+2026-12-25T16:48:05.754264+00:00 ws1 systemd[1]: Stopping user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0...
+2026-12-25T16:48:05.832093+00:00 ws1 systemd-user-runtime-dir[3063]: pdpl-setup: Will remove /run/user/1001z0_0_0x0_0x0
+2026-12-25T16:48:05.854080+00:00 ws1 systemd-user-runtime-dir[3063]: pdpl-setup: Will remove soft link /run/user/1001
+2026-12-25T16:48:05.868989+00:00 ws1 systemd[1]: run-user-1001z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:48:05.895032+00:00 ws1 systemd[1]: user-runtime-dir@1001z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:48:05.903965+00:00 ws1 systemd[1]: Stopped user-runtime-dir@1001z0_0_0x0_0x0.service - User Runtime Directory /run/user/1001z0_0_0x0_0x0.
+2026-12-25T16:48:05.954080+00:00 ws1 systemd[1]: Removed slice user-1001z0_0_0x0_0x0.slice - User Slice of UID 1001z0_0_0x0_0x0.
+2026-12-25T16:48:05.960068+00:00 ws1 systemd[1]: user-1001z0_0_0x0_0x0.slice: Consumed 22.347s CPU time.
+2026-12-25T16:48:06.326039+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:48:06.317Z","log.logger":"monitoring","log.origin":{"file.name":"log/log.go","file.line":187},"message":"Non-zero metrics in the last 30s","service.name":"filebeat","monitoring":{"metrics":{"beat":{"cgroup":{"memory":{"mem":{"usage":{"bytes":32358400}}}},"cpu":{"system":{"ticks":530,"time":{"ms":140}},"total":{"ticks":2010,"time":{"ms":500},"value":2010},"user":{"ticks":1480,"time":{"ms":360}}},"handles":{"limit":{"hard":524288,"soft":524288},"open":12},"info":{"ephemeral_id":"57a814b9-bc5b-4689-8198-35104210df38","uptime":{"ms":60951},"version":"8.11.4"},"memstats":{"gc_next":17693352,"memory_alloc":9876944,"memory_total":56695768,"rss":76603392},"runtime":{"goroutines":32}},"filebeat":{"events":{"active":0,"added":105,"done":113},"harvester":{"open_files":2,"running":2}},"libbeat":{"config":{"module":{"running":0}},"output":{"events":{"acked":105,"active":0,"batches":14,"total":105},"read":{"bytes":84},"write":{"bytes":12336}},"pipeline":{"clients":1,"events":{"active":0,"published":105,"total":105},"queue":{"acked":105}}},"registrar":{"states":{"current":2,"update":105},"writes":{"success":13,"total":13}},"system":{"load":{"1":2.61,"15":0.72,"5":1.47,"norm":{"1":2.61,"15":0.72,"5":1.47}}}},"ecs.version":"1.6.0"}}
+2026-12-25T16:48:09.009351+00:00 ws1 systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-25T16:48:12.048506+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-50.scope
+2026-12-25T16:48:12.063135+00:00 ws1 systemd[1]: Started session-50.scope - Session 50 of User lab.
+2026-12-25T16:48:12.969870+00:00 ws1 systemd[1]: session-50.scope: Deactivated successfully.
+2026-12-25T16:48:13.732228+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-51.scope
+2026-12-25T16:48:13.738685+00:00 ws1 systemd[1]: Started session-51.scope - Session 51 of User lab.
+2026-12-25T16:48:13.791381+00:00 ws1 systemd[1]: session-13.scope: Deactivated successfully.
+2026-12-25T16:48:13.794031+00:00 ws1 systemd[1]: session-13.scope: Consumed 36.664s CPU time.
+2026-12-25T16:48:14.613133+00:00 ws1 audit7: LAB7-20261225T164811Z-before
+2026-12-25T16:48:14.673926+00:00 ws1 systemd[1]: session-51.scope: Deactivated successfully.
+2026-12-25T16:48:24.899217+00:00 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:48:24.964765+00:00 ws1 systemd[775]: Activating special unit exit.target...
+2026-12-25T16:48:24.971512+00:00 ws1 systemd[775]: Stopped target default.target - Main User Target.
+2026-12-25T16:48:24.973576+00:00 ws1 systemd[775]: Stopped target basic.target - Basic System.
+2026-12-25T16:48:24.989033+00:00 ws1 systemd[775]: Stopped target paths.target - Paths.
+2026-12-25T16:48:25.008915+00:00 ws1 systemd[775]: Stopped target sockets.target - Sockets.
+2026-12-25T16:48:25.012480+00:00 ws1 systemd[775]: Stopped target timers.target - Timers.
+2026-12-25T16:48:25.021328+00:00 ws1 systemd[775]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:48:25.027503+00:00 ws1 systemd[775]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:48:25.028821+00:00 ws1 systemd[775]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:48:25.029860+00:00 ws1 systemd[775]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:48:25.031302+00:00 ws1 systemd[775]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:48:25.032279+00:00 ws1 systemd[775]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:48:25.036993+00:00 ws1 systemd[775]: Removed slice app.slice - User Application Slice.
+2026-12-25T16:48:25.044268+00:00 ws1 systemd[775]: Reached target shutdown.target - Shutdown.
+2026-12-25T16:48:25.045424+00:00 ws1 systemd[775]: Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:48:25.046477+00:00 ws1 systemd[775]: Reached target exit.target - Exit the Session.
+2026-12-25T16:48:25.082591+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:48:25.086932+00:00 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:48:25.100627+00:00 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 2.131s CPU time.
+2026-12-25T16:48:25.165716+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:48:25.194925+00:00 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:48:25.248139+00:00 ws1 systemd-user-runtime-dir[3117]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:48:25.261300+00:00 ws1 systemd-user-runtime-dir[3117]: pdpl-setup: Will remove soft link /run/user/1000
+2026-12-25T16:48:25.267738+00:00 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:48:25.281180+00:00 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:48:25.284449+00:00 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:48:25.304572+00:00 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:48:25.309317+00:00 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 1min 34.414s CPU time.
+2026-12-25T16:48:31.565049+00:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:48:31.566534+00:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5d5fa2e8b2d0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:48:31.764316+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+2026-12-25T16:48:31.778086+00:00 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:48:31.785320+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:48:31.829271+00:00 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:48:31.954349+00:00 ws1 systemd-user-runtime-dir[3123]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+2026-12-25T16:48:31.990489+00:00 ws1 systemd-user-runtime-dir[3123]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:48:32.025367+00:00 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:48:32.033666+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+2026-12-25T16:48:32.066329+00:00 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:48:34.087907+00:00 ws1 systemd[3125]: Queued start job for default target default.target.
+2026-12-25T16:48:34.128076+00:00 ws1 systemd[3125]: Created slice app.slice - User Application Slice.
+2026-12-25T16:48:34.132050+00:00 ws1 systemd[3125]: Reached target paths.target - Paths.
+2026-12-25T16:48:34.134814+00:00 ws1 systemd[3125]: Reached target timers.target - Timers.
+2026-12-25T16:48:34.222592+00:00 ws1 systemd[3125]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:48:34.228127+00:00 ws1 systemd[3125]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:48:34.231844+00:00 ws1 systemd[3125]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:48:34.234570+00:00 ws1 systemd[3125]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:48:34.238044+00:00 ws1 systemd[3125]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:48:34.242131+00:00 ws1 systemd[3125]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:48:34.376296+00:00 ws1 systemd[3125]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:48:34.379893+00:00 ws1 systemd[3125]: Reached target sockets.target - Sockets.
+2026-12-25T16:48:34.381861+00:00 ws1 systemd[3125]: Reached target basic.target - Basic System.
+2026-12-25T16:48:34.403276+00:00 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:48:34.414875+00:00 ws1 systemd[3125]: Reached target default.target - Main User Target.
+2026-12-25T16:48:34.421705+00:00 ws1 systemd[3125]: Startup finished in 1.293s.
+2026-12-25T16:48:34.426060+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-52.scope
+2026-12-25T16:48:34.441758+00:00 ws1 systemd[1]: Started session-52.scope - Session 52 of User lab.
+2026-12-25T16:48:34.445316+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-53.scope
+2026-12-25T16:48:34.456160+00:00 ws1 systemd[1]: Started session-53.scope - Session 53 of User lab.
+2026-12-25T16:48:36.208998+00:00 ws1 systemd[1]: session-52.scope: Deactivated successfully.
+2026-12-25T16:48:36.388950+00:00 ws1 systemd[1]: session-53.scope: Deactivated successfully.
+2026-12-25T16:48:36.508920+00:00 ws1 filebeat[2676]: {"log.level":"info","@timestamp":"2026-12-25T16:48:36.461Z","log.logger":"monitoring","log.origin":{"file.name":"log/log.go","file.line":187},"message":"Non-zero metrics in the last 30s","service.name":"filebeat","monitoring":{"metrics":{"beat":{"cgroup":{"memory":{"mem":{"usage":{"bytes":32518144}}}},"cpu":{"system":{"ticks":660,"time":{"ms":130}},"total":{"ticks":2320,"time":{"ms":310},"value":2320},"user":{"ticks":1660,"time":{"ms":180}}},"handles":{"limit":{"hard":524288,"soft":524288},"open":12},"info":{"ephemeral_id":"57a814b9-bc5b-4689-8198-35104210df38","uptime":{"ms":91089},"version":"8.11.4"},"memstats":{"gc_next":17879080,"memory_alloc":14247600,"memory_total":67979944,"rss":76853248},"runtime":{"goroutines":32}},"filebeat":{"events":{"active":20,"added":144,"done":124},"harvester":{"open_files":2,"running":2}},"libbeat":{"config":{"module":{"running":0}},"output":{"events":{"acked":124,"active":0,"batches":8,"total":124},"read":{"bytes":48},"write":{"bytes":10938}},"pipeline":{"clients":1,"events":{"active":20,"published":144,"total":144},"queue":{"acked":124}}},"registrar":{"states":{"current":2,"update":124},"writes":{"success":7,"total":7}},"system":{"load":{"1":1.72,"15":0.71,"5":1.36,"norm":{"1":1.72,"15":0.71,"5":1.36}}}},"ecs.version":"1.6.0"}}
+2026-12-25T16:48:37.324972+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-55.scope
+2026-12-25T16:48:37.338360+00:00 ws1 systemd[1]: Started session-55.scope - Session 55 of User lab.
+2026-12-25T16:48:38.216275+00:00 ws1 audit7: LAB7-20261225T164831Z-before
+2026-12-25T16:48:38.294422+00:00 ws1 systemd[1]: session-55.scope: Deactivated successfully.
+2026-12-25T16:48:42.533109+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-56.scope
+2026-12-25T16:48:42.550549+00:00 ws1 systemd[1]: Started session-56.scope - Session 56 of User lab.
+2026-12-25T16:48:44.462547+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-57.scope
+2026-12-25T16:48:44.475696+00:00 ws1 systemd[1]: Started session-57.scope - Session 57 of User lab.
+2026-12-25T16:48:45.765950+00:00 ws1 systemd[1]: session-57.scope: Deactivated successfully.
+2026-12-25T16:48:49.510123+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-58.scope
+2026-12-25T16:48:49.538086+00:00 ws1 systemd[1]: Started session-58.scope - Session 58 of User lab.
+2026-12-25T16:48:49.549268+00:00 ws1 systemd[1]: session-56.scope: Deactivated successfully.
+2026-12-25T16:48:50.344820+00:00 ws1 audit7: LAB7-20261225T164831Z-after
+2026-12-25T16:48:50.395910+00:00 ws1 systemd[1]: session-58.scope: Deactivated successfully.
+2026-12-25T16:48:55.849670+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-59.scope
+2026-12-25T16:48:55.863121+00:00 ws1 systemd[1]: Started session-59.scope - Session 59 of User lab.
+2026-12-25T16:48:57.513912+00:00 ws1 systemd[1]: session-59.scope: Deactivated successfully.
+2026-12-25T16:48:57.518545+00:00 ws1 systemd[1]: session-59.scope: Consumed 1.432s CPU time.
+2026-12-25T16:48:58.282133+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-60.scope
+2026-12-25T16:48:58.299746+00:00 ws1 systemd[1]: Started session-60.scope - Session 60 of User lab.

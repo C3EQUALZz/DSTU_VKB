@@ -1,0 +1,15 @@
+LAB7-20261225T164831Z
+active
+active
+UDP 514: before received
+UDP 514: stopped
+UDP 514: restored
+    1178 evidence/latest/auth.log
+    2552 evidence/latest/beats.jsonl
+    1119 evidence/latest/remote.log
+    1376 evidence/latest/syslog
+    6225 total
+before  syslog    local=1 udp=1 beats=1
+gap     auth.log  local=1 udp=0 beats=1
+after   syslog    local=1 udp=1 beats=1
+PASS: Logstash received all three original lines

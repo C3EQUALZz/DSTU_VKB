@@ -1,0 +1,120 @@
+2026-12-25T16:50:43.505776+00:00 192.168.56.11 ws1 sshd[3800]:  Accepted publickey for lab from 10.0.2.2 port 60994 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:50:43.536094+00:00 192.168.56.11 ws1 sshd[3800]:  pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:50:43.569095+00:00 192.168.56.11 ws1 sshd[3800]:  pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:50:43.590598+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text received 
+2026-12-25T16:50:43.596510+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:50:43.603853+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:50:43.610720+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Create new user 1000z0_0_0x0_0x0
+2026-12-25T16:50:43.613318+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+2026-12-25T16:50:43.614743+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:50:43.624330+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:50:43.626243+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:50:43.632495+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+2026-12-25T16:50:43.634043+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Create new session 71
+2026-12-25T16:50:43.635695+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Starting services for new user lab
+2026-12-25T16:50:43.638944+00:00 192.168.56.11 ws1 systemd[1]:  pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+2026-12-25T16:50:43.644882+00:00 192.168.56.11 ws1 systemd[1]:  pdpl-setup: Add new unit ((0x5d5fa2e8b2d0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+2026-12-25T16:50:43.727081+00:00 192.168.56.11 ws1 systemd-logind[329]:  New session 71 of user lab.
+2026-12-25T16:50:43.773439+00:00 192.168.56.11 ws1 systemd[1]:  cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+2026-12-25T16:50:43.782853+00:00 192.168.56.11 ws1 systemd[1]:  Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:50:43.791201+00:00 192.168.56.11 ws1 systemd[1]:  cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:50:43.847916+00:00 192.168.56.11 ws1 systemd[1]:  Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:50:44.048583+00:00 192.168.56.11 ws1 systemd-user-runtime-dir[3803]:  pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+2026-12-25T16:50:44.050549+00:00 192.168.56.11 ws1 systemd-user-runtime-dir[3803]:  pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:50:44.089241+00:00 192.168.56.11 ws1 systemd[1]:  Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:50:44.098763+00:00 192.168.56.11 ws1 systemd[1]:  cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+2026-12-25T16:50:44.144590+00:00 192.168.56.11 ws1 systemd[1]:  Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:50:44.603903+00:00 192.168.56.11 ws1 (systemd):  pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:50:45.409215+00:00 192.168.56.11 ws1 sshd[3804]:  Accepted publickey for lab from 10.0.2.2 port 32772 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:50:45.453541+00:00 192.168.56.11 ws1 sshd[3804]:  pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:50:45.547009+00:00 192.168.56.11 ws1 sshd[3804]:  pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:50:45.566442+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text received 
+2026-12-25T16:50:45.577676+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:50:45.585105+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:50:45.600042+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:50:45.613532+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Create new session 73
+2026-12-25T16:50:45.625456+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: User UID 1000 started
+2026-12-25T16:50:45.668627+00:00 192.168.56.11 ws1 systemd-logind[329]:  New session 73 of user lab.
+2026-12-25T16:50:45.745430+00:00 192.168.56.11 ws1 (systemd):  pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:50:45.755650+00:00 192.168.56.11 ws1 (systemd):  pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:50:45.757253+00:00 192.168.56.11 ws1 (systemd):  pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:50:46.905876+00:00 192.168.56.11 ws1 systemd[3805]:  Queued start job for default target default.target.
+2026-12-25T16:50:46.951641+00:00 192.168.56.11 ws1 systemd[3805]:  Created slice app.slice - User Application Slice.
+2026-12-25T16:50:46.956913+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target paths.target - Paths.
+2026-12-25T16:50:46.959703+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target timers.target - Timers.
+2026-12-25T16:50:46.993653+00:00 192.168.56.11 ws1 systemd[3805]:  Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-12-25T16:50:47.002422+00:00 192.168.56.11 ws1 systemd[3805]:  Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:50:47.007658+00:00 192.168.56.11 ws1 systemd[3805]:  Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:50:47.018808+00:00 192.168.56.11 ws1 systemd[3805]:  Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:50:47.023159+00:00 192.168.56.11 ws1 systemd[3805]:  Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:50:47.026491+00:00 192.168.56.11 ws1 systemd[3805]:  Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:50:47.149675+00:00 192.168.56.11 ws1 systemd[3805]:  Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:50:47.153710+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target sockets.target - Sockets.
+2026-12-25T16:50:47.166563+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target basic.target - Basic System.
+2026-12-25T16:50:47.195236+00:00 192.168.56.11 ws1 systemd[1]:  Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:50:47.199044+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target default.target - Main User Target.
+2026-12-25T16:50:47.200388+00:00 192.168.56.11 ws1 systemd[3805]:  Startup finished in 1.346s.
+2026-12-25T16:50:47.201359+00:00 192.168.56.11 ws1 systemd[1]:  cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-71.scope
+2026-12-25T16:50:47.224544+00:00 192.168.56.11 ws1 systemd[1]:  Started session-71.scope - Session 71 of User lab.
+2026-12-25T16:50:47.226493+00:00 192.168.56.11 ws1 systemd[1]:  cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-73.scope
+2026-12-25T16:50:47.236470+00:00 192.168.56.11 ws1 systemd[1]:  Started session-73.scope - Session 73 of User lab.
+2026-12-25T16:50:47.272256+00:00 192.168.56.11 ws1 sshd[3800]:  pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=71 object_path=/org/freedesktop/login1/session/_371 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:50:47.275147+00:00 192.168.56.11 ws1 sshd[3800]:  pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:50:47.287889+00:00 192.168.56.11 ws1 sshd[3800]:  pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3805
+2026-12-25T16:50:47.344156+00:00 192.168.56.11 ws1 sshd[3804]:  pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=73 object_path=/org/freedesktop/login1/session/_373 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:50:47.345643+00:00 192.168.56.11 ws1 sshd[3804]:  pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:50:47.355369+00:00 192.168.56.11 ws1 sshd[3804]:  pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3805
+2026-12-25T16:50:48.500561+00:00 192.168.56.11 ws1 sshd[3800]:  pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:50:48.666539+00:00 192.168.56.11 ws1 sshd[3804]:  pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:50:48.748493+00:00 192.168.56.11 ws1 lab:  Test message from Astra Linux to MaxPatrol
+2026-12-25T16:50:48.954410+00:00 192.168.56.11 ws1 sshd[3879]:  Received disconnect from 10.0.2.2 port 32772:11: disconnected by user
+2026-12-25T16:50:48.960759+00:00 192.168.56.11 ws1 sshd[3879]:  Disconnected from user lab 10.0.2.2 port 32772
+2026-12-25T16:50:48.968746+00:00 192.168.56.11 ws1 sshd[3804]:  pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:50:49.022464+00:00 192.168.56.11 ws1 systemd[1]:  session-73.scope: Deactivated successfully.
+2026-12-25T16:50:49.060782+00:00 192.168.56.11 ws1 systemd-logind[329]:  Removed session 73.
+2026-12-25T16:50:49.134672+00:00 192.168.56.11 ws1 sudo:       lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su -c whoami
+2026-12-25T16:50:49.144472+00:00 192.168.56.11 ws1 sudo:  pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:50:49.711391+00:00 192.168.56.11 ws1 su[3898]:  (to root) root on none
+2026-12-25T16:50:49.728425+00:00 192.168.56.11 ws1 su[3898]:  pam_unix(su:session): session opened for user root(uid=0) by (uid=0)
+2026-12-25T16:50:49.756057+00:00 192.168.56.11 ws1 su[3898]:  pam_systemd(su:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:50:49.777655+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text received 
+2026-12-25T16:50:49.783758+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: Unit user-1000z0_0_0x0_0x0.slice found
+2026-12-25T16:50:49.785853+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:50:49.792809+00:00 192.168.56.11 ws1 systemd-logind[329]:  pdpl-setup: User label text 0_0_0x0_0x0
+2026-12-25T16:50:50.323445+00:00 192.168.56.11 ws1 su[3898]:  pam_unix(su:session): session closed for user root
+2026-12-25T16:50:50.335966+00:00 192.168.56.11 ws1 sudo:  pam_unix(sudo:session): session closed for user root
+2026-12-25T16:50:50.357016+00:00 192.168.56.11 ws1 sshd[3875]:  Received disconnect from 10.0.2.2 port 60994:11: disconnected by user
+2026-12-25T16:50:50.363130+00:00 192.168.56.11 ws1 sshd[3875]:  Disconnected from user lab 10.0.2.2 port 60994
+2026-12-25T16:50:50.367781+00:00 192.168.56.11 ws1 sshd[3800]:  pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:50:50.402502+00:00 192.168.56.11 ws1 systemd[1]:  session-71.scope: Deactivated successfully.
+2026-12-25T16:50:50.403503+00:00 192.168.56.11 ws1 systemd[1]:  session-71.scope: Consumed 1.982s CPU time.
+2026-12-25T16:50:50.424075+00:00 192.168.56.11 ws1 systemd-logind[329]:  Removed session 71.
+2026-12-25T16:51:00.674290+00:00 192.168.56.11 ws1 systemd[1]:  Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+2026-12-25T16:51:00.695836+00:00 192.168.56.11 ws1 systemd[3805]:  Activating special unit exit.target...
+2026-12-25T16:51:00.705834+00:00 192.168.56.11 ws1 systemd[3805]:  Stopped target default.target - Main User Target.
+2026-12-25T16:51:00.719972+00:00 192.168.56.11 ws1 systemd[3805]:  Stopped target basic.target - Basic System.
+2026-12-25T16:51:00.728275+00:00 192.168.56.11 ws1 systemd[3805]:  Stopped target paths.target - Paths.
+2026-12-25T16:51:00.742101+00:00 192.168.56.11 ws1 systemd[3805]:  Stopped target sockets.target - Sockets.
+2026-12-25T16:51:00.759427+00:00 192.168.56.11 ws1 systemd[3805]:  Stopped target timers.target - Timers.
+2026-12-25T16:51:00.768081+00:00 192.168.56.11 ws1 systemd[3805]:  Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-25T16:51:00.778368+00:00 192.168.56.11 ws1 systemd[3805]:  Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-25T16:51:00.797270+00:00 192.168.56.11 ws1 systemd[3805]:  Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-25T16:51:00.799803+00:00 192.168.56.11 ws1 systemd[3805]:  Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-25T16:51:00.813136+00:00 192.168.56.11 ws1 systemd[3805]:  Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-25T16:51:00.827090+00:00 192.168.56.11 ws1 systemd[3805]:  Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-25T16:51:00.829428+00:00 192.168.56.11 ws1 systemd[3805]:  Removed slice app.slice - User Application Slice.
+2026-12-25T16:51:00.852110+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target shutdown.target - Shutdown.
+2026-12-25T16:51:00.857923+00:00 192.168.56.11 ws1 systemd[3805]:  Finished systemd-exit.service - Exit the Session.
+2026-12-25T16:51:00.859544+00:00 192.168.56.11 ws1 systemd[3805]:  Reached target exit.target - Exit the Session.
+2026-12-25T16:51:00.860429+00:00 192.168.56.11 ws1 systemd[1]:  user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:51:00.861555+00:00 192.168.56.11 ws1 systemd[1]:  Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+2026-12-25T16:51:00.863638+00:00 192.168.56.11 ws1 systemd[1]:  user@1000z0_0_0x0_0x0.service: Consumed 2.224s CPU time.
+2026-12-25T16:51:00.914520+00:00 192.168.56.11 ws1 systemd[1]:  cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+2026-12-25T16:51:00.947469+00:00 192.168.56.11 ws1 systemd[1]:  Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+2026-12-25T16:51:01.013178+00:00 192.168.56.11 ws1 systemd-user-runtime-dir[3917]:  pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+2026-12-25T16:51:01.030698+00:00 192.168.56.11 ws1 systemd-user-runtime-dir[3917]:  pdpl-setup: Will remove soft link /run/user/1000
+2026-12-25T16:51:01.039119+00:00 192.168.56.11 ws1 systemd[1]:  run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+2026-12-25T16:51:01.058293+00:00 192.168.56.11 ws1 systemd[1]:  user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+2026-12-25T16:51:01.063505+00:00 192.168.56.11 ws1 systemd[1]:  Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+2026-12-25T16:51:01.098320+00:00 192.168.56.11 ws1 systemd[1]:  Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+2026-12-25T16:51:01.105555+00:00 192.168.56.11 ws1 systemd[1]:  user-1000z0_0_0x0_0x0.slice: Consumed 5.167s CPU time.

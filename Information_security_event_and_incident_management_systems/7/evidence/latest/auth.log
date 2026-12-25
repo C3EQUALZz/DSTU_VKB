@@ -1,0 +1,1178 @@
+2026-12-25T16:35:16.332754+00:00 ws1 systemd-logind[329]: New seat seat0.
+2026-12-25T16:35:18.193922+00:00 ws1 sshd[370]: Server listening on 0.0.0.0 port 22.
+2026-12-25T16:35:18.207637+00:00 ws1 sshd[370]: Server listening on :: port 22.
+2026-12-25T16:35:19.044815+00:00 ws1 systemd-logind[329]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-25T16:35:19.647493+00:00 ws1 systemd-logind[329]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+2026-12-25T16:35:20.372053+00:00 ws1 sshd[386]: Connection closed by 10.0.2.2 port 53562 [preauth]
+2026-12-25T16:35:26.775042+00:00 ws1 sshd[399]: Accepted publickey for lab from 10.0.2.2 port 54710 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:35:26.792420+00:00 ws1 sshd[399]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:35:26.823780+00:00 ws1 sshd[399]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:35:26.842569+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:35:26.847584+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:35:26.849099+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:35:26.867471+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+2026-12-25T16:35:26.869186+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+2026-12-25T16:35:26.870101+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:35:26.870957+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:35:26.872120+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:35:26.873267+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+2026-12-25T16:35:26.875690+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 1
+2026-12-25T16:35:26.876420+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user lab
+2026-12-25T16:35:26.955925+00:00 ws1 systemd-logind[329]: New session 1 of user lab.
+2026-12-25T16:35:27.364278+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:35:27.807862+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:35:27.809596+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:35:27.811817+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:35:29.265749+00:00 ws1 sshd[399]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=1 object_path=/org/freedesktop/login1/session/_31 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:35:29.267178+00:00 ws1 sshd[399]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:35:29.275857+00:00 ws1 sshd[399]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 446
+2026-12-25T16:35:30.026897+00:00 ws1 sshd[399]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:35:30.200531+00:00 ws1 sshd[497]: Received disconnect from 10.0.2.2 port 54710:11: disconnected by user
+2026-12-25T16:35:30.207948+00:00 ws1 sshd[497]: Disconnected from user lab 10.0.2.2 port 54710
+2026-12-25T16:35:30.213698+00:00 ws1 sshd[399]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:35:30.303475+00:00 ws1 systemd-logind[329]: Removed session 1.
+2026-12-25T16:35:35.468105+00:00 ws1 sshd[499]: Accepted publickey for lab from 10.0.2.2 port 52446 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:35:35.484981+00:00 ws1 sshd[499]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:35:35.508066+00:00 ws1 sshd[499]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:35:35.530825+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:35:35.536981+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:35:35.541170+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:35:35.556529+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:35:35.561668+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 3
+2026-12-25T16:35:35.576384+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:35:35.596299+00:00 ws1 systemd-logind[329]: New session 3 of user lab.
+2026-12-25T16:35:35.659978+00:00 ws1 sshd[499]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=3 object_path=/org/freedesktop/login1/session/_33 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:35:35.660673+00:00 ws1 sshd[499]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:35:35.667793+00:00 ws1 sshd[499]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 446
+2026-12-25T16:35:36.171513+00:00 ws1 sshd[499]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:35:36.494773+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/bash -c 'set -eu#012. /etc/os-release#012test "$ID" = astra#012test "$(cat /proc/1/comm)" = systemd#012echo "$NAME $VERSION_ID / $(uname -r) / $(hostname)"#012ip -br -4 addr show dev eth1#012df -h /#012for unit in auditd rsyslog ssh systemd-journald lab-node; do#012    systemctl is-active --quiet "$unit" || { systemctl status "$unit"; exit 1; }#012done#012file=$(mktemp /tmp/labcheck.XXXXXX)#012key="lab_${file##*.}"#012auditctl -w "$file" -p wa -k "$key"#012trap \'auditctl -W "$file" -p wa -k "$key"; rm -f "$file"\' EXIT#012echo "$key" >>"$file"#012logger -p auth.info -t lab-check "$key"#012for n in {1..10}; do#012    if grep -Fq "$key" /var/log/auth.log &&#012        journalctl -t lab-check -n 10 --no-pager | grep -Fq "$key" &&#012        ausearch --input-logs -k "$key" -m SYSCALL --raw 2>/dev/null | grep -Fq "name=\\"$file\\""; then#012        ausearch --input-logs -k "$key" -m SYSCALL --raw |
+2026-12-25T16:35:36.501307+00:00 ws1 sudo:      lab : (command continued) grep -F "name=\\"$file\\"" | cut -d " " -f 1-4#012        echo \'PASS systemd / auditd / journald / rsyslog / ssh\'#012        exit 0#012    fi#012    sleep 1#012done#012echo "FAIL $key" >&2#012exit 1'
+2026-12-25T16:35:36.512321+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:35:37.691258+00:00 ws1 lab-check: lab_wvwPQA
+2026-12-25T16:35:38.054198+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:35:38.072186+00:00 ws1 sshd[520]: Received disconnect from 10.0.2.2 port 52446:11: disconnected by user
+2026-12-25T16:35:38.078145+00:00 ws1 sshd[520]: Disconnected from user lab 10.0.2.2 port 52446
+2026-12-25T16:35:38.091790+00:00 ws1 sshd[499]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:35:38.181818+00:00 ws1 systemd-logind[329]: Removed session 3.
+2026-12-25T16:35:41.699927+00:00 ws1 sshd[566]: Accepted publickey for lab from 10.0.2.2 port 59552 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:35:41.715916+00:00 ws1 sshd[566]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:35:41.737339+00:00 ws1 sshd[566]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:35:41.930276+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:35:41.972404+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:35:41.978088+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:35:41.987974+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:35:41.989222+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 4
+2026-12-25T16:35:41.990933+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:35:42.046760+00:00 ws1 systemd-logind[329]: New session 4 of user lab.
+2026-12-25T16:35:42.159029+00:00 ws1 sshd[566]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=4 object_path=/org/freedesktop/login1/session/_34 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:35:42.160630+00:00 ws1 sshd[566]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:35:42.167673+00:00 ws1 sshd[566]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 446
+2026-12-25T16:35:42.724318+00:00 ws1 sshd[566]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:35:43.926895+00:00 ws1 sshd[587]: Received disconnect from 10.0.2.2 port 59552:11: disconnected by user
+2026-12-25T16:35:43.933985+00:00 ws1 sshd[587]: Disconnected from user lab 10.0.2.2 port 59552
+2026-12-25T16:35:43.940965+00:00 ws1 sshd[566]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:35:44.041139+00:00 ws1 systemd-logind[329]: Removed session 4.
+2026-12-25T16:35:44.527231+00:00 ws1 sshd[589]: Accepted publickey for lab from 10.0.2.2 port 59568 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:35:44.550325+00:00 ws1 sshd[589]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:35:44.575178+00:00 ws1 sshd[589]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:35:44.598886+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:35:44.602395+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:35:44.603684+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:35:44.612382+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:35:44.613975+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 5
+2026-12-25T16:35:44.616352+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:35:44.642259+00:00 ws1 systemd-logind[329]: New session 5 of user lab.
+2026-12-25T16:35:44.707913+00:00 ws1 sshd[589]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=5 object_path=/org/freedesktop/login1/session/_35 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:35:44.708540+00:00 ws1 sshd[589]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:35:44.715849+00:00 ws1 sshd[589]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 446
+2026-12-25T16:35:45.220234+00:00 ws1 sshd[589]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:35:53.366949+00:00 ws1 sshd[610]: Received disconnect from 10.0.2.2 port 59568:11: disconnected by user
+2026-12-25T16:35:53.378975+00:00 ws1 sshd[610]: Disconnected from user lab 10.0.2.2 port 59568
+2026-12-25T16:35:53.391520+00:00 ws1 sshd[589]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:35:53.484693+00:00 ws1 systemd-logind[329]: Removed session 5.
+2026-12-25T16:36:00.945434+00:00 ws1 sshd[631]: Accepted publickey for lab from 10.0.2.2 port 37502 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:36:00.968816+00:00 ws1 sshd[631]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:36:01.001955+00:00 ws1 sshd[631]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:36:01.032627+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:36:01.034195+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:36:01.036354+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:36:01.049241+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:36:01.050961+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 6
+2026-12-25T16:36:01.053417+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:36:01.080224+00:00 ws1 systemd-logind[329]: New session 6 of user lab.
+2026-12-25T16:36:01.165000+00:00 ws1 sshd[631]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=6 object_path=/org/freedesktop/login1/session/_36 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:36:01.166192+00:00 ws1 sshd[631]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:36:01.175930+00:00 ws1 sshd[631]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 446
+2026-12-25T16:36:01.890904+00:00 ws1 sshd[631]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:36:02.065998+00:00 ws1 sshd[652]: Received disconnect from 10.0.2.2 port 37502:11: disconnected by user
+2026-12-25T16:36:02.073948+00:00 ws1 sshd[652]: Disconnected from user lab 10.0.2.2 port 37502
+2026-12-25T16:36:02.079596+00:00 ws1 sshd[631]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:36:02.156253+00:00 ws1 systemd-logind[329]: Removed session 6.
+2026-12-25T16:36:32.568568+00:00 ws1 sshd[655]: Accepted publickey for lab from 10.0.2.2 port 54010 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:36:32.583509+00:00 ws1 sshd[655]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:36:32.608496+00:00 ws1 sshd[655]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:36:32.629581+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:36:32.634345+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:36:32.637758+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:36:32.642595+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+2026-12-25T16:36:32.644460+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+2026-12-25T16:36:32.645543+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:36:32.646557+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:36:32.655885+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:36:32.657109+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+2026-12-25T16:36:32.657972+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 7
+2026-12-25T16:36:32.658651+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user lab
+2026-12-25T16:36:32.742668+00:00 ws1 systemd-logind[329]: New session 7 of user lab.
+2026-12-25T16:36:33.199725+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:36:33.685615+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:36:33.687675+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:36:33.692676+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:36:35.004176+00:00 ws1 sshd[655]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=7 object_path=/org/freedesktop/login1/session/_37 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:36:35.006428+00:00 ws1 sshd[655]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:36:35.017034+00:00 ws1 sshd[655]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 659
+2026-12-25T16:36:35.621638+00:00 ws1 sshd[655]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:36:35.792551+00:00 ws1 sshd[710]: Received disconnect from 10.0.2.2 port 54010:11: disconnected by user
+2026-12-25T16:36:35.797664+00:00 ws1 sshd[710]: Disconnected from user lab 10.0.2.2 port 54010
+2026-12-25T16:36:35.800199+00:00 ws1 sshd[655]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:36:35.857284+00:00 ws1 systemd-logind[329]: Removed session 7.
+2026-12-25T16:37:06.417906+00:00 ws1 sshd[713]: Accepted publickey for lab from 10.0.2.2 port 42406 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:37:06.438794+00:00 ws1 sshd[713]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:37:06.470789+00:00 ws1 sshd[713]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:37:06.499976+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:37:06.501785+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:37:06.503790+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:37:06.510054+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+2026-12-25T16:37:06.512673+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+2026-12-25T16:37:06.515158+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:37:06.516482+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:37:06.517563+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:37:06.519882+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+2026-12-25T16:37:06.528156+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 9
+2026-12-25T16:37:06.529430+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user lab
+2026-12-25T16:37:06.615620+00:00 ws1 systemd-logind[329]: New session 9 of user lab.
+2026-12-25T16:37:07.050446+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:37:07.516417+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:37:07.518155+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:37:07.519654+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:37:08.920133+00:00 ws1 sshd[713]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=9 object_path=/org/freedesktop/login1/session/_39 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:37:08.921640+00:00 ws1 sshd[713]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:37:08.931195+00:00 ws1 sshd[713]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 717
+2026-12-25T16:37:09.552491+00:00 ws1 sshd[713]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:37:09.729620+00:00 ws1 sshd[768]: Received disconnect from 10.0.2.2 port 42406:11: disconnected by user
+2026-12-25T16:37:09.735837+00:00 ws1 sshd[768]: Disconnected from user lab 10.0.2.2 port 42406
+2026-12-25T16:37:09.739863+00:00 ws1 sshd[713]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:37:09.809249+00:00 ws1 systemd-logind[329]: Removed session 9.
+2026-12-25T16:37:40.251952+00:00 ws1 sshd[771]: Accepted publickey for lab from 10.0.2.2 port 34650 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:37:40.270935+00:00 ws1 sshd[771]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:37:40.298963+00:00 ws1 sshd[771]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:37:40.320686+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:37:40.325873+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:37:40.327930+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:37:40.333969+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+2026-12-25T16:37:40.335053+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+2026-12-25T16:37:40.336287+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:37:40.337097+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:37:40.343608+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:37:40.344528+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+2026-12-25T16:37:40.345177+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 11
+2026-12-25T16:37:40.347859+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user lab
+2026-12-25T16:37:40.415155+00:00 ws1 systemd-logind[329]: New session 11 of user lab.
+2026-12-25T16:37:40.842333+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:37:41.324216+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:37:41.327141+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:37:41.328066+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:37:42.798547+00:00 ws1 sshd[771]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=11 object_path=/org/freedesktop/login1/session/_311 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:37:42.800401+00:00 ws1 sshd[771]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:37:42.807394+00:00 ws1 sshd[771]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:37:43.453957+00:00 ws1 sshd[771]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:37:43.650666+00:00 ws1 sshd[826]: Received disconnect from 10.0.2.2 port 34650:11: disconnected by user
+2026-12-25T16:37:43.655908+00:00 ws1 sshd[826]: Disconnected from user lab 10.0.2.2 port 34650
+2026-12-25T16:37:43.661456+00:00 ws1 sshd[771]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:37:43.733393+00:00 ws1 systemd-logind[329]: Removed session 11.
+2026-12-25T16:37:44.956633+00:00 ws1 sshd[828]: Accepted publickey for lab from 10.0.2.2 port 34666 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:37:44.976168+00:00 ws1 sshd[828]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:37:45.003563+00:00 ws1 sshd[828]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:37:45.025000+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:37:45.030309+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:37:45.031879+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:37:45.037833+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:37:45.039996+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 13
+2026-12-25T16:37:45.040909+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:37:45.071994+00:00 ws1 systemd-logind[329]: New session 13 of user lab.
+2026-12-25T16:37:45.147992+00:00 ws1 sshd[828]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=13 object_path=/org/freedesktop/login1/session/_313 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:37:45.148918+00:00 ws1 sshd[828]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:37:45.159201+00:00 ws1 sshd[828]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:37:45.749572+00:00 ws1 sshd[828]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:38:03.899887+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/journalctl -xe --no-pager
+2026-12-25T16:38:03.914697+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:38:04.758744+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:38:06.970771+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su
+2026-12-25T16:38:06.983165+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:38:07.589008+00:00 ws1 su[899]: (to root) root on pts/1
+2026-12-25T16:38:07.605314+00:00 ws1 su[899]: pam_unix(su:session): session opened for user root(uid=0) by lab(uid=0)
+2026-12-25T16:38:07.628933+00:00 ws1 su[899]: pam_systemd(su:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:38:07.650208+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:38:07.656786+00:00 ws1 systemd-logind[329]: pdpl-setup: Unit user-1000z0_0_0x0_0x0.slice found
+2026-12-25T16:38:07.657969+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:38:07.664234+00:00 ws1 systemd-logind[329]: pdpl-setup: User label text 0_0_0x0_0x0
+2026-12-25T16:38:09.676513+00:00 ws1 su[899]: pam_unix(su:session): session closed for user root
+2026-12-25T16:38:09.743569+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:38:12.902999+00:00 ws1 sshd[920]: Accepted publickey for lab from 10.0.2.2 port 43896 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:38:12.948614+00:00 ws1 sshd[920]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:38:12.999782+00:00 ws1 sshd[920]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:38:13.094944+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:38:13.120134+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:38:13.121489+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:38:13.157821+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:38:13.164198+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 14
+2026-12-25T16:38:13.166032+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:38:13.272892+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/auth.log
+2026-12-25T16:38:13.308029+00:00 ws1 systemd-logind[329]: New session 14 of user lab.
+2026-12-25T16:38:13.349327+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:38:13.507883+00:00 ws1 sshd[920]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=14 object_path=/org/freedesktop/login1/session/_314 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:38:13.508806+00:00 ws1 sshd[920]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:38:13.513751+00:00 ws1 sshd[920]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:38:14.526094+00:00 ws1 sshd[931]: Accepted publickey for lab from 10.0.2.2 port 43910 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:38:14.574337+00:00 ws1 sshd[931]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:38:14.620032+00:00 ws1 sshd[931]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:38:14.664995+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:38:14.680081+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:38:14.682264+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:38:14.690920+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:38:14.699722+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 15
+2026-12-25T16:38:14.713593+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:38:14.752022+00:00 ws1 systemd-logind[329]: New session 15 of user lab.
+2026-12-25T16:38:14.869677+00:00 ws1 sshd[931]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=15 object_path=/org/freedesktop/login1/session/_315 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:38:14.871880+00:00 ws1 sshd[931]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:38:14.878131+00:00 ws1 sshd[931]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:38:15.139768+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:38:15.325587+00:00 ws1 sshd[920]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:38:16.115371+00:00 ws1 sshd[931]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:38:16.396160+00:00 ws1 sshd[987]: Received disconnect from 10.0.2.2 port 43910:11: disconnected by user
+2026-12-25T16:38:16.400996+00:00 ws1 sshd[987]: Disconnected from user lab 10.0.2.2 port 43910
+2026-12-25T16:38:16.407764+00:00 ws1 sshd[931]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:38:16.512841+00:00 ws1 systemd-logind[329]: Removed session 15.
+2026-12-25T16:38:17.476208+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/nano /etc/rsyslog.conf
+2026-12-25T16:38:17.500489+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:38:18.895898+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:38:20.282526+00:00 ws1 sshd[969]: Received disconnect from 10.0.2.2 port 43896:11: disconnected by user
+2026-12-25T16:38:20.289765+00:00 ws1 sshd[969]: Disconnected from user lab 10.0.2.2 port 43896
+2026-12-25T16:38:20.309355+00:00 ws1 sshd[920]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:38:20.358962+00:00 ws1 systemd-logind[329]: Removed session 14.
+2026-12-25T16:38:47.051346+00:00 ws1 sshd[1021]: Accepted publickey for lab from 10.0.2.2 port 41396 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:38:47.066012+00:00 ws1 sshd[1021]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:38:47.087293+00:00 ws1 sshd[1021]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:38:47.109024+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:38:47.113989+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:38:47.114859+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:38:47.120967+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:38:47.122485+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 16
+2026-12-25T16:38:47.123983+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:38:47.147267+00:00 ws1 systemd-logind[329]: New session 16 of user lab.
+2026-12-25T16:38:47.221623+00:00 ws1 sshd[1021]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=16 object_path=/org/freedesktop/login1/session/_316 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:38:47.222474+00:00 ws1 sshd[1021]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:38:47.231189+00:00 ws1 sshd[1021]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:38:47.800267+00:00 ws1 sshd[1021]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:38:47.938180+00:00 ws1 sshd[1042]: Received disconnect from 10.0.2.2 port 41396:11: disconnected by user
+2026-12-25T16:38:47.943293+00:00 ws1 sshd[1042]: Disconnected from user lab 10.0.2.2 port 41396
+2026-12-25T16:38:47.945633+00:00 ws1 sshd[1021]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:38:47.998572+00:00 ws1 systemd-logind[329]: Removed session 16.
+2026-12-25T16:39:18.398970+00:00 ws1 sshd[1044]: Accepted publickey for lab from 10.0.2.2 port 46590 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:39:18.412022+00:00 ws1 sshd[1044]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:39:18.431766+00:00 ws1 sshd[1044]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:39:18.446836+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:39:18.450257+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:39:18.451000+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:39:18.455596+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:39:18.463789+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 17
+2026-12-25T16:39:18.464705+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:39:18.475673+00:00 ws1 systemd-logind[329]: New session 17 of user lab.
+2026-12-25T16:39:18.575262+00:00 ws1 sshd[1044]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=17 object_path=/org/freedesktop/login1/session/_317 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:39:18.577850+00:00 ws1 sshd[1044]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:39:18.588274+00:00 ws1 sshd[1044]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:39:19.135796+00:00 ws1 sshd[1044]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:39:19.294569+00:00 ws1 sshd[1065]: Received disconnect from 10.0.2.2 port 46590:11: disconnected by user
+2026-12-25T16:39:19.296950+00:00 ws1 sshd[1065]: Disconnected from user lab 10.0.2.2 port 46590
+2026-12-25T16:39:19.300037+00:00 ws1 sshd[1044]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:39:19.348601+00:00 ws1 systemd-logind[329]: Removed session 17.
+2026-12-25T16:39:49.806685+00:00 ws1 sshd[1067]: Accepted publickey for lab from 10.0.2.2 port 51840 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:39:49.818280+00:00 ws1 sshd[1067]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:39:49.839076+00:00 ws1 sshd[1067]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:39:49.857535+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:39:49.861649+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:39:49.862434+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:39:49.867493+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:39:49.868417+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 18
+2026-12-25T16:39:49.869528+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:39:49.889001+00:00 ws1 systemd-logind[329]: New session 18 of user lab.
+2026-12-25T16:39:49.951980+00:00 ws1 sshd[1067]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=18 object_path=/org/freedesktop/login1/session/_318 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:39:49.952856+00:00 ws1 sshd[1067]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:39:49.959773+00:00 ws1 sshd[1067]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:39:50.481115+00:00 ws1 sshd[1067]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:39:50.651483+00:00 ws1 sshd[1088]: Received disconnect from 10.0.2.2 port 51840:11: disconnected by user
+2026-12-25T16:39:50.658244+00:00 ws1 sshd[1088]: Disconnected from user lab 10.0.2.2 port 51840
+2026-12-25T16:39:50.664485+00:00 ws1 sshd[1067]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:39:50.727388+00:00 ws1 systemd-logind[329]: Removed session 18.
+2026-12-25T16:40:21.272764+00:00 ws1 sshd[1092]: Accepted publickey for lab from 10.0.2.2 port 41994 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:40:21.289275+00:00 ws1 sshd[1092]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:40:21.311399+00:00 ws1 sshd[1092]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:40:21.329475+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:40:21.333854+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:40:21.334652+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:40:21.339872+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:40:21.340839+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 19
+2026-12-25T16:40:21.341914+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:40:21.362655+00:00 ws1 systemd-logind[329]: New session 19 of user lab.
+2026-12-25T16:40:21.425968+00:00 ws1 sshd[1092]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=19 object_path=/org/freedesktop/login1/session/_319 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:40:21.426553+00:00 ws1 sshd[1092]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:40:21.434104+00:00 ws1 sshd[1092]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:40:22.017858+00:00 ws1 sshd[1092]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:40:22.148441+00:00 ws1 sshd[1113]: Received disconnect from 10.0.2.2 port 41994:11: disconnected by user
+2026-12-25T16:40:22.156609+00:00 ws1 sshd[1113]: Disconnected from user lab 10.0.2.2 port 41994
+2026-12-25T16:40:22.158576+00:00 ws1 sshd[1092]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:40:22.210442+00:00 ws1 systemd-logind[329]: Removed session 19.
+2026-12-25T16:40:52.615495+00:00 ws1 sshd[1115]: Accepted publickey for lab from 10.0.2.2 port 54304 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:40:52.626816+00:00 ws1 sshd[1115]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:40:52.645798+00:00 ws1 sshd[1115]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:40:52.661260+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:40:52.663874+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:40:52.664501+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:40:52.669067+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:40:52.669996+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 20
+2026-12-25T16:40:52.671093+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:40:52.687582+00:00 ws1 systemd-logind[329]: New session 20 of user lab.
+2026-12-25T16:40:52.757705+00:00 ws1 sshd[1115]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=20 object_path=/org/freedesktop/login1/session/_320 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:40:52.758775+00:00 ws1 sshd[1115]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:40:52.767578+00:00 ws1 sshd[1115]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:40:53.205010+00:00 ws1 sshd[1115]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:40:53.328753+00:00 ws1 sshd[1136]: Received disconnect from 10.0.2.2 port 54304:11: disconnected by user
+2026-12-25T16:40:53.333700+00:00 ws1 sshd[1136]: Disconnected from user lab 10.0.2.2 port 54304
+2026-12-25T16:40:53.335977+00:00 ws1 sshd[1115]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:40:53.387547+00:00 ws1 systemd-logind[329]: Removed session 20.
+2026-12-25T16:41:23.851364+00:00 ws1 sshd[1138]: Accepted publickey for lab from 10.0.2.2 port 53686 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:41:23.865712+00:00 ws1 sshd[1138]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:41:23.886819+00:00 ws1 sshd[1138]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:41:23.907151+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:41:23.908784+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:41:23.912501+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:41:23.924544+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:41:23.925497+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 21
+2026-12-25T16:41:23.926340+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:41:23.940035+00:00 ws1 systemd-logind[329]: New session 21 of user lab.
+2026-12-25T16:41:23.998125+00:00 ws1 sshd[1138]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=21 object_path=/org/freedesktop/login1/session/_321 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:41:23.998929+00:00 ws1 sshd[1138]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:41:24.006066+00:00 ws1 sshd[1138]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:41:24.433476+00:00 ws1 sshd[1138]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:41:24.559095+00:00 ws1 sshd[1159]: Received disconnect from 10.0.2.2 port 53686:11: disconnected by user
+2026-12-25T16:41:24.563480+00:00 ws1 sshd[1159]: Disconnected from user lab 10.0.2.2 port 53686
+2026-12-25T16:41:24.566083+00:00 ws1 sshd[1138]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:41:24.609601+00:00 ws1 systemd-logind[329]: Removed session 21.
+2026-12-25T16:41:55.091434+00:00 ws1 sshd[1161]: Accepted publickey for lab from 10.0.2.2 port 55728 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:41:55.104634+00:00 ws1 sshd[1161]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:41:55.123410+00:00 ws1 sshd[1161]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:41:55.140961+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:41:55.144783+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:41:55.145541+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:41:55.150194+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:41:55.151070+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 22
+2026-12-25T16:41:55.152325+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:41:55.170180+00:00 ws1 systemd-logind[329]: New session 22 of user lab.
+2026-12-25T16:41:55.224434+00:00 ws1 sshd[1161]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=22 object_path=/org/freedesktop/login1/session/_322 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:41:55.225094+00:00 ws1 sshd[1161]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:41:55.231367+00:00 ws1 sshd[1161]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:41:55.698531+00:00 ws1 sshd[1161]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:41:55.825338+00:00 ws1 sshd[1182]: Received disconnect from 10.0.2.2 port 55728:11: disconnected by user
+2026-12-25T16:41:55.831124+00:00 ws1 sshd[1182]: Disconnected from user lab 10.0.2.2 port 55728
+2026-12-25T16:41:55.834996+00:00 ws1 sshd[1161]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:41:55.877530+00:00 ws1 systemd-logind[329]: Removed session 22.
+2026-12-25T16:42:26.302927+00:00 ws1 sshd[1184]: Accepted publickey for lab from 10.0.2.2 port 49658 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:42:26.318688+00:00 ws1 sshd[1184]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:42:26.337395+00:00 ws1 sshd[1184]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:42:26.353074+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:42:26.356473+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:42:26.357191+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:42:26.361038+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:42:26.371780+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 23
+2026-12-25T16:42:26.372644+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:42:26.379632+00:00 ws1 systemd-logind[329]: New session 23 of user lab.
+2026-12-25T16:42:26.431918+00:00 ws1 sshd[1184]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=23 object_path=/org/freedesktop/login1/session/_323 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:42:26.432456+00:00 ws1 sshd[1184]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:42:26.438411+00:00 ws1 sshd[1184]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:42:26.878974+00:00 ws1 sshd[1184]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:42:27.007157+00:00 ws1 sshd[1205]: Received disconnect from 10.0.2.2 port 49658:11: disconnected by user
+2026-12-25T16:42:27.011374+00:00 ws1 sshd[1205]: Disconnected from user lab 10.0.2.2 port 49658
+2026-12-25T16:42:27.013755+00:00 ws1 sshd[1184]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:42:27.058069+00:00 ws1 systemd-logind[329]: Removed session 23.
+2026-12-25T16:42:57.480030+00:00 ws1 sshd[1207]: Accepted publickey for lab from 10.0.2.2 port 46242 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:42:57.496065+00:00 ws1 sshd[1207]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:42:57.517218+00:00 ws1 sshd[1207]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:42:57.536593+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:42:57.540154+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:42:57.540964+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:42:57.546524+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:42:57.547833+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 24
+2026-12-25T16:42:57.549091+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:42:57.568395+00:00 ws1 systemd-logind[329]: New session 24 of user lab.
+2026-12-25T16:42:57.631771+00:00 ws1 sshd[1207]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=24 object_path=/org/freedesktop/login1/session/_324 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:42:57.632587+00:00 ws1 sshd[1207]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:42:57.639819+00:00 ws1 sshd[1207]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:42:58.084713+00:00 ws1 sshd[1207]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:42:58.207440+00:00 ws1 sshd[1228]: Received disconnect from 10.0.2.2 port 46242:11: disconnected by user
+2026-12-25T16:42:58.211236+00:00 ws1 sshd[1228]: Disconnected from user lab 10.0.2.2 port 46242
+2026-12-25T16:42:58.215241+00:00 ws1 sshd[1207]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:42:58.260015+00:00 ws1 systemd-logind[329]: Removed session 24.
+2026-12-25T16:43:28.728802+00:00 ws1 sshd[1230]: Accepted publickey for lab from 10.0.2.2 port 43342 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:43:28.748828+00:00 ws1 sshd[1230]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:43:28.774519+00:00 ws1 sshd[1230]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:43:28.796985+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:43:28.800473+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:43:28.802092+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:43:28.808900+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:43:28.810059+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 25
+2026-12-25T16:43:28.811352+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:43:28.834270+00:00 ws1 systemd-logind[329]: New session 25 of user lab.
+2026-12-25T16:43:28.904223+00:00 ws1 sshd[1230]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=25 object_path=/org/freedesktop/login1/session/_325 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:43:28.905080+00:00 ws1 sshd[1230]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:43:28.912009+00:00 ws1 sshd[1230]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:43:29.717548+00:00 ws1 sshd[1230]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:43:29.965125+00:00 ws1 sshd[1251]: Received disconnect from 10.0.2.2 port 43342:11: disconnected by user
+2026-12-25T16:43:29.970602+00:00 ws1 sshd[1251]: Disconnected from user lab 10.0.2.2 port 43342
+2026-12-25T16:43:29.996756+00:00 ws1 sshd[1230]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:43:30.107841+00:00 ws1 systemd-logind[329]: Removed session 25.
+2026-12-25T16:43:43.129345+00:00 ws1 sshd[1253]: Accepted publickey for lab from 10.0.2.2 port 34328 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:43:43.159599+00:00 ws1 sshd[1253]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:43:43.190377+00:00 ws1 sshd[1253]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:43:43.217194+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:43:43.224712+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:43:43.227019+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:43:43.250776+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:43:43.253889+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 26
+2026-12-25T16:43:43.256804+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:43:43.307447+00:00 ws1 systemd-logind[329]: New session 26 of user lab.
+2026-12-25T16:43:43.414109+00:00 ws1 sshd[1253]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=26 object_path=/org/freedesktop/login1/session/_326 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:43:43.416112+00:00 ws1 sshd[1253]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:43:43.427511+00:00 ws1 sshd[1253]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:43:44.036575+00:00 ws1 sshd[1253]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:43:47.345795+00:00 ws1 sshd[1274]: Received disconnect from 10.0.2.2 port 34328:11: disconnected by user
+2026-12-25T16:43:47.352739+00:00 ws1 sshd[1274]: Disconnected from user lab 10.0.2.2 port 34328
+2026-12-25T16:43:47.361092+00:00 ws1 sshd[1253]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:43:47.436212+00:00 ws1 systemd-logind[329]: Removed session 26.
+2026-12-25T16:43:48.687601+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/nano /etc/rsyslog.d/90-maxpatrol.conf
+2026-12-25T16:43:48.710784+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:43:48.905286+00:00 ws1 sshd[1281]: Accepted publickey for lab from 10.0.2.2 port 39946 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:43:48.944132+00:00 ws1 sshd[1281]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:43:48.991808+00:00 ws1 sshd[1281]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:43:49.024860+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:43:49.032086+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:43:49.032944+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:43:49.043157+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:43:49.060322+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 27
+2026-12-25T16:43:49.061274+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:43:49.079871+00:00 ws1 systemd-logind[329]: New session 27 of user lab.
+2026-12-25T16:43:49.165442+00:00 ws1 sshd[1281]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=27 object_path=/org/freedesktop/login1/session/_327 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:43:49.166235+00:00 ws1 sshd[1281]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:43:49.173375+00:00 ws1 sshd[1281]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:43:50.016512+00:00 ws1 sshd[1281]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:43:50.357490+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/tar -xf - -C /var/cache/apt/archives
+2026-12-25T16:43:50.370874+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:43:50.954835+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:43:50.973368+00:00 ws1 sshd[1322]: Received disconnect from 10.0.2.2 port 39946:11: disconnected by user
+2026-12-25T16:43:50.980627+00:00 ws1 sshd[1322]: Disconnected from user lab 10.0.2.2 port 39946
+2026-12-25T16:43:50.984223+00:00 ws1 sshd[1281]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:43:51.061221+00:00 ws1 systemd-logind[329]: Removed session 27.
+2026-12-25T16:43:51.669088+00:00 ws1 sshd[1342]: Accepted publickey for lab from 10.0.2.2 port 39962 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:43:51.688926+00:00 ws1 sshd[1342]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:43:51.713202+00:00 ws1 sshd[1342]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:43:51.729976+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:43:51.733016+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:43:51.735196+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:43:51.741632+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:43:51.742996+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 28
+2026-12-25T16:43:51.744483+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:43:51.767810+00:00 ws1 systemd-logind[329]: New session 28 of user lab.
+2026-12-25T16:43:51.840959+00:00 ws1 sshd[1342]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=28 object_path=/org/freedesktop/login1/session/_328 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:43:51.841786+00:00 ws1 sshd[1342]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:43:51.850653+00:00 ws1 sshd[1342]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:43:52.316937+00:00 ws1 sshd[1342]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:43:52.560532+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/apt-get --no-download --no-install-recommends install -y cockpit filebeat
+2026-12-25T16:43:52.572984+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:43:52.847953+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:43:55.199835+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/rsyslogd -N1
+2026-12-25T16:43:55.220788+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:43:56.248228+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:43:56.671821+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl restart rsyslog
+2026-12-25T16:43:56.701569+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:43:58.092118+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:00.889253+00:00 ws1 sshd[1461]: Accepted publickey for lab from 10.0.2.2 port 34808 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:44:00.933494+00:00 ws1 sshd[1461]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:44:00.991730+00:00 ws1 sshd[1461]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:44:01.034250+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:44:01.045351+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:44:01.054974+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:44:01.068761+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:44:01.070327+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 29
+2026-12-25T16:44:01.091724+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:44:01.124164+00:00 ws1 systemd-logind[329]: New session 29 of user lab.
+2026-12-25T16:44:01.271638+00:00 ws1 sshd[1461]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=29 object_path=/org/freedesktop/login1/session/_329 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:44:01.275410+00:00 ws1 sshd[1461]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:44:01.282209+00:00 ws1 sshd[1461]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:44:01.504640+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:01.537262+00:00 ws1 sshd[1363]: Received disconnect from 10.0.2.2 port 39962:11: disconnected by user
+2026-12-25T16:44:01.546595+00:00 ws1 sshd[1363]: Disconnected from user lab 10.0.2.2 port 39962
+2026-12-25T16:44:01.553924+00:00 ws1 sshd[1342]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:44:01.683524+00:00 ws1 systemd-logind[329]: Removed session 28.
+2026-12-25T16:44:02.088360+00:00 ws1 sshd[1461]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:44:02.261642+00:00 ws1 sshd[1493]: Received disconnect from 10.0.2.2 port 34808:11: disconnected by user
+2026-12-25T16:44:02.267434+00:00 ws1 sshd[1493]: Disconnected from user lab 10.0.2.2 port 34808
+2026-12-25T16:44:02.276535+00:00 ws1 sshd[1461]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:44:02.393543+00:00 ws1 systemd-logind[329]: Removed session 29.
+2026-12-25T16:44:23.180770+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su
+2026-12-25T16:44:23.198069+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:44:23.917452+00:00 ws1 su[1518]: (to root) root on pts/1
+2026-12-25T16:44:23.932638+00:00 ws1 su[1518]: pam_unix(su:session): session opened for user root(uid=0) by lab(uid=0)
+2026-12-25T16:44:23.964609+00:00 ws1 su[1518]: pam_systemd(su:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:44:23.999609+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:44:24.004393+00:00 ws1 systemd-logind[329]: pdpl-setup: Unit user-1000z0_0_0x0_0x0.slice found
+2026-12-25T16:44:24.009003+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:44:24.010039+00:00 ws1 systemd-logind[329]: pdpl-setup: User label text 0_0_0x0_0x0
+2026-12-25T16:44:25.316968+00:00 ws1 su[1518]: pam_unix(su:session): session closed for user root
+2026-12-25T16:44:25.342326+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:27.750418+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/rsyslogd -N1
+2026-12-25T16:44:27.762340+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:44:28.195075+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:28.382909+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl restart rsyslog
+2026-12-25T16:44:28.395647+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:44:29.073734+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:31.315618+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl enable rsyslog
+2026-12-25T16:44:31.357804+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:44:34.264266+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:34.790134+00:00 ws1 sshd[1616]: Accepted publickey for lab from 10.0.2.2 port 46018 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:44:34.809789+00:00 ws1 sshd[1616]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:44:34.832565+00:00 ws1 sshd[1616]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:44:34.867126+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:44:34.874695+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:44:34.876181+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:44:34.897923+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:44:34.900684+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 30
+2026-12-25T16:44:34.903462+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:44:34.947668+00:00 ws1 systemd-logind[329]: New session 30 of user lab.
+2026-12-25T16:44:35.046575+00:00 ws1 sshd[1616]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=30 object_path=/org/freedesktop/login1/session/_330 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:44:35.047992+00:00 ws1 sshd[1616]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:44:35.053387+00:00 ws1 sshd[1616]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:44:35.617509+00:00 ws1 sshd[1616]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:44:35.747278+00:00 ws1 sshd[1641]: Received disconnect from 10.0.2.2 port 46018:11: disconnected by user
+2026-12-25T16:44:35.751562+00:00 ws1 sshd[1641]: Disconnected from user lab 10.0.2.2 port 46018
+2026-12-25T16:44:35.755050+00:00 ws1 sshd[1616]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:44:35.812031+00:00 ws1 systemd-logind[329]: Removed session 30.
+2026-12-25T16:44:37.354940+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl enable --now cockpit.socket
+2026-12-25T16:44:37.366979+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:44:40.529517+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:41.656398+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl start cockpit
+2026-12-25T16:44:41.669039+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:44:43.304944+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:53.160088+00:00 ws1 sshd[1749]: Accepted publickey for lab from 10.0.2.2 port 49758 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:44:53.195796+00:00 ws1 sshd[1749]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:44:53.303769+00:00 ws1 sshd[1749]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:44:53.361137+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:44:53.369304+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:44:53.377602+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:44:53.397865+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:44:53.405174+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 31
+2026-12-25T16:44:53.408851+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:44:53.433886+00:00 ws1 systemd-logind[329]: New session 31 of user lab.
+2026-12-25T16:44:53.528789+00:00 ws1 sshd[1749]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=31 object_path=/org/freedesktop/login1/session/_331 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:44:53.529796+00:00 ws1 sshd[1749]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:44:53.541529+00:00 ws1 sshd[1749]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:44:54.896486+00:00 ws1 sshd[1749]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:44:55.701556+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/useradd -m -G systemd-journal -s /bin/bash observer
+2026-12-25T16:44:55.716396+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:44:56.293281+00:00 ws1 useradd[1802]: new group: name=observer, GID=1001
+2026-12-25T16:44:56.298824+00:00 ws1 useradd[1802]: new user: name=observer, UID=1001, GID=1001, home=/home/observer, shell=/bin/bash, from=none
+2026-12-25T16:44:56.312364+00:00 ws1 useradd[1802]: add 'observer' to group 'systemd-journal'
+2026-12-25T16:44:56.315244+00:00 ws1 useradd[1802]: add 'observer' to shadow group 'systemd-journal'
+2026-12-25T16:44:56.408864+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:56.606093+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/chpasswd
+2026-12-25T16:44:56.615925+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:44:57.462268+00:00 ws1 chpasswd[1827]: pam_unix(chpasswd:chauthtok): password changed for observer
+2026-12-25T16:44:57.482953+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:44:57.500272+00:00 ws1 sshd[1778]: Received disconnect from 10.0.2.2 port 49758:11: disconnected by user
+2026-12-25T16:44:57.507789+00:00 ws1 sshd[1778]: Disconnected from user lab 10.0.2.2 port 49758
+2026-12-25T16:44:57.516474+00:00 ws1 sshd[1749]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:44:57.597964+00:00 ws1 systemd-logind[329]: Removed session 31.
+2026-12-25T16:44:58.100552+00:00 ws1 sshd[1833]: Accepted publickey for lab from 10.0.2.2 port 49780 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:44:58.123341+00:00 ws1 sshd[1833]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:44:58.147747+00:00 ws1 sshd[1833]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:44:58.165616+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:44:58.169108+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:44:58.172699+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:44:58.178299+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:44:58.179854+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 32
+2026-12-25T16:44:58.181161+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:44:58.200994+00:00 ws1 systemd-logind[329]: New session 32 of user lab.
+2026-12-25T16:44:58.267356+00:00 ws1 sshd[1833]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=32 object_path=/org/freedesktop/login1/session/_332 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:44:58.268148+00:00 ws1 sshd[1833]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:44:58.279962+00:00 ws1 sshd[1833]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:44:59.036463+00:00 ws1 sshd[1833]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:45:06.298472+00:00 ws1 sshd[1856]: Accepted publickey for lab from 10.0.2.2 port 40986 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:45:06.320475+00:00 ws1 sshd[1856]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:45:06.348059+00:00 ws1 sshd[1856]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:45:06.373718+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:45:06.383871+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:45:06.388291+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:45:06.392637+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:45:06.395370+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 33
+2026-12-25T16:45:06.408131+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:45:06.432133+00:00 ws1 systemd-logind[329]: New session 33 of user lab.
+2026-12-25T16:45:06.495709+00:00 ws1 sshd[1856]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=33 object_path=/org/freedesktop/login1/session/_333 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:45:06.496721+00:00 ws1 sshd[1856]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:45:06.504246+00:00 ws1 sshd[1856]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:45:07.139479+00:00 ws1 sshd[1856]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:45:07.323459+00:00 ws1 sshd[1877]: Received disconnect from 10.0.2.2 port 40986:11: disconnected by user
+2026-12-25T16:45:07.328464+00:00 ws1 sshd[1877]: Disconnected from user lab 10.0.2.2 port 40986
+2026-12-25T16:45:07.338296+00:00 ws1 sshd[1856]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:45:07.410095+00:00 ws1 systemd-logind[329]: Removed session 33.
+2026-12-25T16:45:08.945760+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/useradd -m testib
+2026-12-25T16:45:08.963115+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:45:10.472418+00:00 ws1 useradd[1912]: new group: name=testib, GID=1002
+2026-12-25T16:45:10.479826+00:00 ws1 useradd[1912]: new user: name=testib, UID=1002, GID=1002, home=/home/testib, shell=/bin/sh, from=/dev/pts/1
+2026-12-25T16:45:10.626083+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:45:10.976032+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/passwd testib
+2026-12-25T16:45:10.991138+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:45:13.373373+00:00 ws1 cockpit-session: pam_unix(cockpit:session): session opened for user observer(uid=1001) by (uid=0)
+2026-12-25T16:45:13.400393+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:45:13.426972+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:45:13.431784+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:45:13.435372+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1001z0_0_0x0_0x0
+2026-12-25T16:45:13.444171+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1001z0_0_0x0_0x0
+2026-12-25T16:45:13.447220+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1001z0_0_0x0_0x0 to list of users
+2026-12-25T16:45:13.449296+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1001z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:45:13.450508+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1001z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:45:13.460284+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1001z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:45:13.462144+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1001
+2026-12-25T16:45:13.469015+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 34
+2026-12-25T16:45:13.470586+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user observer
+2026-12-25T16:45:13.548404+00:00 ws1 systemd-logind[329]: New session 34 of user observer.
+2026-12-25T16:45:14.002204+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user observer(uid=1001) by (uid=0)
+2026-12-25T16:45:14.642269+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:45:14.708063+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:45:14.709248+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1001z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:45:16.153995+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: Reply from logind: id=34 object_path=/org/freedesktop/login1/session/_334 runtime_path=/run/user/1001z0_0_0x0_0x0 session_fd=5 seat= vtnr=0 original_uid=1001
+2026-12-25T16:45:16.161355+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401001z_2eservice
+2026-12-25T16:45:16.167221+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: Systemd-user PID 1951
+2026-12-25T16:45:16.646849+00:00 ws1 passwd[1940]: pam_unix(passwd:chauthtok): password changed for testib
+2026-12-25T16:45:16.702755+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:45:16.790876+00:00 ws1 cockpit-session: pam_env(cockpit:session): deprecated reading of user environment enabled
+2026-12-25T16:45:22.323439+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/useradd -m testuser
+2026-12-25T16:45:22.369223+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:45:24.542164+00:00 ws1 useradd[2055]: new group: name=testuser, GID=1003
+2026-12-25T16:45:24.553563+00:00 ws1 useradd[2055]: new user: name=testuser, UID=1003, GID=1003, home=/home/testuser, shell=/bin/sh, from=/dev/pts/1
+2026-12-25T16:45:24.818484+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:45:37.878243+00:00 ws1 sshd[2072]: Accepted publickey for lab from 10.0.2.2 port 60646 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:45:37.900713+00:00 ws1 sshd[2072]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:45:37.926006+00:00 ws1 sshd[2072]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:45:37.946161+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:45:37.953886+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:45:37.955380+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:45:37.973678+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:45:37.975618+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 36
+2026-12-25T16:45:37.977729+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:45:38.017924+00:00 ws1 systemd-logind[329]: New session 36 of user lab.
+2026-12-25T16:45:38.163860+00:00 ws1 sshd[2072]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=36 object_path=/org/freedesktop/login1/session/_336 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:45:38.164676+00:00 ws1 sshd[2072]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:45:38.174813+00:00 ws1 sshd[2072]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:45:39.018741+00:00 ws1 sshd[2072]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:45:39.202286+00:00 ws1 sshd[2093]: Received disconnect from 10.0.2.2 port 60646:11: disconnected by user
+2026-12-25T16:45:39.209781+00:00 ws1 sshd[2093]: Disconnected from user lab 10.0.2.2 port 60646
+2026-12-25T16:45:39.215467+00:00 ws1 sshd[2072]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:45:39.350201+00:00 ws1 systemd-logind[329]: Removed session 36.
+2026-12-25T16:45:43.913704+00:00 ws1 sshd[1854]: Received disconnect from 10.0.2.2 port 49780:11: disconnected by user
+2026-12-25T16:45:43.923189+00:00 ws1 sshd[1854]: Disconnected from user lab 10.0.2.2 port 49780
+2026-12-25T16:45:43.930699+00:00 ws1 sshd[1833]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:45:44.038019+00:00 ws1 systemd-logind[329]: Removed session 32.
+2026-12-25T16:45:44.507886+00:00 ws1 sshd[2095]: Accepted publickey for lab from 10.0.2.2 port 60580 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:45:44.526853+00:00 ws1 sshd[2095]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:45:44.551700+00:00 ws1 sshd[2095]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:45:44.567685+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:45:44.571698+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:45:44.574912+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:45:44.582478+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:45:44.584430+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 37
+2026-12-25T16:45:44.586578+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:45:44.610352+00:00 ws1 systemd-logind[329]: New session 37 of user lab.
+2026-12-25T16:45:44.692194+00:00 ws1 sshd[2095]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=37 object_path=/org/freedesktop/login1/session/_337 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:45:44.693461+00:00 ws1 sshd[2095]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:45:44.704167+00:00 ws1 sshd[2095]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:45:45.213389+00:00 ws1 sshd[2095]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:45:45.529864+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/passwd -l observer
+2026-12-25T16:45:45.540579+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:45:46.084960+00:00 ws1 passwd[2135]: password for 'observer' changed by 'root'
+2026-12-25T16:45:46.093546+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:45:46.112759+00:00 ws1 sshd[2116]: Received disconnect from 10.0.2.2 port 60580:11: disconnected by user
+2026-12-25T16:45:46.118387+00:00 ws1 sshd[2116]: Disconnected from user lab 10.0.2.2 port 60580
+2026-12-25T16:45:46.126180+00:00 ws1 sshd[2095]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:45:46.185040+00:00 ws1 systemd-logind[329]: Removed session 37.
+2026-12-25T16:45:54.736064+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/passwd testuser
+2026-12-25T16:45:54.749088+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:45:58.933666+00:00 ws1 cockpit-session: pam_unix(cockpit:session): session closed for user observer
+2026-12-25T16:45:59.034313+00:00 ws1 systemd-logind[329]: Removed session 34.
+2026-12-25T16:46:02.891963+00:00 ws1 sshd[2169]: Accepted publickey for lab from 10.0.2.2 port 42514 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:46:02.908856+00:00 ws1 sshd[2169]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:46:02.931613+00:00 ws1 sshd[2169]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:02.950006+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:02.957317+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:02.958358+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:46:02.964569+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:46:02.965831+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 38
+2026-12-25T16:46:02.967232+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:46:02.987968+00:00 ws1 systemd-logind[329]: New session 38 of user lab.
+2026-12-25T16:46:03.052981+00:00 ws1 sshd[2169]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=38 object_path=/org/freedesktop/login1/session/_338 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:46:03.053871+00:00 ws1 sshd[2169]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:46:03.062371+00:00 ws1 sshd[2169]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:46:03.543000+00:00 ws1 sshd[2169]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:46:03.950300+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/chpasswd
+2026-12-25T16:46:03.962779+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:46:04.941313+00:00 ws1 chpasswd[2210]: pam_unix(chpasswd:chauthtok): password changed for observer
+2026-12-25T16:46:04.968020+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:04.990411+00:00 ws1 sshd[2190]: Received disconnect from 10.0.2.2 port 42514:11: disconnected by user
+2026-12-25T16:46:04.992578+00:00 ws1 sshd[2190]: Disconnected from user lab 10.0.2.2 port 42514
+2026-12-25T16:46:04.997763+00:00 ws1 sshd[2169]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:46:05.158905+00:00 ws1 systemd-logind[329]: Removed session 38.
+2026-12-25T16:46:05.417245+00:00 ws1 passwd[2164]: pam_unix(passwd:chauthtok): password changed for testuser
+2026-12-25T16:46:05.464176+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:05.849849+00:00 ws1 sshd[2217]: Accepted publickey for lab from 10.0.2.2 port 42524 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:46:05.874377+00:00 ws1 sshd[2217]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:46:05.904627+00:00 ws1 sshd[2217]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:05.924640+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:05.930284+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:05.933092+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:46:05.939901+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:46:05.941924+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 39
+2026-12-25T16:46:05.944625+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:46:05.974787+00:00 ws1 systemd-logind[329]: New session 39 of user lab.
+2026-12-25T16:46:06.056042+00:00 ws1 sshd[2217]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=39 object_path=/org/freedesktop/login1/session/_339 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:46:06.057116+00:00 ws1 sshd[2217]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:46:06.069156+00:00 ws1 sshd[2217]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:46:06.753021+00:00 ws1 sshd[2217]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:46:10.152185+00:00 ws1 sshd[2239]: Accepted publickey for lab from 10.0.2.2 port 52714 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:46:10.180455+00:00 ws1 sshd[2239]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:46:10.276042+00:00 ws1 sshd[2239]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:10.316321+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:10.328674+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:10.337500+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:46:10.352150+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:46:10.353867+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 40
+2026-12-25T16:46:10.359920+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:46:10.391112+00:00 ws1 systemd-logind[329]: New session 40 of user lab.
+2026-12-25T16:46:10.465850+00:00 ws1 sshd[2239]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=40 object_path=/org/freedesktop/login1/session/_340 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:46:10.466776+00:00 ws1 sshd[2239]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:46:10.475872+00:00 ws1 sshd[2239]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:46:11.060800+00:00 ws1 sshd[2239]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:46:11.215164+00:00 ws1 sshd[2264]: Received disconnect from 10.0.2.2 port 52714:11: disconnected by user
+2026-12-25T16:46:11.217535+00:00 ws1 sshd[2264]: Disconnected from user lab 10.0.2.2 port 52714
+2026-12-25T16:46:11.221809+00:00 ws1 sshd[2239]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:46:11.282521+00:00 ws1 systemd-logind[329]: Removed session 40.
+2026-12-25T16:46:15.407391+00:00 ws1 cockpit-session: pam_unix(cockpit:session): session opened for user observer(uid=1001) by (uid=0)
+2026-12-25T16:46:15.430991+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:15.453172+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:15.460841+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:15.465394+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1001z0_0_0x0_0x0
+2026-12-25T16:46:15.478270+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1001z0_0_0x0_0x0
+2026-12-25T16:46:15.484788+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1001z0_0_0x0_0x0 to list of users
+2026-12-25T16:46:15.486644+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1001z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:46:15.497829+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1001z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:46:15.506027+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1001z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:46:15.510362+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1001
+2026-12-25T16:46:15.523953+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 41
+2026-12-25T16:46:15.532203+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user observer
+2026-12-25T16:46:15.810462+00:00 ws1 systemd-logind[329]: New session 41 of user observer.
+2026-12-25T16:46:16.580981+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su - invaliduser
+2026-12-25T16:46:16.630341+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:46:16.776937+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user observer(uid=1001) by (uid=0)
+2026-12-25T16:46:18.320694+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:18.358755+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:46:18.372647+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1001z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:46:18.583998+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:19.450833+00:00 ws1 sshd[2326]: Accepted publickey for lab from 10.0.2.2 port 37652 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:46:19.507154+00:00 ws1 sshd[2326]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:46:19.558170+00:00 ws1 sshd[2326]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:19.678262+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:19.701959+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:19.708189+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:46:19.764199+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:46:19.769846+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 43
+2026-12-25T16:46:19.778029+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:46:19.905913+00:00 ws1 systemd-logind[329]: New session 43 of user lab.
+2026-12-25T16:46:20.100048+00:00 ws1 sshd[2326]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=43 object_path=/org/freedesktop/login1/session/_343 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:46:20.103604+00:00 ws1 sshd[2326]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:46:20.113322+00:00 ws1 sshd[2326]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:46:20.974630+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su - testuser
+2026-12-25T16:46:21.017009+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:46:21.774340+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: Reply from logind: id=41 object_path=/org/freedesktop/login1/session/_341 runtime_path=/run/user/1001z0_0_0x0_0x0 session_fd=5 seat= vtnr=0 original_uid=1001
+2026-12-25T16:46:21.782307+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401001z_2eservice
+2026-12-25T16:46:21.790996+00:00 ws1 cockpit-session: pam_systemd(cockpit:session): pdpl-setup: Systemd-user PID 2289
+2026-12-25T16:46:22.678269+00:00 ws1 cockpit-session: pam_env(cockpit:session): deprecated reading of user environment enabled
+2026-12-25T16:46:22.954542+00:00 ws1 sshd[2326]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:46:24.267741+00:00 ws1 su[2403]: (to testuser) root on pts/1
+2026-12-25T16:46:24.360198+00:00 ws1 sudo:      lab : PWD=/etc/filebeat ; USER=root ; COMMAND=/usr/bin/cp -n filebeat.yml filebeat.yml.orig
+2026-12-25T16:46:24.401851+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:46:24.439090+00:00 ws1 su[2403]: pam_unix(su-l:session): session opened for user testuser(uid=1003) by lab(uid=0)
+2026-12-25T16:46:24.541447+00:00 ws1 su[2403]: pam_systemd(su-l:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:24.594700+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:24.609516+00:00 ws1 systemd-logind[329]: pdpl-setup: Unit user-1000z0_0_0x0_0x0.slice found
+2026-12-25T16:46:24.611930+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:24.616264+00:00 ws1 systemd-logind[329]: pdpl-setup: User label text 0_0_0x0_0x0
+2026-12-25T16:46:27.236766+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:30.268056+00:00 ws1 sudo:      lab : PWD=/etc/filebeat ; USER=root ; COMMAND=/usr/bin/install -m 600 /dev/stdin filebeat.yml
+2026-12-25T16:46:30.316710+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:46:30.565585+00:00 ws1 su[2403]: pam_unix(su-l:session): session closed for user testuser
+2026-12-25T16:46:30.672551+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:33.855239+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:34.401662+00:00 ws1 sudo:      lab : PWD=/etc/filebeat ; USER=root ; COMMAND=/usr/bin/filebeat test config
+2026-12-25T16:46:34.421295+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:46:38.957367+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:39.251560+00:00 ws1 sudo:      lab : PWD=/etc/filebeat ; USER=root ; COMMAND=/usr/bin/filebeat test output
+2026-12-25T16:46:39.266779+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:46:40.449004+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:40.679549+00:00 ws1 sudo:      lab : PWD=/etc/filebeat ; USER=root ; COMMAND=/usr/bin/systemctl enable filebeat
+2026-12-25T16:46:40.692508+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:46:42.045143+00:00 ws1 unix_chkpwd[2573]: password check failed for user (testib)
+2026-12-25T16:46:42.089346+00:00 ws1 su: pam_unix(su-l:auth): authentication failure; logname=lab uid=1000 euid=0 tty=/dev/pts/0 ruser=lab rhost=  user=testib
+2026-12-25T16:46:42.738163+00:00 ws1 sshd[2571]: Accepted publickey for lab from 10.0.2.2 port 42646 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:46:43.129060+00:00 ws1 sshd[2571]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:46:44.138110+00:00 ws1 su[2469]: FAILED SU (to testib) lab on pts/0
+2026-12-25T16:46:47.130931+00:00 ws1 sshd[2571]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:46:47.257542+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:46:47.277936+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:46:47.286171+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:46:47.304781+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:46:47.308781+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 44
+2026-12-25T16:46:47.313006+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:46:47.375834+00:00 ws1 systemd-logind[329]: New session 44 of user lab.
+2026-12-25T16:46:47.523808+00:00 ws1 sshd[2571]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=44 object_path=/org/freedesktop/login1/session/_344 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:46:47.524732+00:00 ws1 sshd[2571]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:46:47.550818+00:00 ws1 sshd[2571]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:46:54.453476+00:00 ws1 sshd[2571]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:46:59.497616+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:46:59.624265+00:00 ws1 sshd[2571]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:00.357774+00:00 ws1 systemd-logind[329]: Removed session 44.
+2026-12-25T16:47:01.200048+00:00 ws1 sudo:      lab : PWD=/etc/filebeat ; USER=root ; COMMAND=/usr/bin/systemctl restart filebeat
+2026-12-25T16:47:01.224036+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:47:04.049288+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:04.166328+00:00 ws1 sshd[2398]: Received disconnect from 10.0.2.2 port 37652:11: disconnected by user
+2026-12-25T16:47:04.196282+00:00 ws1 sshd[2398]: Disconnected from user lab 10.0.2.2 port 37652
+2026-12-25T16:47:04.228527+00:00 ws1 sshd[2326]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:04.705423+00:00 ws1 systemd-logind[329]: Removed session 43.
+2026-12-25T16:47:12.899829+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su - testuser
+2026-12-25T16:47:12.925863+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:47:13.579145+00:00 ws1 su[2705]: (to testuser) root on pts/1
+2026-12-25T16:47:13.626078+00:00 ws1 su[2705]: pam_unix(su-l:session): session opened for user testuser(uid=1003) by lab(uid=0)
+2026-12-25T16:47:13.678356+00:00 ws1 su[2705]: pam_systemd(su-l:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:13.705292+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:13.712063+00:00 ws1 systemd-logind[329]: pdpl-setup: Unit user-1000z0_0_0x0_0x0.slice found
+2026-12-25T16:47:13.714919+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:13.723821+00:00 ws1 systemd-logind[329]: pdpl-setup: User label text 0_0_0x0_0x0
+2026-12-25T16:47:17.651649+00:00 ws1 su[2705]: pam_unix(su-l:session): session closed for user testuser
+2026-12-25T16:47:17.670787+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:24.461896+00:00 ws1 sshd[2738]: Accepted publickey for lab from 10.0.2.2 port 45794 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:47:24.503647+00:00 ws1 sshd[2738]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:47:24.611710+00:00 ws1 sshd[2738]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:24.666926+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep 'authentication failure' /var/log/auth.log
+2026-12-25T16:47:24.725780+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:47:24.754391+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:24.769500+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:24.775041+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:47:24.819927+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:47:24.825051+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 45
+2026-12-25T16:47:24.833915+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:47:24.924046+00:00 ws1 systemd-logind[329]: New session 45 of user lab.
+2026-12-25T16:47:25.061227+00:00 ws1 sshd[2738]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=45 object_path=/org/freedesktop/login1/session/_345 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:47:25.063550+00:00 ws1 sshd[2738]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:47:25.070555+00:00 ws1 sshd[2738]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:47:27.820909+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:28.267933+00:00 ws1 sshd[2738]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:47:28.759913+00:00 ws1 sshd[2788]: Received disconnect from 10.0.2.2 port 45794:11: disconnected by user
+2026-12-25T16:47:28.764922+00:00 ws1 sshd[2788]: Disconnected from user lab 10.0.2.2 port 45794
+2026-12-25T16:47:28.779991+00:00 ws1 sshd[2738]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:28.937949+00:00 ws1 systemd-logind[329]: Removed session 45.
+2026-12-25T16:47:30.261822+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/su
+2026-12-25T16:47:30.309033+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:47:30.670412+00:00 ws1 sshd[2795]: Accepted publickey for lab from 10.0.2.2 port 45384 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:47:30.756814+00:00 ws1 sshd[2795]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:47:30.877262+00:00 ws1 sshd[2795]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:30.939918+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:30.946569+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:30.954605+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:47:30.973027+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:47:30.996112+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 46
+2026-12-25T16:47:30.998113+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:47:31.031975+00:00 ws1 systemd-logind[329]: New session 46 of user lab.
+2026-12-25T16:47:31.170707+00:00 ws1 sshd[2795]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=46 object_path=/org/freedesktop/login1/session/_346 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:47:31.173733+00:00 ws1 sshd[2795]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:47:31.190756+00:00 ws1 sshd[2795]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:47:34.031990+00:00 ws1 su[2828]: (to root) root on pts/1
+2026-12-25T16:47:34.093702+00:00 ws1 su[2828]: pam_unix(su:session): session opened for user root(uid=0) by lab(uid=0)
+2026-12-25T16:47:34.220980+00:00 ws1 su[2828]: pam_systemd(su:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:34.290246+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:34.304379+00:00 ws1 systemd-logind[329]: pdpl-setup: Unit user-1000z0_0_0x0_0x0.slice found
+2026-12-25T16:47:34.306538+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:34.312671+00:00 ws1 systemd-logind[329]: pdpl-setup: User label text 0_0_0x0_0x0
+2026-12-25T16:47:34.385892+00:00 ws1 sshd[2795]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:47:35.904444+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/cat /var/log/auth.log
+2026-12-25T16:47:35.928679+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:47:38.109956+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:38.188307+00:00 ws1 sshd[2847]: Received disconnect from 10.0.2.2 port 45384:11: disconnected by user
+2026-12-25T16:47:38.190298+00:00 ws1 sshd[2847]: Disconnected from user lab 10.0.2.2 port 45384
+2026-12-25T16:47:38.202757+00:00 ws1 sshd[2795]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:38.536254+00:00 ws1 systemd-logind[329]: Removed session 46.
+2026-12-25T16:47:39.482122+00:00 ws1 sshd[2238]: Received disconnect from 10.0.2.2 port 42524:11: disconnected by user
+2026-12-25T16:47:39.489995+00:00 ws1 sshd[2238]: Disconnected from user lab 10.0.2.2 port 42524
+2026-12-25T16:47:39.513030+00:00 ws1 sshd[2217]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:39.692882+00:00 ws1 systemd-logind[329]: Removed session 39.
+2026-12-25T16:47:39.884648+00:00 ws1 sshd[2886]: Accepted publickey for lab from 10.0.2.2 port 57808 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:47:39.928090+00:00 ws1 sshd[2886]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:47:39.989457+00:00 ws1 sshd[2886]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:40.021721+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:40.026833+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:40.032151+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:47:40.047270+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:47:40.049870+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 47
+2026-12-25T16:47:40.052528+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:47:40.128182+00:00 ws1 systemd-logind[329]: New session 47 of user lab.
+2026-12-25T16:47:40.301244+00:00 ws1 sshd[2886]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=47 object_path=/org/freedesktop/login1/session/_347 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:47:40.302433+00:00 ws1 sshd[2886]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:47:40.311928+00:00 ws1 sshd[2886]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:47:40.386331+00:00 ws1 su[2828]: pam_unix(su:session): session closed for user root
+2026-12-25T16:47:40.467714+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:41.088626+00:00 ws1 sshd[2889]: Accepted publickey for lab from 10.0.2.2 port 57820 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:47:41.128341+00:00 ws1 sshd[2889]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:47:41.178719+00:00 ws1 sshd[2889]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:41.213731+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:41.224289+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:41.225414+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:47:41.240029+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:47:41.241676+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 48
+2026-12-25T16:47:41.260000+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:47:41.294101+00:00 ws1 systemd-logind[329]: New session 48 of user lab.
+2026-12-25T16:47:41.427695+00:00 ws1 sshd[2889]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=48 object_path=/org/freedesktop/login1/session/_348 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:47:41.432471+00:00 ws1 sshd[2889]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:47:41.438810+00:00 ws1 sshd[2889]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:47:41.764920+00:00 ws1 sshd[2886]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:47:42.368153+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/cat /var/log/syslog
+2026-12-25T16:47:42.384301+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:47:43.182573+00:00 ws1 sshd[2889]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:47:43.747976+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:43.801299+00:00 ws1 sshd[2914]: Received disconnect from 10.0.2.2 port 57808:11: disconnected by user
+2026-12-25T16:47:43.811195+00:00 ws1 sshd[2914]: Disconnected from user lab 10.0.2.2 port 57808
+2026-12-25T16:47:43.833535+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/passwd -l observer
+2026-12-25T16:47:43.854574+00:00 ws1 sshd[2886]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:43.869116+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-25T16:47:44.289774+00:00 ws1 systemd-logind[329]: Removed session 47.
+2026-12-25T16:47:44.802476+00:00 ws1 passwd[2968]: password for 'observer' changed by 'root'
+2026-12-25T16:47:44.811829+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:44.834441+00:00 ws1 sshd[2939]: Received disconnect from 10.0.2.2 port 57820:11: disconnected by user
+2026-12-25T16:47:44.841071+00:00 ws1 sshd[2939]: Disconnected from user lab 10.0.2.2 port 57820
+2026-12-25T16:47:44.846354+00:00 ws1 sshd[2889]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:47:44.995581+00:00 ws1 systemd-logind[329]: Removed session 48.
+2026-12-25T16:47:46.432446+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/auth.log
+2026-12-25T16:47:46.456443+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:47:52.541767+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:47:55.041454+00:00 ws1 cockpit-session: pam_unix(cockpit:session): session closed for user observer
+2026-12-25T16:47:55.181687+00:00 ws1 systemd-logind[329]: Removed session 41.
+2026-12-25T16:47:55.395323+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/nano /etc/rsyslog.conf
+2026-12-25T16:47:55.411847+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:47:59.381538+00:00 ws1 sshd[3019]: Accepted publickey for lab from 10.0.2.2 port 44498 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:47:59.398508+00:00 ws1 sshd[3019]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:47:59.431866+00:00 ws1 sshd[3019]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:47:59.454118+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:47:59.461041+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:47:59.462438+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:47:59.488833+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:47:59.491479+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 49
+2026-12-25T16:47:59.493735+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:47:59.530685+00:00 ws1 systemd-logind[329]: New session 49 of user lab.
+2026-12-25T16:47:59.630634+00:00 ws1 sshd[3019]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=49 object_path=/org/freedesktop/login1/session/_349 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:47:59.632809+00:00 ws1 sshd[3019]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:47:59.643857+00:00 ws1 sshd[3019]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:48:00.231158+00:00 ws1 sshd[3019]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:00.423485+00:00 ws1 sshd[3040]: Received disconnect from 10.0.2.2 port 44498:11: disconnected by user
+2026-12-25T16:48:00.426268+00:00 ws1 sshd[3040]: Disconnected from user lab 10.0.2.2 port 44498
+2026-12-25T16:48:00.433565+00:00 ws1 sshd[3019]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:00.523218+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:48:00.540500+00:00 ws1 systemd-logind[329]: Removed session 49.
+2026-12-25T16:48:03.272408+00:00 ws1 sudo:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/nano /etc/filebeat/filebeat.yml
+2026-12-25T16:48:03.285680+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by lab(uid=1000)
+2026-12-25T16:48:08.395228+00:00 ws1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T16:48:11.919288+00:00 ws1 sshd[3068]: Accepted publickey for lab from 10.0.2.2 port 50278 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:11.939448+00:00 ws1 sshd[3068]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:11.966935+00:00 ws1 sshd[3068]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:11.988900+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:11.995134+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:11.997702+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:12.004343+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:12.005843+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 50
+2026-12-25T16:48:12.007423+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:12.030693+00:00 ws1 systemd-logind[329]: New session 50 of user lab.
+2026-12-25T16:48:12.137488+00:00 ws1 sshd[3068]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=50 object_path=/org/freedesktop/login1/session/_350 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:12.144054+00:00 ws1 sshd[3068]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:12.152304+00:00 ws1 sshd[3068]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:48:12.733814+00:00 ws1 sshd[3068]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:12.920940+00:00 ws1 sshd[3091]: Received disconnect from 10.0.2.2 port 50278:11: disconnected by user
+2026-12-25T16:48:12.930106+00:00 ws1 sshd[3091]: Disconnected from user lab 10.0.2.2 port 50278
+2026-12-25T16:48:12.937265+00:00 ws1 sshd[3068]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:13.021149+00:00 ws1 systemd-logind[329]: Removed session 50.
+2026-12-25T16:48:13.492564+00:00 ws1 sshd[3093]: Accepted publickey for lab from 10.0.2.2 port 50286 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:13.513317+00:00 ws1 sshd[3093]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:13.559014+00:00 ws1 sshd[3093]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:13.604140+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:13.615906+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:13.619892+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:13.630791+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:13.637187+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 51
+2026-12-25T16:48:13.638881+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:13.653908+00:00 ws1 sshd[849]: Received disconnect from 10.0.2.2 port 34666:11: disconnected by user
+2026-12-25T16:48:13.664805+00:00 ws1 sshd[849]: Disconnected from user lab 10.0.2.2 port 34666
+2026-12-25T16:48:13.682956+00:00 ws1 sshd[828]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:13.720799+00:00 ws1 systemd-logind[329]: New session 51 of user lab.
+2026-12-25T16:48:13.837767+00:00 ws1 sshd[3093]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=51 object_path=/org/freedesktop/login1/session/_351 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:13.838881+00:00 ws1 sshd[3093]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:13.852225+00:00 ws1 sshd[3093]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 775
+2026-12-25T16:48:13.872313+00:00 ws1 systemd-logind[329]: Removed session 13.
+2026-12-25T16:48:14.487644+00:00 ws1 sshd[3093]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:14.625048+00:00 ws1 sshd[3115]: Received disconnect from 10.0.2.2 port 50286:11: disconnected by user
+2026-12-25T16:48:14.630913+00:00 ws1 sshd[3115]: Disconnected from user lab 10.0.2.2 port 50286
+2026-12-25T16:48:14.636068+00:00 ws1 sshd[3093]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:14.704163+00:00 ws1 systemd-logind[329]: Removed session 51.
+2026-12-25T16:48:31.262893+00:00 ws1 sshd[3118]: Accepted publickey for lab from 10.0.2.2 port 50450 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:31.314971+00:00 ws1 sshd[3118]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:31.391637+00:00 ws1 sshd[3118]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:31.459074+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:31.484822+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:31.493152+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:31.509043+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+2026-12-25T16:48:31.519407+00:00 ws1 systemd-logind[329]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+2026-12-25T16:48:31.524249+00:00 ws1 systemd-logind[329]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+2026-12-25T16:48:31.525860+00:00 ws1 systemd-logind[329]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:48:31.527774+00:00 ws1 systemd-logind[329]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+2026-12-25T16:48:31.537178+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+2026-12-25T16:48:31.539079+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 52
+2026-12-25T16:48:31.548786+00:00 ws1 systemd-logind[329]: pdpl-setup: Starting services for new user lab
+2026-12-25T16:48:31.715905+00:00 ws1 systemd-logind[329]: New session 52 of user lab.
+2026-12-25T16:48:32.321202+00:00 ws1 sshd[3120]: Accepted publickey for lab from 10.0.2.2 port 50462 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:32.356800+00:00 ws1 sshd[3120]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:32.405433+00:00 ws1 sshd[3120]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:32.420528+00:00 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:32.455115+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:32.464528+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:32.465698+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:32.480458+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:32.495651+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 53
+2026-12-25T16:48:32.497126+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:32.528105+00:00 ws1 systemd-logind[329]: New session 53 of user lab.
+2026-12-25T16:48:33.029564+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:33.035945+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+2026-12-25T16:48:33.037274+00:00 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+2026-12-25T16:48:34.493216+00:00 ws1 sshd[3118]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=52 object_path=/org/freedesktop/login1/session/_352 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:34.496229+00:00 ws1 sshd[3118]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:34.507888+00:00 ws1 sshd[3118]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:34.568370+00:00 ws1 sshd[3120]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=53 object_path=/org/freedesktop/login1/session/_353 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:34.576083+00:00 ws1 sshd[3120]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:34.581057+00:00 ws1 sshd[3120]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:35.707778+00:00 ws1 sshd[3118]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:35.840658+00:00 ws1 sshd[3120]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:36.125905+00:00 ws1 sshd[3194]: Received disconnect from 10.0.2.2 port 50450:11: disconnected by user
+2026-12-25T16:48:36.134293+00:00 ws1 sshd[3194]: Disconnected from user lab 10.0.2.2 port 50450
+2026-12-25T16:48:36.143410+00:00 ws1 sshd[3118]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:36.262446+00:00 ws1 systemd-logind[329]: Removed session 52.
+2026-12-25T16:48:36.326612+00:00 ws1 sshd[3196]: Received disconnect from 10.0.2.2 port 50462:11: disconnected by user
+2026-12-25T16:48:36.334035+00:00 ws1 sshd[3196]: Disconnected from user lab 10.0.2.2 port 50462
+2026-12-25T16:48:36.353832+00:00 ws1 sshd[3120]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:36.535545+00:00 ws1 systemd-logind[329]: Removed session 53.
+2026-12-25T16:48:37.177548+00:00 ws1 sshd[3198]: Accepted publickey for lab from 10.0.2.2 port 50486 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:37.204902+00:00 ws1 sshd[3198]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:37.231744+00:00 ws1 sshd[3198]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:37.254007+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:37.260919+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:37.264307+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:37.269432+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:37.280224+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 55
+2026-12-25T16:48:37.281902+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:37.307856+00:00 ws1 systemd-logind[329]: New session 55 of user lab.
+2026-12-25T16:48:37.426782+00:00 ws1 sshd[3198]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=55 object_path=/org/freedesktop/login1/session/_355 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:37.429280+00:00 ws1 sshd[3198]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:37.439917+00:00 ws1 sshd[3198]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:38.075072+00:00 ws1 sshd[3198]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:38.235299+00:00 ws1 sshd[3219]: Received disconnect from 10.0.2.2 port 50486:11: disconnected by user
+2026-12-25T16:48:38.244069+00:00 ws1 sshd[3219]: Disconnected from user lab 10.0.2.2 port 50486
+2026-12-25T16:48:38.249679+00:00 ws1 sshd[3198]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:38.341501+00:00 ws1 systemd-logind[329]: Removed session 55.
+2026-12-25T16:48:42.381039+00:00 ws1 sshd[3221]: Accepted publickey for lab from 10.0.2.2 port 52814 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:42.401743+00:00 ws1 sshd[3221]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:42.433803+00:00 ws1 sshd[3221]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:42.463681+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:42.465565+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:42.467480+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:42.475867+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:42.479153+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 56
+2026-12-25T16:48:42.487988+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:42.516155+00:00 ws1 systemd-logind[329]: New session 56 of user lab.
+2026-12-25T16:48:42.586789+00:00 ws1 sshd[3221]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=56 object_path=/org/freedesktop/login1/session/_356 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:42.588731+00:00 ws1 sshd[3221]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:42.595963+00:00 ws1 sshd[3221]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:43.251107+00:00 ws1 sshd[3221]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:44.329103+00:00 ws1 sshd[3246]: Accepted publickey for lab from 10.0.2.2 port 52818 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:44.348999+00:00 ws1 sshd[3246]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:44.378344+00:00 ws1 sshd[3246]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:44.401433+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:44.407248+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:44.411096+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:44.420431+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:44.430083+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 57
+2026-12-25T16:48:44.437713+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:44.452230+00:00 ws1 systemd-logind[329]: New session 57 of user lab.
+2026-12-25T16:48:44.514583+00:00 ws1 sshd[3246]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=57 object_path=/org/freedesktop/login1/session/_357 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:44.516420+00:00 ws1 sshd[3246]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:44.527273+00:00 ws1 sshd[3246]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:45.409654+00:00 ws1 sshd[3246]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:45.617532+00:00 ws1 audit7: LAB7-20261225T164831Z-gap
+2026-12-25T16:48:45.639841+00:00 ws1 sshd[3267]: Received disconnect from 10.0.2.2 port 52818:11: disconnected by user
+2026-12-25T16:48:45.642084+00:00 ws1 sshd[3267]: Disconnected from user lab 10.0.2.2 port 52818
+2026-12-25T16:48:45.653286+00:00 ws1 sshd[3246]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:45.863552+00:00 ws1 systemd-logind[329]: Removed session 57.
+2026-12-25T16:48:49.177766+00:00 ws1 sshd[3269]: Accepted publickey for lab from 10.0.2.2 port 36580 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:49.219397+00:00 ws1 sshd[3269]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:49.272209+00:00 ws1 sshd[3269]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:49.318084+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:49.336109+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:49.338349+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:49.353745+00:00 ws1 sshd[3242]: Received disconnect from 10.0.2.2 port 52814:11: disconnected by user
+2026-12-25T16:48:49.356733+00:00 ws1 sshd[3242]: Disconnected from user lab 10.0.2.2 port 52814
+2026-12-25T16:48:49.370836+00:00 ws1 sshd[3221]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:49.405062+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:49.407301+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 58
+2026-12-25T16:48:49.409898+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:49.464306+00:00 ws1 systemd-logind[329]: New session 58 of user lab.
+2026-12-25T16:48:49.609524+00:00 ws1 sshd[3269]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=58 object_path=/org/freedesktop/login1/session/_358 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:49.610316+00:00 ws1 sshd[3269]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:49.619139+00:00 ws1 sshd[3269]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:49.640210+00:00 ws1 systemd-logind[329]: Removed session 56.
+2026-12-25T16:48:50.224022+00:00 ws1 sshd[3269]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:50.355789+00:00 ws1 sshd[3291]: Received disconnect from 10.0.2.2 port 36580:11: disconnected by user
+2026-12-25T16:48:50.359367+00:00 ws1 sshd[3291]: Disconnected from user lab 10.0.2.2 port 36580
+2026-12-25T16:48:50.364339+00:00 ws1 sshd[3269]: pam_unix(sshd:session): session closed for user lab
+2026-12-25T16:48:50.425235+00:00 ws1 systemd-logind[329]: Removed session 58.
+2026-12-25T16:48:55.700199+00:00 ws1 sshd[3293]: Accepted publickey for lab from 10.0.2.2 port 36608 ssh2: ED25519 SHA256:2+gCz5YlvLRWg8Z9x7S6Di4uhm89g0J54dmNtb9Rfis
+2026-12-25T16:48:55.721068+00:00 ws1 sshd[3293]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+2026-12-25T16:48:55.761470+00:00 ws1 sshd[3293]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+2026-12-25T16:48:55.781818+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text received 
+2026-12-25T16:48:55.786916+00:00 ws1 systemd-logind[329]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+2026-12-25T16:48:55.788328+00:00 ws1 systemd-logind[329]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+2026-12-25T16:48:55.795551+00:00 ws1 systemd-logind[329]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+2026-12-25T16:48:55.797021+00:00 ws1 systemd-logind[329]: pdpl-setup: Create new session 59
+2026-12-25T16:48:55.798529+00:00 ws1 systemd-logind[329]: pdpl-setup: User UID 1000 started
+2026-12-25T16:48:55.825479+00:00 ws1 systemd-logind[329]: New session 59 of user lab.
+2026-12-25T16:48:55.898036+00:00 ws1 sshd[3293]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=59 object_path=/org/freedesktop/login1/session/_359 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+2026-12-25T16:48:55.898877+00:00 ws1 sshd[3293]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+2026-12-25T16:48:55.907850+00:00 ws1 sshd[3293]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 3125
+2026-12-25T16:48:56.497735+00:00 ws1 sshd[3293]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-12-25T16:48:56.820331+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/cat /var/log/auth.log
+2026-12-25T16:48:56.836983+00:00 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)

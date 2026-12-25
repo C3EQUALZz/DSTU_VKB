@@ -1,0 +1,11 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+16:44:20.272145 IP 192.168.56.11.55652 > 192.168.56.10.514: SYSLOG user.notice, length: 71
+E..c6.@.@.....8...8
+.d...Ok.<13>Dec 25 16:44:20 ws1 lab: Test message from Astra Linux to MaxPatrol
+16:44:21.860550 IP 192.168.56.11.55652 > 192.168.56.10.514: SYSLOG user.notice, length: 86
+E..r6.@.@.....8...8
+.d...^..<13>Dec 25 16:44:21 ws1 lab: Astra Linux -> MaxPatrol: ................ ..............
+2 packets captured
+2 packets received by filter
+0 packets dropped by kernel

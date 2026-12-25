@@ -1,0 +1,12 @@
+Config OK
+logstash: 192.168.56.10:5044...
+  connection...
+    parse host... OK
+    dns lookup... OK
+    addresses: 192.168.56.10
+    dial up... OK
+  TLS... WARN secure connection disabled
+  talk to server... OK
+Synchronizing state of filebeat.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable filebeat
+Created symlink /etc/systemd/system/multi-user.target.wants/filebeat.service → /lib/systemd/system/filebeat.service.

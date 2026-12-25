@@ -1,0 +1,6 @@
+ Container dstu-astra-7-logstash-1 Running 
+LISTEN 0      128    192.168.56.10:5044      0.0.0.0:*    users:(("sshd",pid=1789,fd=7))
+logstash-1  | [2026-12-25T16:43:47,575][INFO ][logstash.inputs.beats    ][main] Starting input listener {:address=>"0.0.0.0:5044"}
+logstash-1  | [2026-12-25T16:43:47,579][INFO ][logstash.javapipeline    ][main] Pipeline started {"pipeline.id"=>"main"}
+logstash-1  | [2026-12-25T16:43:47,587][INFO ][logstash.agent           ] Pipelines running {:count=>1, :running_pipelines=>[:main], :non_running_pipelines=>[]}
+logstash-1  | [2026-12-25T16:43:47,605][INFO ][org.logstash.beats.Server][main][a346b12ef83c35adb7a67ae4aeb304752731444ec57bf8b489b480a4d4a145dd] Starting server on port: 5044
