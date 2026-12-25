@@ -21,8 +21,8 @@ case ${1:-help} in
         exec docker compose --profile three exec -T "$name" node "$@"
         ;;
     check) exec ./check.sh "${2:-two}" ;;
-    status) exec docker compose --profile three ps -a ;;
-    stop) exec docker compose --profile three stop ;;
+    status) exec docker compose --profile three --profile beats ps -a ;;
+    stop) exec docker compose --profile three --profile beats stop ;;
     logs) exec docker compose --profile three logs --tail 60 "${2:-server}" ;;
     *) echo './lab start [three] | server | ws1 | admin | check [three] | status | logs [node] | stop' ;;
 esac

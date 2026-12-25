@@ -11,6 +11,16 @@ x-node: &node
     timeout: 12s
     retries: 3
 services:
+  logstash:
+    image: docker.elastic.co/logstash/logstash:8.11.4
+    profiles: [beats]
+    environment:
+      LS_JAVA_OPTS: "-Xms256m -Xmx512m"
+      XPACK_MONITORING_ENABLED: "false"
+      PIPELINE_WORKERS: "1"
+    volumes:
+      - ./practice/logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
+      - collected:/usr/share/logstash/data
   server:
     <<: *node
     build: .
@@ -50,6 +60,7 @@ networks:
       config:
         - subnet: 172.30.247.0/28
 volumes:
+  collected:
   server:
   ws1:
   admin:
