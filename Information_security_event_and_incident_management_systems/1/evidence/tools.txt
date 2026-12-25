@@ -11,3 +11,7 @@ tmux	3.3a-3+b5
 PASS netns
 PASS bridge
 PASS veth
+$ ./lab server 'command -v nmap; sudo lynis --version; nmap --version | head -1'
+/usr/bin/nmap
+3.0.8
+Nmap version 7.94SVN ( https://nmap.org )

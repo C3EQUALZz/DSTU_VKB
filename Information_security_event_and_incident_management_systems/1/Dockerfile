@@ -18,7 +18,7 @@ RUN set -e; printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr
     apt-get -o Acquire::https::Timeout=12 -o Acquire::Retries=4 install -y --no-install-recommends \
     systemd-sysv udev kmod openssh-server sudo iproute2 iputils-ping net-tools procps \
     audispd-plugins inotify-tools lsof git tmux python3 python3-venv python3-pip \
-    e2fsprogs less nano curl ca-certificates; \
+    e2fsprogs less nano curl ca-certificates file nmap; \
     rm -f /usr/sbin/policy-rc.d /etc/ssh/ssh_host_*; \
     ls /tmp/kernel/lib/modules; cat /etc/ssh/sshd_config | grep -v '^#'
 RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/boot/config-*; \
@@ -31,12 +31,14 @@ RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/
 
 FROM debian:bookworm AS interfaces
 RUN set -eu; dpkg --add-architecture amd64; apt-get update; \
-    cd /tmp; apt-get download ifupdown:amd64; mv ifupdown_*_amd64.deb ifupdown.deb
+    cd /tmp; apt-get download ifupdown:amd64 lynis; \
+    mv ifupdown_*_amd64.deb ifupdown.deb; mv lynis_*.deb lynis.deb
 
 FROM guest AS disk
 COPY --from=interfaces /tmp/ifupdown.deb /tmp/ifupdown.deb
+COPY --from=interfaces /tmp/lynis.deb /tmp/lynis.deb
 RUN set -eu; printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d; \
-    dpkg -i /tmp/ifupdown.deb; \
+    dpkg -i /tmp/ifupdown.deb /tmp/lynis.deb; \
     rm /usr/sbin/policy-rc.d; systemctl enable networking
 COPY guest/lab-node guest/lab-node.service guest/prepare /tmp/guest/
 RUN bash /tmp/guest/prepare
