@@ -1,0 +1,78 @@
+Synchronizing state of auditd.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable auditd
+[Journal]
+ForwardToSyslog=yes
+SystemMaxUse=128M
+No rules
+enabled 0
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 0
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 0
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+-w /usr/bin/sudo -p x -k sudo_exec
+-a always,exit -F arch=b64 -S execve -F key=exec_calls
+-a always,exit -F arch=b32 -S execve -F key=exec_calls
+-w /etc/passwd -p wa -k passwd_changes
+-w /etc/shadow -p wa -k shadow_changes
+-w /etc/group -p wa -k group_changes
+-a always,exit -F arch=b64 -S all -F path=/etc/shadow -F perm=r -F key=shadow_read
+-w /tmp/edu_payload -p wa -k temp_payload
+rule-files:
+  - /etc/suricata/rules/education.rules
+
+25/12/2026 -- 12:34:01 - <Info> - Running suricata under test mode
+25/12/2026 -- 12:34:01 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+25/12/2026 -- 12:34:02 - <Notice> - Configuration provided was successfully loaded. Exiting.
+Synchronizing state of suricata.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable suricata
+25/12/2026 -- 12:34:20 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+25/12/2026 -- 12:34:20 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+25/12/2026 -- 12:34:19 - <Info> - 1 rule files processed. 1 rules successfully loaded, 0 rules failed
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+active
+active
+active
+active
+2026-12-25T12:34:21.685163+00:00 server edu-check: LAB4 2026-12-25T12:34:21Z

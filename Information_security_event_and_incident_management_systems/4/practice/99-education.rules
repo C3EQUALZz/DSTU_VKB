@@ -1,0 +1,9 @@
+-w /usr/bin/sudo -p x -k sudo_exec
+-a always,exit -F arch=b64 -S execve -k exec_calls
+-a always,exit -F arch=b32 -S execve -k exec_calls
+-w /etc/passwd -p wa -k passwd_changes
+-w /etc/shadow -p wa -k shadow_changes
+-w /etc/group -p wa -k group_changes
+-a always,exit -F arch=b64 -F path=/etc/shadow -F perm=r -k shadow_read
+-w /tmp/edu_payload -p wa -k temp_payload
+-e 1

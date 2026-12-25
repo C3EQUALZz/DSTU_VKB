@@ -1,0 +1,17 @@
+active
+active
+2026-12-25T13:30:37+00:00
+HTTP 200 port 36294
+HTTP 200 port 47512
+HTTP 200 port 47518
+timeout exit=124
+Serving HTTP on 127.0.0.1 port 8080 (http://127.0.0.1:8080/) ...
+127.0.0.1 - - [25/Dec/2026 13:30:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:30:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:30:48] "GET / HTTP/1.1" 200 -
+12/25/2026-13:30:38.183470  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:36294 -> 127.0.0.1:8080
+12/25/2026-13:30:43.338961  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:47512 -> 127.0.0.1:8080
+12/25/2026-13:30:48.509118  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:47518 -> 127.0.0.1:8080
+2026-12-25T13:30:38.582720+00:00 server edu-ids: 12/25/2026-13:30:38.183470  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:36294 -> 127.0.0.1:8080
+2026-12-25T13:30:43.645239+00:00 server edu-ids: 12/25/2026-13:30:43.338961  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:47512 -> 127.0.0.1:8080
+2026-12-25T13:30:48.757630+00:00 server edu-ids: 12/25/2026-13:30:48.509118  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:47518 -> 127.0.0.1:8080

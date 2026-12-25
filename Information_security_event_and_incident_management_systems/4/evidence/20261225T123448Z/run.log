@@ -1,0 +1,57 @@
+/home/lab/20261225T123448Z
+enabled 1
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+active
+active
+active
+25/12/2026 -- 12:34:20 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+2026-12-25T12:34:52+00:00
+250 / 1000
+500 / 1000
+750 / 1000
+1000 / 1000
+1000 files, 1024000 bytes
+2026-12-25T12:35:32+00:00
+12:35:34 EduBrowser/1.0
+HTTP 200 port 47816
+12:35:40 BadBot/1.0
+HTTP 200 port 60202
+12:35:45 BadBot/1.0
+HTTP 200 port 60212
+12:35:50 BadBot/1.0
+HTTP 200 port 47184
+2026-12-25T12:35:55+00:00
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-25 12:35 UTC
+mass_dns: warning: Unable to determine any DNS servers. Reverse DNS is disabled. Try using --system-dns or specify valid servers with --dns-servers
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000035s latency).
+Not shown: 1023 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap done: 1 IP address (1 host up) scanned in 0.44 seconds
+uid=1000(lab) gid=1000(lab) groups=1000(lab)
+cat: /etc/shadow: Permission denied
+lab: exit=1
+sudo: exit=0
+/etc/passwd Permission denied
+/etc/shadow Permission denied
+/etc/group Permission denied
+enabled 1
+failure 1
+pid 282
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked

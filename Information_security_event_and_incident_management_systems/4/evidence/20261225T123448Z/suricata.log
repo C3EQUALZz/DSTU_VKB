@@ -1,0 +1,27 @@
+Dec 25 12:17:22 server systemd[1]: Started suricata.service - Suricata IDS/IDP daemon.
+Dec 25 12:17:22 server suricata[1581]: 25/12/2026 -- 12:17:22 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+-- Boot b6a8cbe5f60449cab55831683622c318 --
+Dec 25 12:31:31 server systemd[1]: Starting suricata.service - Suricata IDS/IDP daemon...
+Dec 25 12:31:33 server suricata[328]: 25/12/2026 -- 12:31:33 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+Dec 25 12:31:37 server systemd[1]: Started suricata.service - Suricata IDS/IDP daemon.
+Dec 25 12:31:55 server systemd[1]: Stopping suricata.service - Suricata IDS/IDP daemon...
+Dec 25 12:31:56 server suricatasc[551]: {"message": "Closing Suricata", "return": "OK"}
+Dec 25 12:31:58 server systemd[1]: suricata.service: Deactivated successfully.
+Dec 25 12:31:58 server systemd[1]: Stopped suricata.service - Suricata IDS/IDP daemon.
+Dec 25 12:31:58 server systemd[1]: suricata.service: Consumed 3.017s CPU time.
+-- Boot bc1f4dc987e84979b845761f20f2cd6b --
+Dec 25 12:32:42 server systemd[1]: Starting suricata.service - Suricata IDS/IDP daemon...
+Dec 25 12:32:45 server suricata[319]: 25/12/2026 -- 12:32:45 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+Dec 25 12:32:48 server systemd[1]: Started suricata.service - Suricata IDS/IDP daemon.
+Dec 25 12:34:16 server systemd[1]: Stopping suricata.service - Suricata IDS/IDP daemon...
+Dec 25 12:34:18 server systemd[1]: suricata.service: Deactivated successfully.
+Dec 25 12:34:18 server systemd[1]: Stopped suricata.service - Suricata IDS/IDP daemon.
+Dec 25 12:34:18 server systemd[1]: suricata.service: Consumed 3.869s CPU time.
+Dec 25 12:34:18 server systemd[1]: Started suricata.service - Suricata IDS/IDP daemon.
+Dec 25 12:34:18 server suricata[1225]: 25/12/2026 -- 12:34:18 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+Dec 25 12:34:19 server suricata[1225]: 25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to set feature via ioctl for 'lo': Operation not supported (95)
+Dec 25 12:34:19 server suricata[1225]: 25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to set feature via ioctl for 'lo': Operation not supported (95)
+Dec 25 12:34:19 server suricata[1225]: 25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to set feature via ioctl for 'lo': Operation not supported (95)
+Dec 25 12:34:19 server suricata[1225]: 25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_NIC_OFFLOADING(284)] - NIC offloading on lo: RX SET TX SET. Run: ethtool -K lo rx off tx off
+Dec 25 12:34:19 server suricata[1225]: 25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_NIC_OFFLOADING(284)] - NIC offloading on lo: SG: SET,  GRO: unset, LRO: unset, TSO: unset, GSO: unset. Run: ethtool -K lo sg off gro off lro off tso off gso off
+Dec 25 12:34:20 server suricata[1225]: 25/12/2026 -- 12:34:20 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.

@@ -1,0 +1,209 @@
+ Image dstu-astra-lab:lab4 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 656B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 4.05kB 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#3 DONE 0.1s
+
+#4 [internal] load metadata for docker.io/library/debian:bookworm
+#4 DONE 0.1s
+
+#5 [internal] load metadata for docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd
+#5 DONE 0.2s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 74B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 4.83kB 0.0s done
+#7 DONE 0.1s
+
+#8 [packages 1/2] FROM registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a
+#8 resolve registry.astralinux.ru/library/astra/ubi18@sha256:786169c9a41bfd3de0f5096f7c9e392abc0514284f780f15f6d2192658fa917a 0.1s done
+#8 DONE 0.1s
+
+#9 [stage-6 1/9] FROM docker.io/library/debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6
+#9 resolve docker.io/library/debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6 0.1s done
+#9 DONE 0.1s
+
+#10 [scanner 1/2] FROM docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd
+#10 resolve docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd 0.1s done
+#10 DONE 0.1s
+
+#11 [guest 2/4] RUN set -eux;     ls /tmp/kernel/boot; grep -E '^CONFIG_(VIRTIO_(PCI|BLK|NET)|EXT4_FS|E1000|DEVTMPFS|AUDIT|SCSI_VIRTIO|VIRTIO|ATA_PIIX|SERIAL_8250_CONSOLE)=' /tmp/kernel/boot/config-*;     apt-cache policy systemd-sysv audispd-plugins inotify-tools cockpit cockpit-ws suricata clamav osquery filebeat python3-pandas python3-matplotlib astra-safepolicy;     cat /etc/apt/sources.list; ls -l /etc/systemd/system || true
+#11 CACHED
+
+#12 [guest 3/4] RUN set -e; printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=12 -o Acquire::Retries=4 install -y --no-install-recommends     systemd-sysv udev kmod openssh-server sudo iproute2 iputils-ping net-tools procps     audispd-plugins inotify-tools lsof git tmux python3 python3-venv python3-pip     e2fsprogs less nano curl ca-certificates;     rm -f /usr/sbin/policy-rc.d /etc/ssh/ssh_host_*;     ls /tmp/kernel/lib/modules; cat /etc/ssh/sshd_config | grep -v '^#'
+#12 CACHED
+
+#13 [packages 2/2] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends       auditd rsyslog bsdutils && rm -rf /var/lib/apt/lists/*
+#13 CACHED
+
+#14 [guest 1/4] RUN set -eu; apt-get update;     DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends busybox-static cpio;     cd /tmp; apt-get download linux-image-6.1.177-1-generic;     dpkg-deb -x linux-image-*.deb /tmp/kernel;     mkdir /out; cp /tmp/kernel/boot/vmlinuz-* /out/vmlinuz
+#14 CACHED
+
+#15 [guest 4/4] RUN set -e; grep -E '^CONFIG_(BLK_DEV_SD|DEVTMPFS_MOUNT|SCSI|PCI)=' /tmp/kernel/boot/config-*;     find /tmp/kernel/lib -name 'virtio_blk*';     printf '#!/bin/sh\nexit 101\n' >/usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d;     apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=4 install -y --no-install-recommends     cockpit-ws cockpit-system python3-pandas python3-matplotlib suricata tcpdump filebeat;     rm -f /usr/sbin/policy-rc.d;     cp -a /tmp/kernel/lib/modules /lib/; depmod -a 6.1.177-1-generic
+#15 CACHED
+
+#16 [education 1/1] RUN set -eu; apt-get update -o APT::Update::Error-Mode=any;     apt-cache policy nmap netcat-openbsd clamav jq;     apt-get install -y --no-install-recommends nmap netcat-openbsd jq
+#16 2.036 Hit:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64 InRelease
+#16 2.135 Hit:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64 InRelease
+#16 3.681 Reading package lists...
+#16 4.440 nmap:
+#16 4.440   Installed: (none)
+#16 4.440   Candidate: 7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6
+#16 4.440   Version table:
+#16 4.440      7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6 900
+#16 4.440         900 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64/main amd64 Packages
+#16 4.440 netcat-openbsd:
+#16 4.440   Installed: (none)
+#16 4.440   Candidate: 1.219-1+b1
+#16 4.440   Version table:
+#16 4.440      1.219-1+b1 900
+#16 4.440         900 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 Packages
+#16 4.440 clamav:
+#16 4.440   Installed: (none)
+#16 4.440   Candidate: (none)
+#16 4.440   Version table:
+#16 4.440 jq:
+#16 4.440   Installed: (none)
+#16 4.440   Candidate: 1.7.1-5.astra6
+#16 4.440   Version table:
+#16 4.440      1.7.1-5.astra6 900
+#16 4.440         900 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 Packages
+#16 4.535 Reading package lists...
+#16 4.840 Building dependency tree...
+#16 4.891 Reading state information...
+#16 4.956 The following additional packages will be installed:
+#16 4.958   libjq1 liblinear4 liblua5.4-0 libonig5 nmap-common
+#16 4.958 Suggested packages:
+#16 4.958   liblinear-tools liblinear-dev ncat ndiff zenmap
+#16 5.146 The following NEW packages will be installed:
+#16 5.146   jq libjq1 liblinear4 liblua5.4-0 libonig5 netcat-openbsd nmap nmap-common
+#16 6.542 0 upgraded, 8 newly installed, 0 to remove and 0 not upgraded.
+#16 6.542 Need to get 6911 kB of archives.
+#16 6.542 After this operation, 28.9 MB of additional disk space will be used.
+#16 6.542 Get:1 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 netcat-openbsd amd64 1.219-1+b1 [42.0 kB]
+#16 6.896 Get:2 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libonig5 amd64 6.9.8-1+b1 [187 kB]
+#16 7.065 Get:3 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 libjq1 amd64 1.7.1-5.astra6 [165 kB]
+#16 7.116 Get:4 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 jq amd64 1.7.1-5.astra6 [79.3 kB]
+#16 7.131 Get:5 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 liblinear4 amd64 2.3.0+dfsg-5+b1 [40.6 kB]
+#16 7.137 Get:6 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/main-repository 1.8_x86-64/main amd64 liblua5.4-0 amd64 5.4.4-3+deb12u1 [138 kB]
+#16 7.169 Get:7 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64/main amd64 nmap-common all 7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6 [4333 kB]
+#16 7.673 Get:8 https://download.astralinux.ru/astra/frozen/1.8_x86-64/1.8.7/extended-repository 1.8_x86-64/main amd64 nmap amd64 7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6 [1926 kB]
+#16 8.111 debconf: delaying package configuration, since apt-utils is not installed
+#16 8.215 Fetched 6911 kB in 3s (2598 kB/s)
+#16 8.351 Selecting previously unselected package netcat-openbsd.
+#16 8.351 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48054 files and directories currently installed.)
+#16 8.462 Preparing to unpack .../0-netcat-openbsd_1.219-1+b1_amd64.deb ...
+#16 8.469 Unpacking netcat-openbsd (1.219-1+b1) ...
+#16 8.648 Selecting previously unselected package libonig5:amd64.
+#16 8.650 Preparing to unpack .../1-libonig5_6.9.8-1+b1_amd64.deb ...
+#16 8.655 Unpacking libonig5:amd64 (6.9.8-1+b1) ...
+#16 8.816 Selecting previously unselected package libjq1:amd64.
+#16 8.818 Preparing to unpack .../2-libjq1_1.7.1-5.astra6_amd64.deb ...
+#16 8.820 Unpacking libjq1:amd64 (1.7.1-5.astra6) ...
+#16 9.061 Selecting previously unselected package jq.
+#16 9.062 Preparing to unpack .../3-jq_1.7.1-5.astra6_amd64.deb ...
+#16 9.062 Unpacking jq (1.7.1-5.astra6) ...
+#16 9.258 Selecting previously unselected package liblinear4:amd64.
+#16 9.258 Preparing to unpack .../4-liblinear4_2.3.0+dfsg-5+b1_amd64.deb ...
+#16 9.260 Unpacking liblinear4:amd64 (2.3.0+dfsg-5+b1) ...
+#16 9.451 Selecting previously unselected package liblua5.4-0:amd64.
+#16 9.451 Preparing to unpack .../5-liblua5.4-0_5.4.4-3+deb12u1_amd64.deb ...
+#16 9.451 Unpacking liblua5.4-0:amd64 (5.4.4-3+deb12u1) ...
+#16 9.624 Selecting previously unselected package nmap-common.
+#16 9.625 Preparing to unpack .../6-nmap-common_7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6_all.deb ...
+#16 9.625 Unpacking nmap-common (7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6) ...
+#16 10.07 Selecting previously unselected package nmap.
+#16 10.07 Preparing to unpack .../7-nmap_7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6_amd64.deb ...
+#16 10.08 Unpacking nmap (7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6) ...
+#16 10.33 Setting up netcat-openbsd (1.219-1+b1) ...
+#16 10.39 update-alternatives: using /bin/nc.openbsd to provide /bin/nc (nc) in auto mode
+#16 10.39 update-alternatives: warning: skip creation of /usr/share/man/man1/nc.1.gz because associated file /usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+#16 10.39 update-alternatives: warning: skip creation of /usr/share/man/man1/netcat.1.gz because associated file /usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+#16 10.40 Setting up liblinear4:amd64 (2.3.0+dfsg-5+b1) ...
+#16 10.41 Setting up nmap-common (7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6) ...
+#16 10.48 Setting up liblua5.4-0:amd64 (5.4.4-3+deb12u1) ...
+#16 10.49 Setting up libonig5:amd64 (6.9.8-1+b1) ...
+#16 10.49 Setting up libjq1:amd64 (1.7.1-5.astra6) ...
+#16 10.49 Setting up nmap (7.94+git20230807.3be01efb1+dfsg-4~bpo12+1+b6) ...
+#16 10.50 Setting up jq (1.7.1-5.astra6) ...
+#16 10.50 Processing triggers for libc-bin (2.36-9+deb12u7.astra14) ...
+#16 DONE 10.8s
+
+#17 [disk 1/2] COPY guest/lab-node guest/lab-node.service guest/prepare /tmp/guest/
+#17 DONE 0.1s
+
+#18 [disk 2/2] RUN bash /tmp/guest/prepare
+#18 0.710 Synchronizing state of ssh.service with SysV service script with /lib/systemd/systemd-sysv-install.
+#18 0.710 Executing: /lib/systemd/systemd-sysv-install enable ssh
+#18 0.912 Synchronizing state of auditd.service with SysV service script with /lib/systemd/systemd-sysv-install.
+#18 0.912 Executing: /lib/systemd/systemd-sysv-install enable auditd
+#18 1.117 Created symlink /etc/systemd/system/multi-user.target.wants/lab-node.service → /etc/systemd/system/lab-node.service.
+#18 1.149 Synchronizing state of filebeat.service with SysV service script with /lib/systemd/systemd-sysv-install.
+#18 1.150 Executing: /lib/systemd/systemd-sysv-install disable filebeat
+#18 1.351 Synchronizing state of suricata.service with SysV service script with /lib/systemd/systemd-sysv-install.
+#18 1.351 Executing: /lib/systemd/systemd-sysv-install disable suricata
+#18 1.558 Removed "/etc/systemd/system/multi-user.target.wants/suricata.service".
+#18 1.558 Removed "/etc/systemd/system/sockets.target.wants/cockpit.socket".
+#18 1.585 Created symlink /etc/systemd/system/default.target → /lib/systemd/system/multi-user.target.
+#18 DONE 13.8s
+
+#19 [ram 1/1] RUN set -e; apt-get -o Acquire::https::Timeout=15 -o Acquire::Retries=3 install -y --no-install-recommends     initramfs-tools linux-astra-modules-6.1.177-1-generic gzip;     echo "MODULES=list" > /etc/initramfs-tools/conf.d/guest;     printf 'virtio_blk\nvirtio_net\nparsec\n' >>/etc/initramfs-tools/modules;     mkinitramfs -o /out/initrd 6.1.177-1-generic;     lsinitramfs /out/initrd | grep -E "parsec|virtio_blk"
+#19 CACHED
+
+#20 [stage-6 2/9] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends       qemu-system-x86 e2fsprogs openssh-client && rm -rf /var/lib/apt/lists/*
+#20 CACHED
+
+#21 [stage-6 3/9] COPY --from=disk /fs/ /vm/root/
+#21 ...
+
+#10 [scanner 1/2] FROM docker.io/clamav/clamav:stable@sha256:46eb6eaa5c37f92e472b9347090a5bb09f6d2ed57a0fce36af0843ddea98eddd
+#10 CACHED
+
+#22 [scanner 2/2] RUN set -eu; mkdir -p /av; cp /usr/bin/clamscan /av/;     ldd /usr/bin/clamscan | awk '/=>/ {print $3}' | sort -u | xargs -I{} cp -L {} /av/;     test -s /av/ld-musl-x86_64.so.1; test -s /var/lib/clamav/main.cvd
+#22 DONE 0.4s
+
+#21 [stage-6 3/9] COPY --from=disk /fs/ /vm/root/
+#21 DONE 12.2s
+
+#23 [stage-6 4/9] COPY --from=ram /out/ /vm/
+#23 DONE 0.3s
+
+#24 [stage-6 5/9] COPY --from=scanner /av/ /vm/root/opt/clamav/
+#24 DONE 0.1s
+
+#25 [stage-6 6/9] COPY --from=scanner /var/lib/clamav/ /vm/root/var/lib/clamav/
+#25 DONE 0.1s
+
+#26 [stage-6 7/9] COPY --chmod=755 guest/clamscan /vm/root/usr/local/bin/clamscan
+#26 DONE 0.0s
+
+#27 [stage-6 8/9] COPY --from=scanner /etc/clamav/certs/ /vm/root/etc/clamav/certs/
+#27 DONE 0.0s
+
+#28 [stage-6 9/9] COPY --chmod=755 host/ /usr/local/bin/
+#28 DONE 0.0s
+
+#29 exporting to image
+#29 exporting layers
+#29 exporting layers 47.8s done
+#29 exporting manifest sha256:eed3381b92cc2a030783b0ccce08b750ac4d7178c155c482398f21df3846bec6 done
+#29 exporting config sha256:1cb12ea48e0b709b6b2eae8937c4cb01ad43c4725fdb70238124b992f9fd3d32 done
+#29 exporting attestation manifest sha256:96dcec28588b5f230c8c4e7ee942d05de0fa54fca5b2e8eef451e4ed1ac36ed4 done
+#29 exporting manifest list sha256:f4d176b2b1ef85376c6d5f03b700474db7a08db9cc1527360a6a0549e615fd21 done
+#29 naming to docker.io/library/dstu-astra-lab:lab4 done
+#29 unpacking to docker.io/library/dstu-astra-lab:lab4
+#29 unpacking to docker.io/library/dstu-astra-lab:lab4 9.5s done
+#29 DONE 57.4s
+
+#30 resolving provenance for metadata file
+#30 DONE 0.0s
+ Image dstu-astra-lab:lab4 Built 

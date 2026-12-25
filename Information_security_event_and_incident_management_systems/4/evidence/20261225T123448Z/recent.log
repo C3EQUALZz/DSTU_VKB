@@ -1,0 +1,28 @@
+Dec 25 12:44:42 server audit: EXECVE argc=4 a0="sudo" a1="tail" a2="-4" a3="/var/log/suricata/fast.log"
+Dec 25 12:44:43 server sudo[3608]:      lab : PWD=/home/lab/20261225T123448Z ; USER=root ; COMMAND=/usr/bin/tail -4 /var/log/suricata/fast.log
+Dec 25 12:44:43 server audit: EXECVE argc=3 a0="tail" a1="-4" a2="/var/log/suricata/fast.log"
+Dec 25 12:44:45 server audit: EXECVE argc=10 a0="dpkg-query" a1="-W" a2="auditd" a3="audispd-plugins" a4="rsyslog" a5="suricata" a6="tcpdump" a7="nmap" a8="netcat-openbsd" a9="jq"
+Dec 25 12:44:47 server audit: EXECVE argc=7 a0="sudo" a1="journalctl" a2="-t" a3="edu-check" a4="-n" a5="2" a6="--no-pager"
+Dec 25 12:44:47 server sudo[3604]:      lab : PWD=/home/lab/20261225T123448Z ; USER=root ; COMMAND=/usr/bin/journalctl -t edu-check -n 2 --no-pager
+Dec 25 12:44:48 server audit: EXECVE argc=6 a0="journalctl" a1="-t" a2="edu-check" a3="-n" a4="2" a5="--no-pager"
+Dec 25 12:45:08 server audit: EXECVE argc=7 a0="sudo" a1="journalctl" a2="-t" a3="edu-check" a4="-n" a5="2" a6="--no-pager"
+Dec 25 12:45:08 server sudo[3940]:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/journalctl -t edu-check -n 2 --no-pager
+Dec 25 12:45:09 server audit: EXECVE argc=6 a0="journalctl" a1="-t" a2="edu-check" a3="-n" a4="2" a5="--no-pager"
+Dec 25 12:45:09 server audit: EXECVE argc=4 a0="sudo" a1="grep" a2="edu-check" a3="/var/log/edu_incidents.log"
+Dec 25 12:45:10 server sudo[3962]:      lab : TTY=pts/0 ; PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep edu-check /var/log/edu_incidents.log
+Dec 25 12:45:11 server audit: EXECVE argc=3 a0="grep" a1="edu-check" a2="/var/log/edu_incidents.log"
+Dec 25 12:45:13 server audit: EXECVE argc=6 a0="systemctl" a1="is-active" a2="auditd" a3="systemd-journald" a4="rsyslog" a5="suricata"
+Dec 25 12:45:13 server audit: EXECVE argc=5 a0="ps" a1="-C" a2="suricata" a3="-o" a4="args="
+Dec 25 12:45:23 server audit: EXECVE argc=4 a0="sudo" a1="tail" a2="-200" a3="/var/log/suricata/fast.log"
+Dec 25 12:45:23 server sudo[4216]:      lab : PWD=/home/lab/20261225T123448Z ; USER=root ; COMMAND=/usr/bin/tail -200 /var/log/suricata/fast.log
+Dec 25 12:45:23 server audit: EXECVE argc=3 a0="tail" a1="-200" a2="/var/log/suricata/fast.log"
+Dec 25 12:45:23 server audit: EXECVE argc=5 a0="sudo" a1="jq" a2="-c" a3=73656C656374282E6576656E745F747970653D3D22616C65727422206F72202E6576656E745F747970653D3D22687474702229 a4="/var/log/suricata/eve.json"
+Dec 25 12:45:24 server sudo[4235]:      lab : PWD=/home/lab/20261225T123448Z ; USER=root ; COMMAND=/usr/bin/jq -c 'select(.event_type=="alert" or .event_type=="http")' /var/log/suricata/eve.json
+Dec 25 12:45:24 server audit: EXECVE argc=4 a0="jq" a1="-c" a2=73656C656374282E6576656E745F747970653D3D22616C65727422206F72202E6576656E745F747970653D3D22687474702229 a3="/var/log/suricata/eve.json"
+Dec 25 12:45:25 server audit: EXECVE argc=7 a0="sudo" a1="journalctl" a2="-u" a3="auditd" a4="-n" a5="200" a6="--no-pager"
+Dec 25 12:45:25 server sudo[4273]:      lab : PWD=/home/lab/20261225T123448Z ; USER=root ; COMMAND=/usr/bin/journalctl -u auditd -n 200 --no-pager
+Dec 25 12:45:26 server audit: EXECVE argc=6 a0="journalctl" a1="-u" a2="auditd" a3="-n" a4="200" a5="--no-pager"
+Dec 25 12:45:26 server audit: EXECVE argc=7 a0="sudo" a1="journalctl" a2="-u" a3="suricata" a4="-n" a5="200" a6="--no-pager"
+Dec 25 12:45:26 server sudo[4292]:      lab : PWD=/home/lab/20261225T123448Z ; USER=root ; COMMAND=/usr/bin/journalctl -u suricata -n 200 --no-pager
+Dec 25 12:45:27 server audit: EXECVE argc=6 a0="journalctl" a1="-u" a2="suricata" a3="-n" a4="200" a5="--no-pager"
+Dec 25 12:45:27 server audit: EXECVE argc=3 a0="grep" a1="-E" a2="edu-|suricata|auditd"

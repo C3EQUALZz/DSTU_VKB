@@ -1,0 +1,13 @@
+2026-12-25T13:12:05.587437804Z containerd-shim invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=-499
+2026-12-25T13:12:05.591581013Z Free swap  = 244kB
+2026-12-25T13:12:05.591606971Z Total swap = 1048572kB
+2026-12-25T13:12:05.591611221Z 2097152 pages RAM
+2026-12-25T13:12:05.591665638Z [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+2026-12-25T13:12:05.591858263Z [  83422] 65534 83422  1193170   309467   309466        1         0  3518464    56862             0 qemu-system-x86
+2026-12-25T13:12:05.591892554Z [  83483] 65534 83483  1312658   321577   321576        1         0  3588096    49752             0 qemu-system-x86
+2026-12-25T13:12:05.591943929Z [  86335] 65534 86335  1369196   347198   347197        1         0  3723264    32744             0 qemu-system-x86
+2026-12-25T13:12:05.591990971Z [  89244] 65534 89244  1260994   337419   337418        1         0  3510272    23083             0 qemu-system-x86
+2026-12-25T13:12:05.592044096Z [  89304] 65534 89304  1367575   391030   391029        1         0  4255744    50985             0 qemu-system-x86
+2026-12-25T13:12:05.592087554Z [  95070]     0 95070   171505    66876    66875        1         0   950272      141             0 soffice.bin
+2026-12-25T13:12:05.592115221Z oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/docker/59b2988d26dfd5e96cb60471a577191959773a75dde37005d2dcd6648956476c,task=qemu-system-x86,pid=89304,uid=65534
+2026-12-25T13:12:05.592157971Z Out of memory: Killed process 89304 (qemu-system-x86) total-vm:5470300kB, anon-rss:1564116kB, file-rss:4kB, shmem-rss:0kB, UID:65534 pgtables:4156kB oom_score_adj:0

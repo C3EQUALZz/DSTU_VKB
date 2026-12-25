@@ -1,0 +1,5 @@
+2026-12-25T12:17:23.909317+00:00 server edu-check: LAB4 2026-12-25T12:17:23Z
+2026-12-25T12:34:21.685163+00:00 server edu-check: LAB4 2026-12-25T12:34:21Z
+2026-12-25T12:35:40.677404+00:00 server edu-ids: 12/25/2026-12:35:40.326132  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:60202 -> 127.0.0.1:8080
+2026-12-25T12:35:45.788109+00:00 server edu-ids: 12/25/2026-12:35:45.533323  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:60212 -> 127.0.0.1:8080
+2026-12-25T12:35:50.906130+00:00 server edu-ids: 12/25/2026-12:35:50.742200  [**] [1:1000001:1] EDU Test - BadBot UA [**] [Classification: (null)] [Priority: 3] {TCP} 127.0.0.1:47184 -> 127.0.0.1:8080

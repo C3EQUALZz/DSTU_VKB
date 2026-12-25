@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/clamav/ld-musl-x86_64.so.1 --library-path /opt/clamav /opt/clamav/clamscan "$@"

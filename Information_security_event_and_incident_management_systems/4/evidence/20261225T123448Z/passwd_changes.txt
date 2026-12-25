@@ -1,0 +1,1 @@
+type=SYSCALL msg=audit(1798202160.432:2934): arch=c000003e syscall=257 success=no exit=-13 a0=ffffff9c a1=77941c7285c0 a2=80001 a3=0 items=1 ppid=2606 pid=2629 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=16 comm="python3" exe="/usr/bin/python3.11" subj=0:0:0:0:0 key="passwd_changes"

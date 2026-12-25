@@ -1,0 +1,103 @@
+Dec 25 12:14:39 alse systemd[1]: Starting auditd.service - Security Auditing Service...
+Dec 25 12:14:39 alse auditd[281]: No plugins found, not dispatching events
+Dec 25 12:14:39 alse auditd[281]: Init complete, auditd 3.0.9 listening for events (startup state enable)
+Dec 25 12:14:41 alse augenrules[303]: No rules
+Dec 25 12:14:41 alse augenrules[303]: enabled 1
+Dec 25 12:14:41 alse augenrules[303]: failure 1
+Dec 25 12:14:41 alse augenrules[303]: pid 281
+Dec 25 12:14:41 alse augenrules[303]: rate_limit 0
+Dec 25 12:14:41 alse augenrules[303]: backlog_limit 8192
+Dec 25 12:14:41 alse augenrules[303]: lost 0
+Dec 25 12:14:41 alse augenrules[303]: backlog 0
+Dec 25 12:14:41 alse augenrules[303]: backlog_wait_time 15000
+Dec 25 12:14:41 alse augenrules[303]: backlog_wait_time_actual 0
+Dec 25 12:14:41 alse augenrules[303]: enabled 1
+Dec 25 12:14:41 alse augenrules[303]: failure 1
+Dec 25 12:14:41 alse augenrules[303]: pid 281
+Dec 25 12:14:41 alse augenrules[303]: rate_limit 0
+Dec 25 12:14:41 alse augenrules[303]: backlog_limit 8192
+Dec 25 12:14:41 alse augenrules[303]: lost 0
+Dec 25 12:14:41 alse augenrules[303]: backlog 0
+Dec 25 12:14:41 alse augenrules[303]: backlog_wait_time 15000
+Dec 25 12:14:41 alse augenrules[303]: backlog_wait_time_actual 0
+Dec 25 12:14:41 alse augenrules[303]: enabled 1
+Dec 25 12:14:41 alse augenrules[303]: failure 1
+Dec 25 12:14:41 alse augenrules[303]: pid 281
+Dec 25 12:14:41 alse augenrules[303]: rate_limit 0
+Dec 25 12:14:41 alse augenrules[303]: backlog_limit 8192
+Dec 25 12:14:41 alse augenrules[303]: lost 0
+Dec 25 12:14:41 alse augenrules[303]: backlog 0
+Dec 25 12:14:41 alse augenrules[303]: backlog_wait_time 60000
+Dec 25 12:14:41 alse augenrules[303]: backlog_wait_time_actual 0
+Dec 25 12:14:41 alse systemd[1]: Started auditd.service - Security Auditing Service.
+-- Boot b6a8cbe5f60449cab55831683622c318 --
+Dec 25 12:31:28 server systemd[1]: Starting auditd.service - Security Auditing Service...
+Dec 25 12:31:29 server auditd[285]: No plugins found, not dispatching events
+Dec 25 12:31:29 server auditd[285]: Init complete, auditd 3.0.9 listening for events (startup state enable)
+Dec 25 12:31:30 server augenrules[309]: No rules
+Dec 25 12:31:30 server augenrules[309]: enabled 1
+Dec 25 12:31:30 server augenrules[309]: failure 1
+Dec 25 12:31:30 server augenrules[309]: pid 285
+Dec 25 12:31:30 server augenrules[309]: rate_limit 0
+Dec 25 12:31:30 server augenrules[309]: backlog_limit 8192
+Dec 25 12:31:30 server augenrules[309]: lost 0
+Dec 25 12:31:30 server augenrules[309]: backlog 0
+Dec 25 12:31:30 server augenrules[309]: backlog_wait_time 15000
+Dec 25 12:31:30 server augenrules[309]: backlog_wait_time_actual 0
+Dec 25 12:31:30 server augenrules[309]: enabled 1
+Dec 25 12:31:30 server augenrules[309]: failure 1
+Dec 25 12:31:30 server augenrules[309]: pid 285
+Dec 25 12:31:30 server augenrules[309]: rate_limit 0
+Dec 25 12:31:30 server augenrules[309]: backlog_limit 8192
+Dec 25 12:31:30 server augenrules[309]: lost 0
+Dec 25 12:31:30 server augenrules[309]: backlog 0
+Dec 25 12:31:30 server augenrules[309]: backlog_wait_time 15000
+Dec 25 12:31:30 server augenrules[309]: backlog_wait_time_actual 0
+Dec 25 12:31:30 server augenrules[309]: enabled 1
+Dec 25 12:31:30 server augenrules[309]: failure 1
+Dec 25 12:31:30 server augenrules[309]: pid 285
+Dec 25 12:31:30 server augenrules[309]: rate_limit 0
+Dec 25 12:31:30 server augenrules[309]: backlog_limit 8192
+Dec 25 12:31:30 server augenrules[309]: lost 0
+Dec 25 12:31:30 server augenrules[309]: backlog 0
+Dec 25 12:31:30 server augenrules[309]: backlog_wait_time 60000
+Dec 25 12:31:30 server augenrules[309]: backlog_wait_time_actual 0
+Dec 25 12:31:30 server systemd[1]: Started auditd.service - Security Auditing Service.
+Dec 25 12:31:59 server systemd[1]: Stopping auditd.service - Security Auditing Service...
+Dec 25 12:31:59 server auditd[285]: The audit daemon is exiting.
+Dec 25 12:31:59 server systemd[1]: auditd.service: Deactivated successfully.
+Dec 25 12:31:59 server systemd[1]: Stopped auditd.service - Security Auditing Service.
+-- Boot bc1f4dc987e84979b845761f20f2cd6b --
+Dec 25 12:32:39 server systemd[1]: Starting auditd.service - Security Auditing Service...
+Dec 25 12:32:40 server auditd[282]: No plugins found, not dispatching events
+Dec 25 12:32:40 server auditd[282]: Init complete, auditd 3.0.9 listening for events (startup state enable)
+Dec 25 12:32:41 server augenrules[285]: /sbin/augenrules: No change
+Dec 25 12:32:41 server augenrules[300]: No rules
+Dec 25 12:32:41 server augenrules[300]: enabled 1
+Dec 25 12:32:41 server augenrules[300]: failure 1
+Dec 25 12:32:41 server augenrules[300]: pid 282
+Dec 25 12:32:41 server augenrules[300]: rate_limit 0
+Dec 25 12:32:41 server augenrules[300]: backlog_limit 8192
+Dec 25 12:32:41 server augenrules[300]: lost 0
+Dec 25 12:32:41 server augenrules[300]: backlog 0
+Dec 25 12:32:41 server augenrules[300]: backlog_wait_time 15000
+Dec 25 12:32:41 server augenrules[300]: backlog_wait_time_actual 0
+Dec 25 12:32:41 server augenrules[300]: enabled 1
+Dec 25 12:32:41 server augenrules[300]: failure 1
+Dec 25 12:32:41 server augenrules[300]: pid 282
+Dec 25 12:32:41 server augenrules[300]: rate_limit 0
+Dec 25 12:32:41 server augenrules[300]: backlog_limit 8192
+Dec 25 12:32:41 server augenrules[300]: lost 0
+Dec 25 12:32:41 server augenrules[300]: backlog 0
+Dec 25 12:32:41 server augenrules[300]: backlog_wait_time 15000
+Dec 25 12:32:41 server augenrules[300]: backlog_wait_time_actual 0
+Dec 25 12:32:41 server augenrules[300]: enabled 1
+Dec 25 12:32:41 server augenrules[300]: failure 1
+Dec 25 12:32:41 server augenrules[300]: pid 282
+Dec 25 12:32:41 server augenrules[300]: rate_limit 0
+Dec 25 12:32:41 server augenrules[300]: backlog_limit 8192
+Dec 25 12:32:41 server augenrules[300]: lost 0
+Dec 25 12:32:41 server augenrules[300]: backlog 0
+Dec 25 12:32:41 server augenrules[300]: backlog_wait_time 60000
+Dec 25 12:32:41 server augenrules[300]: backlog_wait_time_actual 0
+Dec 25 12:32:41 server systemd[1]: Started auditd.service - Security Auditing Service.

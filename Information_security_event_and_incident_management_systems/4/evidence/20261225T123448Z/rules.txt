@@ -1,0 +1,12 @@
+-a always,exit -F arch=b64 -S open,execve,rename,mkdir,rmdir,creat,link,unlink,symlink,chmod,fchmod,chown,fchown,lchown,setuid,setgid,setreuid,setregid,setresuid,setresgid,setfsuid,setfsgid,mknod,chroot,mount,umount2,init_module,delete_module,setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr,openat,mkdirat,mknodat,fchownat,unlinkat,renameat,linkat,symlinkat,fchmodat,finit_module,renameat2,execveat,move_mount -F subj_type=psaud -F key=parsec-p
+-a always,exit -F arch=b32 -S open,creat,link,unlink,execve,mknod,chmod,lchown,mount,setuid,rename,mkdir,rmdir,setgid,umount2,chroot,setreuid,setregid,symlink,fchmod,fchown,init_module,delete_module,setfsuid,setfsgid,setresuid,setresgid,chown,setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr,openat,mkdirat,mknodat,fchownat,unlinkat,renameat,linkat,symlinkat,fchmodat,finit_module,renameat2,execveat,move_mount -F subj_type=psaud -F key=parsec-p
+-a always,exit -F arch=b64 -S open,execve,rename,mkdir,rmdir,creat,link,unlink,symlink,chmod,fchmod,chown,fchown,lchown,mknod,setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr,openat,mkdirat,mknodat,fchownat,unlinkat,renameat,linkat,symlinkat,fchmodat,renameat2,execveat -F obj_type=faud -F key=parsec-f
+-a always,exit -F arch=b32 -S open,creat,link,unlink,execve,mknod,chmod,lchown,rename,mkdir,rmdir,symlink,fchmod,fchown,chown,setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr,openat,mkdirat,mknodat,fchownat,unlinkat,renameat,linkat,symlinkat,fchmodat,renameat2,execveat -F obj_type=faud -F key=parsec-f
+-w /usr/bin/sudo -p x -k sudo_exec
+-a always,exit -F arch=b64 -S execve -F key=exec_calls
+-a always,exit -F arch=b32 -S execve -F key=exec_calls
+-w /etc/passwd -p wa -k passwd_changes
+-w /etc/shadow -p wa -k shadow_changes
+-w /etc/group -p wa -k group_changes
+-a always,exit -F arch=b64 -S all -F path=/etc/shadow -F perm=r -F key=shadow_read
+-w /tmp/edu_payload -p wa -k temp_payload

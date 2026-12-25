@@ -1,0 +1,8 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-25 12:35 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000035s latency).
+Not shown: 1023 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap done: 1 IP address (1 host up) scanned in 0.44 seconds

@@ -1,0 +1,12 @@
+
+Key Summary Report
+===========================
+total  key
+===========================
+1123  exec_calls
+1000  temp_payload
+9  shadow_read
+3  sudo_exec
+1  passwd_changes
+1  shadow_changes
+1  group_changes

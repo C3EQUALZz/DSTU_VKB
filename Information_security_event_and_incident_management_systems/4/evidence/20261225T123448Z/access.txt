@@ -1,0 +1,7 @@
+uid=1000(lab) gid=1000(lab) groups=1000(lab)
+cat: /etc/shadow: Permission denied
+lab: exit=1
+sudo: exit=0
+/etc/passwd Permission denied
+/etc/shadow Permission denied
+/etc/group Permission denied

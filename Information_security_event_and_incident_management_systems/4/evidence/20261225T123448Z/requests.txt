@@ -1,0 +1,8 @@
+12:35:34 EduBrowser/1.0
+HTTP 200 port 47816
+12:35:40 BadBot/1.0
+HTTP 200 port 60202
+12:35:45 BadBot/1.0
+HTTP 200 port 60212
+12:35:50 BadBot/1.0
+HTTP 200 port 47184

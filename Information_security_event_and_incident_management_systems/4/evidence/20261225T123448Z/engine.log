@@ -1,0 +1,40 @@
+25/12/2026 -- 12:32:50 - <Info> - All AFP capture threads are running.
+25/12/2026 -- 12:34:01 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+25/12/2026 -- 12:34:01 - <Info> - CPUs/cores online: 1
+25/12/2026 -- 12:34:02 - <Info> - fast output device (regular) initialized: fast.log
+25/12/2026 -- 12:34:02 - <Info> - eve-log output device (regular) initialized: eve.json
+25/12/2026 -- 12:34:02 - <Info> - stats output device (regular) initialized: stats.log
+25/12/2026 -- 12:34:02 - <Info> - 1 rule files processed. 1 rules successfully loaded, 0 rules failed
+25/12/2026 -- 12:34:02 - <Info> - Threshold config parsed: 0 rule(s) found
+25/12/2026 -- 12:34:02 - <Info> - 1 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+25/12/2026 -- 12:34:02 - <Notice> - Configuration provided was successfully loaded. Exiting.
+25/12/2026 -- 12:34:02 - <Info> - cleaning up signature grouping structure... complete
+25/12/2026 -- 12:34:16 - <Notice> - Signal Received.  Stopping engine.
+25/12/2026 -- 12:34:16 - <Info> - time elapsed 87.415s
+25/12/2026 -- 12:34:17 - <Info> - Alerts: 0
+25/12/2026 -- 12:34:18 - <Info> - cleaning up signature grouping structure... complete
+25/12/2026 -- 12:34:18 - <Notice> - Stats for 'eth0':  pkts: 805, drop: 0 (0.00%), invalid chksum: 0
+25/12/2026 -- 12:34:18 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+25/12/2026 -- 12:34:18 - <Info> - CPUs/cores online: 1
+25/12/2026 -- 12:34:18 - <Info> - Found an MTU of 65536 for 'lo'
+25/12/2026 -- 12:34:18 - <Info> - Found an MTU of 65536 for 'lo'
+25/12/2026 -- 12:34:19 - <Info> - fast output device (regular) initialized: fast.log
+25/12/2026 -- 12:34:19 - <Info> - eve-log output device (regular) initialized: eve.json
+25/12/2026 -- 12:34:19 - <Info> - stats output device (regular) initialized: stats.log
+25/12/2026 -- 12:34:19 - <Info> - 1 rule files processed. 1 rules successfully loaded, 0 rules failed
+25/12/2026 -- 12:34:19 - <Info> - Threshold config parsed: 0 rule(s) found
+25/12/2026 -- 12:34:19 - <Info> - 1 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+25/12/2026 -- 12:34:19 - <Info> - Using 1 live device(s).
+25/12/2026 -- 12:34:19 - <Info> - using interface lo
+25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to set feature via ioctl for 'lo': Operation not supported (95)
+25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to set feature via ioctl for 'lo': Operation not supported (95)
+25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to set feature via ioctl for 'lo': Operation not supported (95)
+25/12/2026 -- 12:34:19 - <Info> - running in 'auto' checksum mode. Detection of interface state will require 1000ULL packets
+25/12/2026 -- 12:34:19 - <Info> - Found an MTU of 65536 for 'lo'
+25/12/2026 -- 12:34:19 - <Info> - Set snaplen to 65558 for 'lo'
+25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_NIC_OFFLOADING(284)] - NIC offloading on lo: RX SET TX SET. Run: ethtool -K lo rx off tx off
+25/12/2026 -- 12:34:19 - <Warning> - [ERRCODE: SC_ERR_NIC_OFFLOADING(284)] - NIC offloading on lo: SG: SET,  GRO: unset, LRO: unset, TSO: unset, GSO: unset. Run: ethtool -K lo sg off gro off lro off tso off gso off
+25/12/2026 -- 12:34:20 - <Info> - RunModeIdsPcapAutoFp initialised
+25/12/2026 -- 12:34:20 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+25/12/2026 -- 12:34:20 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+25/12/2026 -- 12:35:58 - <Info> - No packets with invalid checksum, assuming checksum offloading is NOT used
