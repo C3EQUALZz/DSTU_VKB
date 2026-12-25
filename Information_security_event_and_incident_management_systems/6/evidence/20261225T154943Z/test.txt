@@ -1,0 +1,19 @@
+Run 20261225T154943Z
+PASS permissions
+Saved: monitoring set Astra off
+Host   Address         Group       Age(s)  Status
+ws1    192.168.56.11   Astra       2       Disabled
+Saved: monitoring set Astra on
+Host   Address         Group       Age(s)  Status
+ws1    192.168.56.11   Astra       1       Connected
+ID  Hostname      IP Address   Status
+001 workstation-lab  192.168.56.11  Connected
+Unchanged: 30 /opt/maxpatrol/logs/events.log
+Host   Address         Group       Age(s)  Status
+ws1    192.168.56.11   Astra       34      Stale
+1798213812 192.168.56.11 ws1 lab6  STOPPED 20261225T154943Z
+Host   Address         Group       Age(s)  Status
+ws1    192.168.56.11   Astra       3       Connected
+1798213812 192.168.56.11 ws1 lab6  STOPPED 20261225T154943Z
+1798213853 192.168.56.11 ws1 lab6  RESTORED 20261225T154943Z
+PASS: both markers, matching agent records: 2

@@ -1,0 +1,29 @@
+multi-user.target
+drwxr-xr-x 2 root root 4096 Dec 25 15:47 /opt/maxpatrol/agent
+drwxr-xr-x 2 root root 4096 Dec 25 15:47 /opt/maxpatrol/conf
+drwxr-xr-x 2 root root 4096 Dec 25 15:47 /opt/maxpatrol/logs
+drwxr-xr-x 2 root root 4096 Dec 25 15:47 /opt/maxpatrol/server
+-rwxr-xr-x 1 root root 133 Dec 25 15:47 /opt/maxpatrol/agent/agent.sh
+-rwxr-xr-x 1 root root 468 Dec 25 15:47 /usr/local/bin/siemctl
+enabled
+active
+Fri Dec 25 15:47:43 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+Fri Dec 25 15:47:48 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+Fri Dec 25 15:47:53 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+Fri Dec 25 15:47:58 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+ID  Hostname      IP Address   Status
+001 workstation-lab  192.168.56.11  Connected
+2026-12-25T15:47:39.031611+00:00 ws1 systemd[1]: session-10.scope: Deactivated successfully.
+2026-12-25T15:47:44.819293+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-11.scope
+2026-12-25T15:47:44.832704+00:00 ws1 systemd[1]: Started session-11.scope - Session 11 of User lab.
+2026-12-25T15:47:48.529987+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-12.scope
+2026-12-25T15:47:48.554574+00:00 ws1 systemd[1]: Started session-12.scope - Session 12 of User lab.
+2026-12-25T15:47:49.433760+00:00 ws1 systemd[1]: session-12.scope: Deactivated successfully.
+2026-12-25T15:47:58.955262+00:00 ws1 root: TEST_EVENT: Проверка передачи событий в MaxPatrol SIEM
+2026-12-25T15:48:00.063589+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-13.scope
+2026-12-25T15:48:00.068684+00:00 ws1 systemd[1]: Started session-13.scope - Session 13 of User lab.
+2026-12-25T15:48:00.990712+00:00 ws1 systemd[1]: session-13.scope: Deactivated successfully.
+inactive
+ID  Hostname      IP Address   Status
+001 workstation-lab  192.168.56.11  Connected
+active

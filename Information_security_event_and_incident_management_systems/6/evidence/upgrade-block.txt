@@ -1,0 +1,16 @@
+=== server ===
+Get:1 file:/srv/astra6/main-repository 1.8_x86-64 InRelease [7964 B]
+Get:2 file:/srv/astra6/extended-repository 1.8_x86-64 InRelease [6719 B]
+Get:1 file:/srv/astra6/main-repository 1.8_x86-64 InRelease [7964 B]
+Get:2 file:/srv/astra6/extended-repository 1.8_x86-64 InRelease [6719 B]
+Get:3 file:/srv/astra6/main-repository 1.8_x86-64/contrib amd64 Packages [1131 B]
+Get:4 file:/srv/astra6/main-repository 1.8_x86-64/main amd64 Packages [1598 kB]
+Get:5 file:/srv/astra6/main-repository 1.8_x86-64/non-free amd64 Packages [79.2 kB]
+Get:6 file:/srv/astra6/extended-repository 1.8_x86-64/non-free amd64 Packages [103 kB]
+Get:7 file:/srv/astra6/extended-repository 1.8_x86-64/main amd64 Packages [6118 kB]
+Get:8 file:/srv/astra6/extended-repository 1.8_x86-64/contrib amd64 Packages [11.8 kB]
+Reading package lists...
+E: 'apt-get upgrade' is disabled because it can leave system in a broken state.
+   It is advised to use 'apt-get dist-upgrade' instead.
+   If you still want to use 'apt-get upgrade' despite of this warning,
+   use '--enable-upgrade' option or enable 'APT::Get::EnableUpgrade' configuration setting

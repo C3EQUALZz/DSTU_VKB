@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "ws1": "192.168.56.11"
+  },
+  "groups": {
+    "Astra": {
+      "members": [
+        "ws1"
+      ],
+      "enabled": true,
+      "timeout": 15
+    }
+  }
+}

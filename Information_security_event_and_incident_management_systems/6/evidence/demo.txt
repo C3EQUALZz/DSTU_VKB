@@ -1,0 +1,14 @@
+uid=1001(siemadmin) gid=1001(siemadmin) groups=1001(siemadmin)
+Created symlink /etc/systemd/system/multi-user.target.wants/maxpatrol-agent.service → /etc/systemd/system/maxpatrol-agent.service.
+● maxpatrol-agent.service - MaxPatrol SIEM Agent (lab)
+     Loaded: loaded (/etc/systemd/system/maxpatrol-agent.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-25 15:47:37 UTC; 339ms ago
+   Main PID: 962 (agent.sh)
+      Tasks: 2 (limit: 2327)
+     Memory: 568.0K
+        CPU: 63ms
+     CGroup: /system.slice/maxpatrol-agent.service
+             ├─962 /bin/bash /opt/maxpatrol/agent/agent.sh
+             └─965 hostname
+
+Dec 25 15:47:37 ws1 systemd[1]: Started maxpatrol-agent.service - MaxPatrol SIEM Agent (lab).

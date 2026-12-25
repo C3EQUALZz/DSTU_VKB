@@ -1,0 +1,83 @@
+#!/usr/bin/python3
+import ipaddress
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+root = Path('/opt/maxpatrol')
+cfg = root / 'conf/monitor.json'
+log = root / 'logs/received.log'
+db = json.loads(cfg.read_text()) if cfg.exists() else {
+    'agents': {}, 'groups': {}
+}
+hosts, groups = db['agents'], db['groups']
+args = sys.argv[1:]
+
+
+def show():
+    last = {}
+    if log.exists():
+        with log.open() as stream:
+            for line in stream:
+                row = line.split(maxsplit=4)
+                if len(row) != 5:
+                    continue
+                stamp, ip, host, tag, msg = row
+                if (tag == 'mp6' and stamp.isdigit() and
+                        msg.rstrip().endswith(
+                            f'| HOST: {host} | EVENT: TEST_EVENT')):
+                    last[host, ip] = int(stamp)
+    print('Host   Address         Group       Age(s)  Status')
+    for host, ip in hosts.items():
+        name = next((g for g in groups
+                     if host in groups[g]['members']), '-')
+        group = groups.get(name, {})
+        stamp = last.get((host, ip))
+        age = int(time.time()) - stamp if stamp else None
+        status = 'Disabled'
+        if group.get('enabled'):
+            status = 'Stale'
+            if age is not None and 0 <= age <= group['timeout']:
+                status = 'Connected'
+        print(f'{host:<7}{ip:<16}{name:<12}{str(age):<8}{status}')
+
+
+def require(ok):
+    if not ok:
+        sys.exit('Check arguments, host and group')
+
+
+if args == ['agent', 'list']:
+    show()
+    sys.exit()
+require(len(args) >= 3)
+op, name = args[:2], args[2]
+require(re.fullmatch('[a-zA-Z0-9_-]{1,32}', name))
+if op == ['agent', 'add'] and len(args) == 4:
+    hosts[name] = str(ipaddress.IPv4Address(args[3]))
+elif op == ['group', 'create'] and len(args) == 3:
+    groups.setdefault(name, {'members': [], 'enabled': False})
+elif name in groups and len(args) == 4:
+    value, group = args[3], groups[name]
+    if op == ['group', 'add-host']:
+        require(value in hosts)
+        for g in groups.values():
+            if value in g['members']:
+                g['members'].remove(value)
+        group['members'].append(value)
+    elif op == ['policy', 'timeout']:
+        require(value.isdigit() and 5 <= int(value) <= 3600)
+        group['timeout'] = int(value)
+    elif op == ['monitoring', 'set']:
+        require(value in ('on', 'off') and 'timeout' in group)
+        group['enabled'] = value == 'on'
+    else:
+        sys.exit('Unknown command')
+else:
+    sys.exit('Unknown command or group')
+tmp = cfg.with_suffix('.tmp')
+tmp.write_text(json.dumps(db, indent=2) + '\n')
+tmp.replace(cfg)
+print('Saved:', *args)

@@ -1,0 +1,12 @@
+Saved: agent add ws1 192.168.56.11
+Saved: group create Astra
+Saved: group add-host Astra ws1
+Saved: policy timeout Astra 15
+Saved: monitoring set Astra on
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+active
+uid=1001(siemadmin) gid=1001(siemadmin) groups=1001(siemadmin)
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+active

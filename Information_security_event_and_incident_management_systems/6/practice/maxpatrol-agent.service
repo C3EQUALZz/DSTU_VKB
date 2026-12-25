@@ -1,0 +1,10 @@
+[Unit]
+Description=MaxPatrol SIEM Agent (lab)
+After=network.target
+
+[Service]
+ExecStart=/opt/maxpatrol/agent/agent.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

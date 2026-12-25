@@ -1,0 +1,19 @@
+User=siemadmin
+ProtectSystem=strict
+NoNewPrivileges=yes
+USER         PID COMMAND
+siemadm+    1509 /bin/bash /opt/maxpatrol/agent/agent.sh
+-rwxr-xr-x 1 root      root       133 Dec 25 15:49 /opt/maxpatrol/agent/agent.sh
+-rw-r----- 1 siemadmin siemadmin 1342 Dec 25 15:49 /opt/maxpatrol/logs/events.log
+events.log: writable
+agent.sh: not writable
+2026-12-25T15:49:19.894735+00:00 ws1 systemd[1]: Started session-24.scope - Session 24 of User lab.
+2026-12-25T15:49:21.232432+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-25.scope
+2026-12-25T15:49:21.241029+00:00 ws1 systemd[1]: Started session-25.scope - Session 25 of User lab.
+2026-12-25T15:49:23.460545+00:00 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-26.scope
+2026-12-25T15:49:23.483333+00:00 ws1 systemd[1]: Started session-26.scope - Session 26 of User lab.
+2026-12-25T15:49:23.786661+00:00 ws1 mp6: Fri Dec 25 15:49:23 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+2026-12-25T15:49:27.204574+00:00 ws1 systemd[1]: session-26.scope: Deactivated successfully.
+2026-12-25T15:49:27.224507+00:00 ws1 systemd[1]: session-26.scope: Consumed 1.025s CPU time.
+2026-12-25T15:49:28.979807+00:00 ws1 mp6: Fri Dec 25 15:49:28 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+2026-12-25T15:49:29.721098+00:00 ws1 root: TEST_EVENT: Проверка передачи событий в MaxPatrol SIEM

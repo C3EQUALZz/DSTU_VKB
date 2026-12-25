@@ -1,0 +1,17 @@
+#!/bin/bash
+if [ "$1" == "agent" ] && [ "$2" == "list" ]; then
+ echo "ID  Hostname      IP Address   Status"
+ echo "001 workstation-lab  192.168.56.11  Connected"
+fi
+if [ "$1" == "group" ] && [ "$2" == "create" ]; then
+ echo "Group '$3' created successfully"
+fi
+if [ "$1" == "group" ] && [ "$2" == "add-host" ]; then
+ echo "Host added to group"
+fi
+if [ "$1" == "policy" ]; then
+ echo "Policy applied"
+fi
+if [ "$1" == "monitoring" ]; then
+ echo "Monitoring enabled"
+fi

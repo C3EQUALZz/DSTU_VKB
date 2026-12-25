@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euo pipefail
+sudo -i id
+if id siemadmin 2>/dev/null; then
+  echo 'Account already exists, leaving password unchanged'
+  exit 0
+fi
+sudo useradd siemadmin -m -s /bin/bash
+trap 'sudo passwd -l siemadmin; sudo passwd -S siemadmin' EXIT
+password=$(python3 -c 'import secrets; print(secrets.token_hex(16))')
+printf '%s\n%s\n' "$password" "$password" | sudo passwd siemadmin
+sudo passwd -S siemadmin
+printf '%s\n' "$password" | su - siemadmin -c 'whoami; pwd; id'
+unset password

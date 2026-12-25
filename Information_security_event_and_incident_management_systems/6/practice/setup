@@ -1,0 +1,41 @@
+#!/bin/bash
+set -euo pipefail
+cd /opt/lab6
+base=/opt/maxpatrol
+unit=maxpatrol-agent.service
+sys=/etc/systemd/system
+mkdir -p "$base"/{server,agent,logs,conf}
+if [[ $(hostname) == ws1 ]]; then
+  id siemadmin || useradd siemadmin -m -s /bin/bash
+  install -m 755 agent.sh "$base/agent/"
+  install -m 644 "$unit" "$sys/"
+  install -m 755 siemctl.demo /usr/local/bin/siemctl
+  if [[ $1 == demo ]]; then
+    systemctl daemon-reexec
+    systemctl enable "$unit"
+    systemctl start "$unit"
+    systemctl --no-pager status "$unit"
+    exit
+  fi
+  mkdir -p "$sys/$unit.d"
+  install -m 644 restrict.conf "$sys/$unit.d/"
+  touch "$base/logs/events.log"
+  chown siemadmin:siemadmin "$base/logs/events.log"
+  chmod 640 "$base/logs/events.log"
+  systemctl daemon-reload
+  systemctl enable "$unit"
+  systemctl restart "$unit"
+  conf=sender.conf
+else
+  install -m 755 siemctl /usr/local/bin/
+  siemctl agent add ws1 192.168.56.11
+  siemctl group create Astra
+  siemctl group add-host Astra ws1
+  siemctl policy timeout Astra 15
+  siemctl monitoring set Astra on
+  conf=receiver.conf
+fi
+install -m 644 "$conf" /etc/rsyslog.d/60-lab6.conf
+rsyslogd -N1
+systemctl restart rsyslog
+systemctl is-active rsyslog

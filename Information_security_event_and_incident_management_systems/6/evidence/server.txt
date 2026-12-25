@@ -1,0 +1,26 @@
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      25     192.168.56.10:1514      0.0.0.0:*    users:(("rsyslogd",pid=1350,fd=6))
+State Recv-Q Send-Q Local Address:Port  Peer Address:Port Process
+ESTAB 0      0      192.168.56.10:1514 192.168.56.11:44922       
+{
+  "agents": {
+    "ws1": "192.168.56.11"
+  },
+  "groups": {
+    "Astra": {
+      "members": [
+        "ws1"
+      ],
+      "enabled": true,
+      "timeout": 15
+    }
+  }
+}
+Host   Address         Group       Age(s)  Status
+ws1    192.168.56.11   Astra       0       Connected
+1798213753 192.168.56.11 ws1 mp6  Fri Dec 25 15:49:13 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+1798213758 192.168.56.11 ws1 mp6  Fri Dec 25 15:49:18 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+1798213763 192.168.56.11 ws1 mp6  Fri Dec 25 15:49:23 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+1798213769 192.168.56.11 ws1 mp6  Fri Dec 25 15:49:28 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
+1798213769 192.168.56.11 ws1 root  TEST_EVENT: Проверка передачи событий в MaxPatrol SIEM
+1798213774 192.168.56.11 ws1 mp6  Fri Dec 25 15:49:34 UTC 2026 | HOST: ws1 | EVENT: TEST_EVENT
