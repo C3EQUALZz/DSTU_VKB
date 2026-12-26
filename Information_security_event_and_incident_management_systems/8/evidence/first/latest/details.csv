@@ -1,0 +1,10 @@
+datetime,date,time,source_ip,event_type,host,sample,message
+2026-12-26 16:06:39,2026-12-26,16:06:39,192.168.56.12,ssh,ws1,False,sshd[5315]: Invalid user lab8-absent from 192.168.56.12 port 59330
+2026-12-26 16:06:39,2026-12-26,16:06:39,unknown,ssh,ws1,False,sshd[5315]: Connection closed by invalid user lab8-absent 192.168.56.12 port 59330 [preauth]
+2026-12-26 16:07:37,2026-12-26,16:07:37,192.0.2.40,ssh,ws1,True,lab8-sshd: TEST 1 Failed password for demo from 192.0.2.40
+2026-12-26 16:07:38,2026-12-26,16:07:38,192.0.2.40,ssh,ws1,True,lab8-sshd: TEST 2 Failed password for demo from 192.0.2.40
+2026-12-26 16:07:39,2026-12-26,16:07:39,192.0.2.40,ssh,ws1,True,lab8-sshd: TEST 3 Failed password for demo from 192.0.2.40
+2026-12-26 16:07:40,2026-12-26,16:07:40,192.0.2.40,ssh,ws1,True,lab8-sshd: TEST 4 Failed password for demo from 192.0.2.40
+2026-12-26 16:07:41,2026-12-26,16:07:41,192.0.2.40,ssh,ws1,True,lab8-sshd: TEST 5 Failed password for demo from 192.0.2.40
+2026-12-26 16:07:42,2026-12-26,16:07:42,192.0.2.50,ssh,ws1,True,lab8-sshd: TEST 6 Failed publickey for demo from 192.0.2.50
+2026-12-26 16:07:42,2026-12-26,16:07:42,192.0.2.50,auth,ws1,True,lab8-pam: TEST 7 authentication failure rhost=192.0.2.50

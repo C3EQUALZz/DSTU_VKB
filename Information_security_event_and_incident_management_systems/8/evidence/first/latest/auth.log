@@ -1,0 +1,12 @@
+2026-12-26T16:06:39.773687+00:00 ws1 sshd[5315]: Invalid user lab8-absent from 192.168.56.12 port 59330
+2026-12-26T16:07:36.728959+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep 'Invalid user lab8-absent' /var/log/auth.log
+2026-12-26T16:07:37.217753+00:00 ws1 lab8-sshd: TEST 1 Failed password for demo from 192.0.2.40
+2026-12-26T16:07:38.292927+00:00 ws1 lab8-sshd: TEST 2 Failed password for demo from 192.0.2.40
+2026-12-26T16:07:39.373250+00:00 ws1 lab8-sshd: TEST 3 Failed password for demo from 192.0.2.40
+2026-12-26T16:07:40.462190+00:00 ws1 lab8-sshd: TEST 4 Failed password for demo from 192.0.2.40
+2026-12-26T16:07:41.554451+00:00 ws1 lab8-sshd: TEST 5 Failed password for demo from 192.0.2.40
+2026-12-26T16:07:42.645884+00:00 ws1 lab8-sshd: TEST 6 Failed publickey for demo from 192.0.2.50
+2026-12-26T16:07:42.683563+00:00 ws1 lab8-pam: TEST 7 authentication failure rhost=192.0.2.50
+2026-12-26T16:07:42.717015+00:00 ws1 lab8-sshd: TEST 8 Accepted publickey for demo from 192.0.2.50
+2026-12-26T16:07:43.990385+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep lab8-.*TEST /var/log/auth.log
+2026-12-26T16:08:13.975573+00:00 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep -E 'lab8-.*TEST|Invalid user lab8-absent' /var/log/auth.log

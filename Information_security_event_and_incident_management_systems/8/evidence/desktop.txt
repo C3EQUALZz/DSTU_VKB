@@ -1,0 +1,14 @@
+Running as unit: lab8-desktop.service
+Dec 26 16:10:06 admin systemd[1]: Started lab8-desktop.service - /bin/bash /home/lab/desktop.sh.
+Dec 26 16:10:07 admin systemd[1]: lab8-desktop.service: Deactivated successfully.
+Dec 26 16:11:46 admin systemd[1]: Started lab8-desktop.service - /bin/bash /home/lab/desktop.sh.
+Dec 26 16:11:46 admin bash[7556]: XPARSEC: can't make privileged socket due to: -1 error code, XPARSEC extension is useless and switched off
+Dec 26 16:11:46 admin bash[7556]: XPARSEC: can't make privileged socket due to: -1 error code, XPARSEC extension is useless and switched off
+Dec 26 16:11:46 admin bash[7556]: XPARSEC: (re)set caps 0x0 uid=1000
+Dec 26 16:11:51 admin bash[7559]: Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+Dec 26 16:11:57 admin bash[7552]: [GFX1-]: glxtest: libpci missing
+Dec 26 16:11:57 admin bash[7552]: [GFX1-]: glxtest: libEGL missing
+Dec 26 16:12:00 admin bash[7552]: [Parent 7552, Main Thread] WARNING: Failed to create DBus proxy for org.a11y.Bus: Failed to execute child process “dbus-launch” (No such file or directory)
+Dec 26 16:12:00 admin bash[7552]: : 'glib warning', file toolkit/xre/nsSigHandlers.cpp:201
+Dec 26 16:12:00 admin firefox-esr[7552]: Failed to create DBus proxy for org.a11y.Bus: Failed to execute child process “dbus-launch” (No such file or directory)
+Mozilla Firefox

@@ -1,0 +1,12 @@
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+active
+rsyslogd: version 8.2302.0, config validation run (level 1), master config /etc/rsyslog.conf
+rsyslogd: End of config validation run. Bye.
+active
+Created symlink /etc/systemd/system/multi-user.target.wants/maxpatrol-agent.service → /etc/systemd/system/maxpatrol-agent.service.
+UNCONN 0      0      192.168.56.10:514       0.0.0.0:*    users:(("rsyslogd",pid=4805,fd=6))
+<86>Dec 26 16:05:37 ws1 sshd[4659]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:37 ws1 systemd[1]: session-138.scope: Deactivated successfully.
+<30>Dec 26 16:05:37 ws1 systemd[1]: session-138.scope: Consumed 1.897s CPU time.
+<38>Dec 26 16:05:37 ws1 systemd-logind[325]: Removed session 138.

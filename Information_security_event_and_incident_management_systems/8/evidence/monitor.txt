@@ -1,0 +1,5 @@
+Created symlink /etc/systemd/system/multi-user.target.wants/lab8-monitor.service → /etc/systemd/system/lab8-monitor.service.
+0: [70x19] [history 0/2000, 608 bytes] %0 (active)
+1: [70x18] [history 0/2000, 576 bytes] %2
+2: [69x19] [history 0/2000, 608 bytes] %1
+3: [69x18] [history 0/2000, 576 bytes] %3

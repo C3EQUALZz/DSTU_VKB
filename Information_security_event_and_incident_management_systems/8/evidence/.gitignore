@@ -1,0 +1,4 @@
+!latest/siem.log
+!latest/auth.log
+!first/latest/siem.log
+!first/latest/auth.log

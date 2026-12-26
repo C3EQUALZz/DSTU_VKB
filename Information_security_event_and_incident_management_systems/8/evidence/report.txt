@@ -1,0 +1,14 @@
+-rw-r--r-- 1 lab lab 2476 Dec 26 16:08 events.py
+-rwxr-xr-x 1 lab lab 2765 Dec 26 16:05 generate_bruteforce_report.py
+-rw-r--r-- 1 lab lab 1227 Dec 26 16:06 pane.py
+-rwxr-xr-x 1 lab lab  567 Dec 26 16:06 siem_dashboard.sh
+      date     source_ip event_type  count
+2026-12-26    192.0.2.40        ssh      5
+2026-12-26    192.0.2.50       auth      1
+2026-12-26    192.0.2.50        ssh      1
+2026-12-26 192.168.56.12        ssh      1
+Events: 8 Alerts: 1
+CSV saved: /home/lab/brute_force_events.csv
+PDF saved: /home/lab/brute_force_report.pdf
+source_ip,start,end,count,sample
+192.0.2.40,2026-12-26 16:08:57,2026-12-26 16:09:02,5,True

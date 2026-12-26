@@ -4,6 +4,19 @@
 
 Два узла Astra Linux SE 1.8.7. Станция ws1 (192.168.56.11) отправляет события на server (192.168.56.10) по UDP 514. Независимо от этого Filebeat читает два файла и передаёт записи через порт TCP 5044 в Logstash 8.11.4. Веб-консоль Cockpit показывает локальный журнал ws1. Категорию Authentication Failure и уровень Medium присваивает правило из `practice/logstash.conf`. MaxPatrol SIEM в стенд не входит.
 
+## Получить работу через Git
+
+Для первого запуска откройте Terminal и выполните команды ниже. При наличии локальной копии репозитория перейдите в каталог работы.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/C3EQUALZz/DSTU_VKB.git
+cd DSTU_VKB
+git sparse-checkout set Information_security_event_and_incident_management_systems/7 Information_security_event_and_incident_management_systems/8
+cd Information_security_event_and_incident_management_systems/7
+```
+
+Команды загружают материалы обеих работ. Для перехода из папки 7 в папку 8 используйте `cd ../8`.
+
 ## Как повторить опыт
 
 Для пошагового выполнения откройте отчёт на странице 4. Снимки в исходном разрешении лежат в `evidence/screenshots`. В отчёте правило отправки вводится вручную на ws1, а в командах ниже тот же файл устанавливает `./deploy.sh ws1`. Достаточно одного способа.

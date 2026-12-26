@@ -1,0 +1,15 @@
+[Unit]
+Description=Lab 8 tmux dashboard
+After=rsyslog.service
+ConditionPathExists=/home/lab/siem_dashboard.sh
+
+[Service]
+Type=oneshot
+User=lab
+RemainAfterExit=yes
+WorkingDirectory=/home/lab
+ExecStart=/home/lab/siem_dashboard.sh --start
+ExecStop=-/usr/bin/tmux kill-session -t siem-monitor
+
+[Install]
+WantedBy=multi-user.target

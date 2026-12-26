@@ -1,0 +1,17 @@
+16:13:46 UTC maxpatrol-agent
+ws1 / educational service
+lab8-agent: auditd=active rsyslog=active
+Age: 2s
+ONLINE
+active
+16:14:21 UTC maxpatrol-agent
+ws1 / educational service
+lab8-agent: auditd=active rsyslog=active
+Age: 31s
+STALE
+active
+16:14:45 UTC maxpatrol-agent
+ws1 / educational service
+lab8-agent: auditd=active rsyslog=active
+Age: 0s
+ONLINE

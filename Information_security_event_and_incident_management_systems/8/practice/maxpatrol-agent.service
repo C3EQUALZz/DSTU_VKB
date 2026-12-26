@@ -1,0 +1,12 @@
+[Unit]
+Description=Lab 8 heartbeat (educational agent)
+After=rsyslog.service
+
+[Service]
+User=lab
+ExecStart=/bin/bash -c 'while true; do logger -t lab8-agent "auditd=$(systemctl is-active auditd) rsyslog=$(systemctl is-active rsyslog)"; sleep 5; done'
+Restart=on-failure
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

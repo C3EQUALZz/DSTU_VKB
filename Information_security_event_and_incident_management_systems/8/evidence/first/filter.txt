@@ -1,0 +1,8 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+16:06:36.697011 IP 192.168.56.12.32929 > 192.168.56.10.514: SYSLOG user.notice, length: 105
+E....,@.@.I...8...8
+.....q?N<13>1 2026-12-26T16:06:36.364403+00:00 admin lab8 - - [timeQuality tzKnown="1" isSynced="0"] REJECT_ADMIN
+1 packet captured
+1 packet received by filter
+0 packets dropped by kernel

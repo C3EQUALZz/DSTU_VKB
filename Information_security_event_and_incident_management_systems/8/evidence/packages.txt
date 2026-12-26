@@ -1,0 +1,47 @@
+Get:1 file:/srv/astra8/main-repository 1.8_x86-64 InRelease [7964 B]
+Get:2 file:/srv/astra8/extended-repository 1.8_x86-64 InRelease [6719 B]
+Get:1 file:/srv/astra8/main-repository 1.8_x86-64 InRelease [7964 B]
+Get:2 file:/srv/astra8/extended-repository 1.8_x86-64 InRelease [6719 B]
+Get:3 file:/srv/astra8/main-repository 1.8_x86-64/contrib amd64 Packages [1131 B]
+Get:4 file:/srv/astra8/main-repository 1.8_x86-64/main amd64 Packages [1598 kB]
+Get:5 file:/srv/astra8/main-repository 1.8_x86-64/non-free amd64 Packages [79.2 kB]
+Get:6 file:/srv/astra8/extended-repository 1.8_x86-64/non-free amd64 Packages [103 kB]
+Get:7 file:/srv/astra8/extended-repository 1.8_x86-64/main amd64 Packages [6118 kB]
+Get:8 file:/srv/astra8/extended-repository 1.8_x86-64/contrib amd64 Packages [11.8 kB]
+Reading package lists...
+Get:1 file:/srv/astra8/main-repository 1.8_x86-64 InRelease [7964 B]
+Get:2 file:/srv/astra8/extended-repository 1.8_x86-64 InRelease [6719 B]
+Get:1 file:/srv/astra8/main-repository 1.8_x86-64 InRelease [7964 B]
+Get:2 file:/srv/astra8/extended-repository 1.8_x86-64 InRelease [6719 B]
+Get:3 file:/srv/astra8/main-repository 1.8_x86-64/non-free amd64 Packages [79.2 kB]
+Get:4 file:/srv/astra8/main-repository 1.8_x86-64/main amd64 Packages [1598 kB]
+Get:5 file:/srv/astra8/main-repository 1.8_x86-64/contrib amd64 Packages [1131 B]
+Get:6 file:/srv/astra8/extended-repository 1.8_x86-64/main amd64 Packages [6118 kB]
+Get:7 file:/srv/astra8/extended-repository 1.8_x86-64/contrib amd64 Packages [11.8 kB]
+Get:8 file:/srv/astra8/extended-repository 1.8_x86-64/non-free amd64 Packages [103 kB]
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+auditd is already the newest version (1:3.0.9astra4+ci5+b8).
+rsyslog is already the newest version (8.2302.0-1+deb12u1.astra1+ci2).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Synchronizing state of auditd.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable auditd
+active
+active
+Reading package lists...
+Building dependency tree...
+Reading state information...
+python3 is already the newest version (3.11.2-1+b8).
+python3-pip is already the newest version (23.0.1+dfsg-1+ci7).
+python3-venv is already the newest version (3.11.2-1+b8).
+tmux is already the newest version (3.3a-3+b5).
+python3-pandas is already the newest version (1.5.3+dfsg-2.astra1b2).
+python3-matplotlib is already the newest version (3.6.3-1+ci202403121924+astra2+b9).
+python3-dateutil is already the newest version (2.8.2-2+b3).
+python3-dateutil set to manually installed.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Requirement already satisfied: pandas in /usr/lib/python3/dist-packages (1.5.3)
+Requirement already satisfied: matplotlib in /usr/lib/python3/dist-packages (3.6.3)
+Requirement already satisfied: python-dateutil in /usr/lib/python3/dist-packages (2.8.2)

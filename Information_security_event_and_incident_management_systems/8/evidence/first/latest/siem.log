@@ -1,0 +1,693 @@
+<30>Dec 26 16:05:06 ws1 systemd[1]: Stopping rsyslog.service - System Logging Service...
+<30>Dec 26 16:05:07 ws1 systemd[1]: session-135.scope: Deactivated successfully.
+<30>Dec 26 16:05:07 ws1 systemd[1]: session-135.scope: Consumed 1.152s CPU time.
+<46>Dec 26 16:05:07 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="322" x-info="https://www.rsyslog.com"] exiting on signal 15.
+<38>Dec 26 16:05:07 ws1 systemd-logind[325]: Removed session 135.
+<30>Dec 26 16:05:07 ws1 systemd[1]: rsyslog.service: Deactivated successfully.
+<30>Dec 26 16:05:07 ws1 systemd[1]: Stopped rsyslog.service - System Logging Service.
+<30>Dec 26 16:05:07 ws1 systemd[1]: rsyslog.service: Consumed 2.591s CPU time.
+<30>Dec 26 16:05:07 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/rsyslog.service
+<30>Dec 26 16:05:07 ws1 systemd[1]: Starting rsyslog.service - System Logging Service...
+<30>Dec 26 16:05:07 ws1 systemd[1]: Started rsyslog.service - System Logging Service.
+<46>Dec 26 16:05:07 ws1 rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2302.0]
+<46>Dec 26 16:05:07 ws1 rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="4547" x-info="https://www.rsyslog.com"] start
+<86>Dec 26 16:05:07 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:05:07 ws1 sshd[4419]: Received disconnect from 10.0.2.2 port 35308:11: disconnected by user
+<38>Dec 26 16:05:07 ws1 sshd[4419]: Disconnected from user lab 10.0.2.2 port 35308
+<86>Dec 26 16:05:07 ws1 sshd[4339]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:08 ws1 systemd[1]: session-131.scope: Deactivated successfully.
+<30>Dec 26 16:05:08 ws1 systemd[1]: session-131.scope: Consumed 4.896s CPU time.
+<38>Dec 26 16:05:08 ws1 systemd-logind[325]: Removed session 131.
+<38>Dec 26 16:05:09 ws1 sshd[4561]: Accepted publickey for lab from 10.0.2.2 port 46810 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:09 ws1 sshd[4561]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:05:09 ws1 sshd[4561]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: pdpl-setup: Create new session 136
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:09 ws1 systemd-logind[325]: New session 136 of user lab.
+<30>Dec 26 16:05:09 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-136.scope
+<30>Dec 26 16:05:09 ws1 systemd[1]: Started session-136.scope - Session 136 of User lab.
+<86>Dec 26 16:05:09 ws1 sshd[4561]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=136 object_path=/org/freedesktop/login1/session/_3136 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:09 ws1 sshd[4561]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:09 ws1 sshd[4561]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<87>Dec 26 16:05:11 ws1 sshd[4561]: pam_env(sshd:session): deprecated reading of user environment enabled
+<85>Dec 26 16:05:12 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/install -m 644 /dev/stdin /etc/systemd/system/maxpatrol-agent.service
+<86>Dec 26 16:05:12 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<86>Dec 26 16:05:12 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<85>Dec 26 16:05:13 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/chmod 755 /srv/astra8
+<86>Dec 26 16:05:13 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<86>Dec 26 16:05:13 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<85>Dec 26 16:05:14 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+<86>Dec 26 16:05:14 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<86>Dec 26 16:05:14 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:05:14 ws1 sshd[4450]: Received disconnect from 10.0.2.2 port 35330:11: disconnected by user
+<38>Dec 26 16:05:14 ws1 sshd[4450]: Disconnected from user lab 10.0.2.2 port 35330
+<86>Dec 26 16:05:14 ws1 sshd[4393]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:15 ws1 systemd[1]: session-134.scope: Deactivated successfully.
+<30>Dec 26 16:05:15 ws1 systemd[1]: session-134.scope: Consumed 7.697s CPU time.
+<38>Dec 26 16:05:15 ws1 systemd-logind[325]: Removed session 134.
+<30>Dec 26 16:05:15 ws1 systemd[1]: Reloading.
+<30>Dec 26 16:05:18 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+<30>Dec 26 16:05:18 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:05:18 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e247beaf0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<86>Dec 26 16:05:19 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<30>Dec 26 16:05:19 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/apt-daily-upgrade.service
+<30>Dec 26 16:05:19 ws1 systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
+<85>Dec 26 16:05:19 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl enable --now maxpatrol-agent
+<86>Dec 26 16:05:19 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<38>Dec 26 16:05:21 ws1 sshd[4638]: Accepted publickey for lab from 10.0.2.2 port 46822 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:21 ws1 sshd[4638]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<30>Dec 26 16:05:21 ws1 systemd[1]: Reloading.
+<38>Dec 26 16:05:21 ws1 sshd[4659]: Accepted publickey for lab from 10.0.2.2 port 54874 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:22 ws1 sshd[4659]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<30>Dec 26 16:05:25 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+<30>Dec 26 16:05:26 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:05:26 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e246375f0), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<30>Dec 26 16:05:26 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/system.slice/maxpatrol-agent.service
+<30>Dec 26 16:05:26 ws1 systemd[1]: Started maxpatrol-agent.service - Lab 8 heartbeat (educational agent).
+<86>Dec 26 16:05:26 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<86>Dec 26 16:05:26 ws1 sshd[4659]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<86>Dec 26 16:05:27 ws1 sshd[4638]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<13>Dec 26 16:05:27 ws1 lab8: forwarding check
+<38>Dec 26 16:05:27 ws1 sshd[4585]: Received disconnect from 10.0.2.2 port 46810:11: disconnected by user
+<38>Dec 26 16:05:27 ws1 sshd[4585]: Disconnected from user lab 10.0.2.2 port 46810
+<86>Dec 26 16:05:27 ws1 sshd[4561]: pam_unix(sshd:session): session closed for user lab
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: Create new session 138
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: New session 138 of user lab.
+<30>Dec 26 16:05:27 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-138.scope
+<30>Dec 26 16:05:27 ws1 systemd[1]: Started session-138.scope - Session 138 of User lab.
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: Create new session 137
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:27 ws1 systemd-logind[325]: New session 137 of user lab.
+<30>Dec 26 16:05:27 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-137.scope
+<30>Dec 26 16:05:27 ws1 systemd[1]: Started session-137.scope - Session 137 of User lab.
+<30>Dec 26 16:05:27 ws1 systemd[1]: session-136.scope: Deactivated successfully.
+<30>Dec 26 16:05:27 ws1 systemd[1]: session-136.scope: Consumed 3.890s CPU time.
+<86>Dec 26 16:05:27 ws1 sshd[4659]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=138 object_path=/org/freedesktop/login1/session/_3138 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:27 ws1 sshd[4659]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:27 ws1 sshd[4659]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<86>Dec 26 16:05:28 ws1 sshd[4638]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=137 object_path=/org/freedesktop/login1/session/_3137 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:28 ws1 sshd[4638]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:28 ws1 sshd[4638]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<38>Dec 26 16:05:28 ws1 systemd-logind[325]: Removed session 136.
+<13>Dec 26 16:05:29 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:05:29 ws1 sshd[4724]: Accepted publickey for lab from 10.0.2.2 port 50538 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:30 ws1 sshd[4724]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:05:30 ws1 sshd[4724]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<87>Dec 26 16:05:30 ws1 sshd[4659]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: pdpl-setup: Create new session 139
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:30 ws1 systemd-logind[325]: New session 139 of user lab.
+<30>Dec 26 16:05:30 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-139.scope
+<30>Dec 26 16:05:30 ws1 systemd[1]: Started session-139.scope - Session 139 of User lab.
+<86>Dec 26 16:05:30 ws1 sshd[4724]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=139 object_path=/org/freedesktop/login1/session/_3139 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:30 ws1 sshd[4724]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:30 ws1 sshd[4724]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<87>Dec 26 16:05:30 ws1 sshd[4638]: pam_env(sshd:session): deprecated reading of user environment enabled
+<85>Dec 26 16:05:33 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/apt-get -o Dir::Etc::sourcelist=/srv/astra8/local.list -o Dir::Etc::sourceparts=- -o APT::Update::Error-Mode=any update
+<86>Dec 26 16:05:33 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<85>Dec 26 16:05:34 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/auditctl -s
+<86>Dec 26 16:05:34 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<13>Dec 26 16:05:35 ws1 lab8-agent: auditd=active rsyslog=active
+<87>Dec 26 16:05:35 ws1 sshd[4724]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:05:36 ws1 sshd[4812]: Received disconnect from 10.0.2.2 port 50538:11: disconnected by user
+<38>Dec 26 16:05:36 ws1 sshd[4812]: Disconnected from user lab 10.0.2.2 port 50538
+<86>Dec 26 16:05:36 ws1 sshd[4724]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:36 ws1 systemd[1]: session-139.scope: Deactivated successfully.
+<38>Dec 26 16:05:36 ws1 systemd-logind[325]: Removed session 139.
+<86>Dec 26 16:05:37 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:05:37 ws1 sshd[4766]: Received disconnect from 10.0.2.2 port 54874:11: disconnected by user
+<38>Dec 26 16:05:37 ws1 sshd[4766]: Disconnected from user lab 10.0.2.2 port 54874
+<86>Dec 26 16:05:37 ws1 sshd[4659]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:37 ws1 systemd[1]: session-138.scope: Deactivated successfully.
+<30>Dec 26 16:05:37 ws1 systemd[1]: session-138.scope: Consumed 1.897s CPU time.
+<38>Dec 26 16:05:37 ws1 systemd-logind[325]: Removed session 138.
+<13>Dec 26 16:05:41 ws1 lab8-agent: auditd=active rsyslog=active
+<30>Dec 26 16:05:41 ws1 systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
+<30>Dec 26 16:05:41 ws1 systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
+<30>Dec 26 16:05:41 ws1 systemd[1]: apt-daily-upgrade.service: Consumed 7.340s CPU time.
+<38>Dec 26 16:05:42 ws1 sshd[4875]: Accepted publickey for lab from 10.0.2.2 port 32784 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:42 ws1 sshd[4875]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:05:42 ws1 sshd[4875]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: pdpl-setup: Create new session 140
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:42 ws1 systemd-logind[325]: New session 140 of user lab.
+<30>Dec 26 16:05:42 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-140.scope
+<30>Dec 26 16:05:42 ws1 systemd[1]: Started session-140.scope - Session 140 of User lab.
+<86>Dec 26 16:05:42 ws1 sshd[4875]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=140 object_path=/org/freedesktop/login1/session/_3140 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:42 ws1 sshd[4875]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:42 ws1 sshd[4875]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<38>Dec 26 16:05:43 ws1 sshd[4874]: Accepted publickey for lab from 10.0.2.2 port 32778 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:43 ws1 sshd[4874]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:05:43 ws1 sshd[4874]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: pdpl-setup: Create new session 141
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:43 ws1 systemd-logind[325]: New session 141 of user lab.
+<30>Dec 26 16:05:43 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-141.scope
+<30>Dec 26 16:05:43 ws1 systemd[1]: Started session-141.scope - Session 141 of User lab.
+<86>Dec 26 16:05:43 ws1 sshd[4874]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=141 object_path=/org/freedesktop/login1/session/_3141 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:43 ws1 sshd[4874]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:43 ws1 sshd[4874]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<87>Dec 26 16:05:45 ws1 sshd[4875]: pam_env(sshd:session): deprecated reading of user environment enabled
+<87>Dec 26 16:05:45 ws1 sshd[4874]: pam_env(sshd:session): deprecated reading of user environment enabled
+<85>Dec 26 16:05:46 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/sshd -T
+<86>Dec 26 16:05:46 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<85>Dec 26 16:05:46 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/sbin/sshd -T
+<86>Dec 26 16:05:46 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<13>Dec 26 16:05:47 ws1 lab8-agent: auditd=active rsyslog=active
+<86>Dec 26 16:05:48 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<86>Dec 26 16:05:48 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:05:48 ws1 sshd[4975]: Received disconnect from 10.0.2.2 port 32784:11: disconnected by user
+<38>Dec 26 16:05:48 ws1 sshd[4975]: Disconnected from user lab 10.0.2.2 port 32784
+<86>Dec 26 16:05:48 ws1 sshd[4875]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:48 ws1 systemd[1]: session-140.scope: Deactivated successfully.
+<30>Dec 26 16:05:48 ws1 systemd[1]: session-140.scope: Consumed 1.703s CPU time.
+<38>Dec 26 16:05:49 ws1 systemd-logind[325]: Removed session 140.
+<38>Dec 26 16:05:49 ws1 sshd[4977]: Received disconnect from 10.0.2.2 port 32778:11: disconnected by user
+<38>Dec 26 16:05:49 ws1 sshd[4977]: Disconnected from user lab 10.0.2.2 port 32778
+<86>Dec 26 16:05:49 ws1 sshd[4874]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:49 ws1 systemd[1]: session-141.scope: Deactivated successfully.
+<30>Dec 26 16:05:49 ws1 systemd[1]: Stopped session-141.scope - Session 141 of User lab.
+<30>Dec 26 16:05:49 ws1 systemd[1]: session-141.scope: Consumed 1.682s CPU time.
+<38>Dec 26 16:05:49 ws1 systemd-logind[325]: Removed session 141.
+<13>Dec 26 16:05:53 ws1 lab8-agent: auditd=active rsyslog=active
+<86>Dec 26 16:05:54 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:05:54 ws1 sshd[4772]: Received disconnect from 10.0.2.2 port 46822:11: disconnected by user
+<38>Dec 26 16:05:54 ws1 sshd[4772]: Disconnected from user lab 10.0.2.2 port 46822
+<86>Dec 26 16:05:54 ws1 sshd[4638]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:05:54 ws1 systemd[1]: session-137.scope: Deactivated successfully.
+<30>Dec 26 16:05:54 ws1 systemd[1]: session-137.scope: Consumed 11.366s CPU time.
+<38>Dec 26 16:05:54 ws1 systemd-logind[325]: Removed session 137.
+<38>Dec 26 16:05:55 ws1 sshd[5091]: Accepted publickey for lab from 10.0.2.2 port 34038 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:05:55 ws1 sshd[5091]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:05:55 ws1 sshd[5091]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: pdpl-setup: Create new session 142
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:05:55 ws1 systemd-logind[325]: New session 142 of user lab.
+<30>Dec 26 16:05:55 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-142.scope
+<30>Dec 26 16:05:55 ws1 systemd[1]: Started session-142.scope - Session 142 of User lab.
+<86>Dec 26 16:05:55 ws1 sshd[5091]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=142 object_path=/org/freedesktop/login1/session/_3142 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:05:55 ws1 sshd[5091]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:05:55 ws1 sshd[5091]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<87>Dec 26 16:05:56 ws1 sshd[5091]: pam_env(sshd:session): deprecated reading of user environment enabled
+<85>Dec 26 16:05:56 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/apt-get -y --no-download install auditd rsyslog
+<86>Dec 26 16:05:56 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<86>Dec 26 16:05:57 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<85>Dec 26 16:05:57 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/systemctl enable --now auditd rsyslog
+<86>Dec 26 16:05:57 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<13>Dec 26 16:05:58 ws1 lab8-agent: auditd=active rsyslog=active
+<30>Dec 26 16:05:58 ws1 systemd[1]: Reloading.
+<30>Dec 26 16:06:00 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+<30>Dec 26 16:06:00 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:00 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e247bbe00), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<30>Dec 26 16:06:01 ws1 systemd[1]: Reloading.
+<30>Dec 26 16:06:03 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+<30>Dec 26 16:06:03 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:03 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e24624960), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<30>Dec 26 16:06:04 ws1 systemd[1]: Reloading.
+<30>Dec 26 16:06:05 ws1 systemd[1]: -.mount: PDP label: taking from init.d script /etc/fstab
+<30>Dec 26 16:06:06 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:06 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e2475c170), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<86>Dec 26 16:06:06 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<13>Dec 26 16:06:06 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:06:06 ws1 sshd[5112]: Received disconnect from 10.0.2.2 port 34038:11: disconnected by user
+<38>Dec 26 16:06:06 ws1 sshd[5112]: Disconnected from user lab 10.0.2.2 port 34038
+<86>Dec 26 16:06:06 ws1 sshd[5091]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:06:06 ws1 systemd[1]: session-142.scope: Deactivated successfully.
+<30>Dec 26 16:06:06 ws1 systemd[1]: session-142.scope: Consumed 3.308s CPU time.
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: Removed session 142.
+<38>Dec 26 16:06:07 ws1 sshd[5210]: Accepted publickey for lab from 10.0.2.2 port 59664 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:06:07 ws1 sshd[5210]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:06:07 ws1 sshd[5210]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: pdpl-setup: Create new session 143
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:06:07 ws1 systemd-logind[325]: New session 143 of user lab.
+<30>Dec 26 16:06:07 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-143.scope
+<30>Dec 26 16:06:07 ws1 systemd[1]: Started session-143.scope - Session 143 of User lab.
+<86>Dec 26 16:06:07 ws1 sshd[5210]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=143 object_path=/org/freedesktop/login1/session/_3143 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:06:07 ws1 sshd[5210]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:06:07 ws1 sshd[5210]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 4344
+<87>Dec 26 16:06:08 ws1 sshd[5210]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:06:08 ws1 sshd[5233]: Received disconnect from 10.0.2.2 port 59664:11: disconnected by user
+<38>Dec 26 16:06:08 ws1 sshd[5233]: Disconnected from user lab 10.0.2.2 port 59664
+<86>Dec 26 16:06:08 ws1 sshd[5210]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:06:08 ws1 systemd[1]: session-143.scope: Deactivated successfully.
+<38>Dec 26 16:06:08 ws1 systemd-logind[325]: Removed session 143.
+<13>Dec 26 16:06:12 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:06:17 ws1 lab8-agent: auditd=active rsyslog=active
+<30>Dec 26 16:06:18 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Activating special unit exit.target...
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Stopped target default.target - Main User Target.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Stopped target basic.target - Basic System.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Stopped target paths.target - Paths.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Stopped target sockets.target - Sockets.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Stopped target timers.target - Timers.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Closed dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Removed slice app.slice - User Application Slice.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Reached target shutdown.target - Shutdown.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Finished systemd-exit.service - Exit the Session.
+<30>Dec 26 16:06:18 ws1 systemd[4344]: Reached target exit.target - Exit the Session.
+<30>Dec 26 16:06:18 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:06:18 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:18 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 2.364s CPU time.
+<30>Dec 26 16:06:18 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:18 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:06:19 ws1 systemd-user-runtime-dir[5243]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:06:19 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+<30>Dec 26 16:06:19 ws1 systemd-user-runtime-dir[5243]: pdpl-setup: Will remove soft link /run/user/1000
+<30>Dec 26 16:06:19 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:06:19 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:19 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:19 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 42.959s CPU time.
+<13>Dec 26 16:06:22 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:06:28 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:06:32 ws1 sshd[5252]: Accepted publickey for lab from 10.0.2.2 port 53386 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:06:33 ws1 sshd[5252]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:06:33 ws1 sshd[5252]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Create new session 144
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: pdpl-setup: Starting services for new user lab
+<30>Dec 26 16:06:33 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:33 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e24656420), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<38>Dec 26 16:06:33 ws1 systemd-logind[325]: New session 144 of user lab.
+<30>Dec 26 16:06:33 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+<30>Dec 26 16:06:33 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:33 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:33 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:06:33 ws1 systemd-user-runtime-dir[5256]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+<30>Dec 26 16:06:33 ws1 systemd-user-runtime-dir[5256]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:06:33 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:33 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:33 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<13>Dec 26 16:06:34 ws1 lab8-agent: auditd=active rsyslog=active
+<86>Dec 26 16:06:34 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:06:34 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<86>Dec 26 16:06:34 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+<86>Dec 26 16:06:34 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+<30>Dec 26 16:06:35 ws1 systemd[5258]: Queued start job for default target default.target.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Created slice app.slice - User Application Slice.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Reached target paths.target - Paths.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Reached target timers.target - Timers.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Starting dbus.socket - D-Bus User Message Bus Socket...
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Reached target sockets.target - Sockets.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Reached target basic.target - Basic System.
+<30>Dec 26 16:06:36 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Reached target default.target - Main User Target.
+<30>Dec 26 16:06:36 ws1 systemd[5258]: Startup finished in 1.299s.
+<30>Dec 26 16:06:36 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-144.scope
+<30>Dec 26 16:06:36 ws1 systemd[1]: Started session-144.scope - Session 144 of User lab.
+<86>Dec 26 16:06:36 ws1 sshd[5252]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=144 object_path=/org/freedesktop/login1/session/_3144 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:06:36 ws1 sshd[5252]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:06:36 ws1 sshd[5252]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 5258
+<87>Dec 26 16:06:36 ws1 sshd[5252]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:06:37 ws1 sshd[5311]: Received disconnect from 10.0.2.2 port 53386:11: disconnected by user
+<38>Dec 26 16:06:37 ws1 sshd[5311]: Disconnected from user lab 10.0.2.2 port 53386
+<86>Dec 26 16:06:37 ws1 sshd[5252]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:06:37 ws1 systemd[1]: session-144.scope: Deactivated successfully.
+<38>Dec 26 16:06:37 ws1 systemd-logind[325]: Removed session 144.
+<38>Dec 26 16:06:39 ws1 sshd[5313]: Accepted publickey for lab from 10.0.2.2 port 41632 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:06:39 ws1 sshd[5313]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:06:39 ws1 sshd[5313]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: pdpl-setup: Create new session 146
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:06:39 ws1 systemd-logind[325]: New session 146 of user lab.
+<30>Dec 26 16:06:39 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-146.scope
+<30>Dec 26 16:06:39 ws1 systemd[1]: Started session-146.scope - Session 146 of User lab.
+<86>Dec 26 16:06:39 ws1 sshd[5313]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=146 object_path=/org/freedesktop/login1/session/_3146 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:06:39 ws1 sshd[5313]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:06:39 ws1 sshd[5313]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 5258
+<38>Dec 26 16:06:39 ws1 sshd[5315]: Invalid user lab8-absent from 192.168.56.12 port 59330
+<38>Dec 26 16:06:39 ws1 sshd[5315]: Connection closed by invalid user lab8-absent 192.168.56.12 port 59330 [preauth]
+<13>Dec 26 16:06:40 ws1 lab8-agent: auditd=active rsyslog=active
+<87>Dec 26 16:06:40 ws1 sshd[5313]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:06:40 ws1 sshd[5340]: Received disconnect from 10.0.2.2 port 41632:11: disconnected by user
+<38>Dec 26 16:06:40 ws1 sshd[5340]: Disconnected from user lab 10.0.2.2 port 41632
+<86>Dec 26 16:06:40 ws1 sshd[5313]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:06:40 ws1 systemd[1]: session-146.scope: Deactivated successfully.
+<38>Dec 26 16:06:40 ws1 systemd-logind[325]: Removed session 146.
+<13>Dec 26 16:06:45 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:06:50 ws1 lab8-agent: auditd=active rsyslog=active
+<30>Dec 26 16:06:50 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Activating special unit exit.target...
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Stopped target default.target - Main User Target.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Stopped target basic.target - Basic System.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Stopped target paths.target - Paths.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Stopped target sockets.target - Sockets.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Stopped target timers.target - Timers.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Closed dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:06:50 ws1 systemd[5258]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Removed slice app.slice - User Application Slice.
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Reached target shutdown.target - Shutdown.
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Finished systemd-exit.service - Exit the Session.
+<30>Dec 26 16:06:51 ws1 systemd[5258]: Reached target exit.target - Exit the Session.
+<30>Dec 26 16:06:51 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:06:51 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:51 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 2.085s CPU time.
+<30>Dec 26 16:06:51 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:06:51 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:06:51 ws1 systemd-user-runtime-dir[5350]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:06:51 ws1 systemd-user-runtime-dir[5350]: pdpl-setup: Will remove soft link /run/user/1000
+<30>Dec 26 16:06:51 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+<30>Dec 26 16:06:51 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:06:51 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:51 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:06:51 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 3.714s CPU time.
+<13>Dec 26 16:06:55 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:07:01 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:07:06 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:07:11 ws1 sshd[5363]: Accepted publickey for lab from 10.0.2.2 port 56164 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:07:11 ws1 sshd[5363]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:07:11 ws1 sshd[5363]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Create new session 147
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: pdpl-setup: Starting services for new user lab
+<30>Dec 26 16:07:11 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:11 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e2475c170), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<38>Dec 26 16:07:11 ws1 systemd-logind[325]: New session 147 of user lab.
+<30>Dec 26 16:07:11 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+<30>Dec 26 16:07:11 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:11 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:11 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:07:11 ws1 systemd-user-runtime-dir[5366]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+<30>Dec 26 16:07:11 ws1 systemd-user-runtime-dir[5366]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:07:11 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:11 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:11 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<13>Dec 26 16:07:11 ws1 lab8-agent: auditd=active rsyslog=active
+<86>Dec 26 16:07:11 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:07:12 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<86>Dec 26 16:07:12 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+<86>Dec 26 16:07:12 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Queued start job for default target default.target.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Created slice app.slice - User Application Slice.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Reached target paths.target - Paths.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Reached target timers.target - Timers.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Starting dbus.socket - D-Bus User Message Bus Socket...
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Reached target sockets.target - Sockets.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Reached target basic.target - Basic System.
+<30>Dec 26 16:07:13 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Reached target default.target - Main User Target.
+<30>Dec 26 16:07:13 ws1 systemd[5368]: Startup finished in 1.056s.
+<30>Dec 26 16:07:13 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-147.scope
+<30>Dec 26 16:07:13 ws1 systemd[1]: Started session-147.scope - Session 147 of User lab.
+<86>Dec 26 16:07:13 ws1 sshd[5363]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=147 object_path=/org/freedesktop/login1/session/_3147 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:07:13 ws1 sshd[5363]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:07:13 ws1 sshd[5363]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 5368
+<87>Dec 26 16:07:13 ws1 sshd[5363]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:07:14 ws1 sshd[5422]: Received disconnect from 10.0.2.2 port 56164:11: disconnected by user
+<38>Dec 26 16:07:14 ws1 sshd[5422]: Disconnected from user lab 10.0.2.2 port 56164
+<86>Dec 26 16:07:14 ws1 sshd[5363]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:07:14 ws1 systemd[1]: session-147.scope: Deactivated successfully.
+<38>Dec 26 16:07:14 ws1 systemd-logind[325]: Removed session 147.
+<13>Dec 26 16:07:17 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:07:22 ws1 lab8-agent: auditd=active rsyslog=active
+<30>Dec 26 16:07:24 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Activating special unit exit.target...
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Stopped target default.target - Main User Target.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Stopped target basic.target - Basic System.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Stopped target paths.target - Paths.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Stopped target sockets.target - Sockets.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Stopped target timers.target - Timers.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Closed dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Removed slice app.slice - User Application Slice.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Reached target shutdown.target - Shutdown.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Finished systemd-exit.service - Exit the Session.
+<30>Dec 26 16:07:24 ws1 systemd[5368]: Reached target exit.target - Exit the Session.
+<30>Dec 26 16:07:24 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:07:24 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:24 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 1.631s CPU time.
+<30>Dec 26 16:07:24 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:24 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:07:24 ws1 systemd-user-runtime-dir[5432]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:07:24 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+<30>Dec 26 16:07:24 ws1 systemd-user-runtime-dir[5432]: pdpl-setup: Will remove soft link /run/user/1000
+<30>Dec 26 16:07:24 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:07:24 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:24 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:24 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 2.385s CPU time.
+<13>Dec 26 16:07:27 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:07:32 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:07:33 ws1 sshd[5441]: Accepted publickey for lab from 10.0.2.2 port 44128 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:07:33 ws1 sshd[5441]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:07:33 ws1 sshd[5441]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Create new session 149
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: pdpl-setup: Starting services for new user lab
+<30>Dec 26 16:07:33 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:33 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e24656420), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<38>Dec 26 16:07:33 ws1 systemd-logind[325]: New session 149 of user lab.
+<30>Dec 26 16:07:33 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+<30>Dec 26 16:07:33 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:33 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:33 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:07:33 ws1 systemd-user-runtime-dir[5444]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+<30>Dec 26 16:07:33 ws1 systemd-user-runtime-dir[5444]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:07:34 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:34 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:34 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<86>Dec 26 16:07:34 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:07:34 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<86>Dec 26 16:07:34 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+<86>Dec 26 16:07:34 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Queued start job for default target default.target.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Created slice app.slice - User Application Slice.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Reached target paths.target - Paths.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Reached target timers.target - Timers.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Starting dbus.socket - D-Bus User Message Bus Socket...
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Reached target sockets.target - Sockets.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Reached target basic.target - Basic System.
+<30>Dec 26 16:07:35 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Reached target default.target - Main User Target.
+<30>Dec 26 16:07:35 ws1 systemd[5445]: Startup finished in 1.090s.
+<30>Dec 26 16:07:35 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-149.scope
+<30>Dec 26 16:07:35 ws1 systemd[1]: Started session-149.scope - Session 149 of User lab.
+<86>Dec 26 16:07:35 ws1 sshd[5441]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=149 object_path=/org/freedesktop/login1/session/_3149 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:07:35 ws1 sshd[5441]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:07:35 ws1 sshd[5441]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 5445
+<87>Dec 26 16:07:36 ws1 sshd[5441]: pam_env(sshd:session): deprecated reading of user environment enabled
+<85>Dec 26 16:07:36 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep 'Invalid user lab8-absent' /var/log/auth.log
+<86>Dec 26 16:07:36 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<86>Dec 26 16:07:37 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:07:37 ws1 lab8-sshd: TEST 1 Failed password for demo from 192.0.2.40
+<13>Dec 26 16:07:37 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:07:38 ws1 lab8-sshd: TEST 2 Failed password for demo from 192.0.2.40
+<38>Dec 26 16:07:39 ws1 lab8-sshd: TEST 3 Failed password for demo from 192.0.2.40
+<38>Dec 26 16:07:40 ws1 lab8-sshd: TEST 4 Failed password for demo from 192.0.2.40
+<38>Dec 26 16:07:41 ws1 lab8-sshd: TEST 5 Failed password for demo from 192.0.2.40
+<38>Dec 26 16:07:42 ws1 lab8-sshd: TEST 6 Failed publickey for demo from 192.0.2.50
+<38>Dec 26 16:07:42 ws1 lab8-pam: TEST 7 authentication failure rhost=192.0.2.50
+<38>Dec 26 16:07:42 ws1 lab8-sshd: TEST 8 Accepted publickey for demo from 192.0.2.50
+<13>Dec 26 16:07:43 ws1 lab8-agent: auditd=active rsyslog=active
+<85>Dec 26 16:07:43 ws1 sudo:      lab : PWD=/home/lab ; USER=root ; COMMAND=/usr/bin/grep lab8-.*TEST /var/log/auth.log
+<86>Dec 26 16:07:43 ws1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+<86>Dec 26 16:07:44 ws1 sudo: pam_unix(sudo:session): session closed for user root
+<38>Dec 26 16:07:44 ws1 sshd[5496]: Received disconnect from 10.0.2.2 port 44128:11: disconnected by user
+<38>Dec 26 16:07:44 ws1 sshd[5496]: Disconnected from user lab 10.0.2.2 port 44128
+<86>Dec 26 16:07:44 ws1 sshd[5441]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:07:44 ws1 systemd[1]: session-149.scope: Deactivated successfully.
+<30>Dec 26 16:07:44 ws1 systemd[1]: session-149.scope: Consumed 2.522s CPU time.
+<38>Dec 26 16:07:44 ws1 systemd-logind[325]: Removed session 149.
+<38>Dec 26 16:07:44 ws1 sshd[5544]: Accepted publickey for lab from 10.0.2.2 port 47620 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:07:44 ws1 sshd[5544]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:07:44 ws1 sshd[5544]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: pdpl-setup: Existing user 1000z0_0_0x0_0x0 found
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: pdpl-setup: Create new session 151
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: pdpl-setup: User UID 1000 started
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: New session 151 of user lab.
+<30>Dec 26 16:07:45 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-151.scope
+<30>Dec 26 16:07:45 ws1 systemd[1]: Started session-151.scope - Session 151 of User lab.
+<86>Dec 26 16:07:45 ws1 sshd[5544]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=151 object_path=/org/freedesktop/login1/session/_3151 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:07:45 ws1 sshd[5544]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:07:45 ws1 sshd[5544]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 5445
+<87>Dec 26 16:07:45 ws1 sshd[5544]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:07:45 ws1 sshd[5581]: Received disconnect from 10.0.2.2 port 47620:11: disconnected by user
+<38>Dec 26 16:07:45 ws1 sshd[5581]: Disconnected from user lab 10.0.2.2 port 47620
+<86>Dec 26 16:07:45 ws1 sshd[5544]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:07:45 ws1 systemd[1]: session-151.scope: Deactivated successfully.
+<38>Dec 26 16:07:45 ws1 systemd-logind[325]: Removed session 151.
+<13>Dec 26 16:07:48 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:07:53 ws1 lab8-agent: auditd=active rsyslog=active
+<30>Dec 26 16:07:56 ws1 systemd[1]: Stopping user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Activating special unit exit.target...
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Stopped target default.target - Main User Target.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Stopped target basic.target - Basic System.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Stopped target paths.target - Paths.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Stopped target sockets.target - Sockets.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Stopped target timers.target - Timers.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Closed dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Removed slice app.slice - User Application Slice.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Reached target shutdown.target - Shutdown.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Finished systemd-exit.service - Exit the Session.
+<30>Dec 26 16:07:56 ws1 systemd[5445]: Reached target exit.target - Exit the Session.
+<30>Dec 26 16:07:56 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:07:56 ws1 systemd[1]: Stopped user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:56 ws1 systemd[1]: user@1000z0_0_0x0_0x0.service: Consumed 1.632s CPU time.
+<30>Dec 26 16:07:56 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:07:56 ws1 systemd[1]: Stopping user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:07:56 ws1 systemd-user-runtime-dir[5591]: pdpl-setup: Will remove /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:07:56 ws1 systemd-user-runtime-dir[5591]: pdpl-setup: Will remove soft link /run/user/1000
+<30>Dec 26 16:07:56 ws1 systemd[1]: run-user-1000z0_0_0x0_0x0.mount: Deactivated successfully.
+<30>Dec 26 16:07:56 ws1 systemd[1]: user-runtime-dir@1000z0_0_0x0_0x0.service: Deactivated successfully.
+<30>Dec 26 16:07:56 ws1 systemd[1]: Stopped user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:56 ws1 systemd[1]: Removed slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:07:56 ws1 systemd[1]: user-1000z0_0_0x0_0x0.slice: Consumed 5.004s CPU time.
+<13>Dec 26 16:07:59 ws1 lab8-agent: auditd=active rsyslog=active
+<13>Dec 26 16:08:04 ws1 lab8-agent: auditd=active rsyslog=active
+<38>Dec 26 16:08:04 ws1 sshd[5596]: Accepted publickey for lab from 10.0.2.2 port 38138 ssh2: ED25519 SHA256:lsIMf+RRqevmBrjSgfEiZqJOlaXmJJ4yS/IuWfOm2Og
+<86>Dec 26 16:08:04 ws1 sshd[5596]: pam_unix(sshd:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:08:04 ws1 sshd[5596]: pam_systemd(sshd:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: PDP label text received 
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: PDP label text after normalization 0_0_0x0_0x0
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Create user 1000z0_0_0x0_0x0
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Create new user 1000z0_0_0x0_0x0
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Put user 1000z0_0_0x0_0x0 to list of users
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Put slice user-1000z0_0_0x0_0x0.slice to list of users units
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Put service user@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Put runtime dir name user-runtime-dir@1000z0_0_0x0_0x0.service to list of users units
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: PDP label text 0_0_0x0_0x0 saved, user 1000
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Create new session 152
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: pdpl-setup: Starting services for new user lab
+<30>Dec 26 16:08:04 ws1 systemd[1]: pdpl-setup: Unit not found, create new one, name user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:08:04 ws1 systemd[1]: pdpl-setup: Add new unit ((0x5a3e2475c170), instance (1000z0_0_0x0_0x0), id (user@1000z0_0_0x0_0x0.service), pdpl (0_0_0x0_0x0))
+<38>Dec 26 16:08:04 ws1 systemd-logind[325]: New session 152 of user lab.
+<30>Dec 26 16:08:04 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice
+<30>Dec 26 16:08:04 ws1 systemd[1]: Created slice user-1000z0_0_0x0_0x0.slice - User Slice of UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:08:04 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user-runtime-dir@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:08:04 ws1 systemd[1]: Starting user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0...
+<30>Dec 26 16:08:04 ws1 systemd-user-runtime-dir[5603]: pdpl-setup: Will mount /run/user/1000z0_0_0x0_0x0 owned by 1000:1000 and 1000z0_0_0x0_0x0
+<30>Dec 26 16:08:05 ws1 systemd-user-runtime-dir[5603]: pdpl-setup: Will create soft link /run/user/1000 to /run/user/1000z0_0_0x0_0x0
+<30>Dec 26 16:08:05 ws1 systemd[1]: Finished user-runtime-dir@1000z0_0_0x0_0x0.service - User Runtime Directory /run/user/1000z0_0_0x0_0x0.
+<30>Dec 26 16:08:05 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/user@1000z0_0_0x0_0x0.service
+<30>Dec 26 16:08:05 ws1 systemd[1]: Starting user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0...
+<86>Dec 26 16:08:05 ws1 (systemd): pam_unix(systemd-user:session): session opened for user lab(uid=1000) by (uid=0)
+<86>Dec 26 16:08:05 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Failed to get PAM_PARSEC_MAC module data
+<86>Dec 26 16:08:05 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: PDP label text 0_0_0x0_0x0
+<86>Dec 26 16:08:05 ws1 (systemd): pam_systemd(systemd-user:session): pdpl-setup: Runtime dir /run/user/1000z0_0_0x0_0x0 is about to be configured
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Queued start job for default target default.target.
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Created slice app.slice - User Application Slice.
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Reached target paths.target - Paths.
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Reached target timers.target - Timers.
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Starting dbus.socket - D-Bus User Message Bus Socket...
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+<30>Dec 26 16:08:06 ws1 systemd[5604]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+<30>Dec 26 16:08:07 ws1 systemd[5604]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+<30>Dec 26 16:08:07 ws1 systemd[5604]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+<30>Dec 26 16:08:07 ws1 systemd[5604]: Reached target sockets.target - Sockets.
+<30>Dec 26 16:08:07 ws1 systemd[5604]: Reached target basic.target - Basic System.
+<30>Dec 26 16:08:07 ws1 systemd[1]: Started user@1000z0_0_0x0_0x0.service - User Manager for UID 1000z0_0_0x0_0x0.
+<30>Dec 26 16:08:07 ws1 systemd[5604]: Reached target default.target - Main User Target.
+<30>Dec 26 16:08:07 ws1 systemd[5604]: Startup finished in 1.284s.
+<30>Dec 26 16:08:07 ws1 systemd[1]: cg-setup: Setting PDP label to /sys/fs/cgroup/user.slice/user-1000z0_0_0x0_0x0.slice/session-152.scope
+<30>Dec 26 16:08:07 ws1 systemd[1]: Started session-152.scope - Session 152 of User lab.
+<86>Dec 26 16:08:07 ws1 sshd[5596]: pam_systemd(sshd:session): pdpl-setup: Reply from logind: id=152 object_path=/org/freedesktop/login1/session/_3152 runtime_path=/run/user/1000z0_0_0x0_0x0 session_fd=7 seat= vtnr=0 original_uid=1000
+<86>Dec 26 16:08:07 ws1 sshd[5596]: pam_systemd(sshd:session): pdpl-setup: User object path /org/freedesktop/systemd1/unit/user_401000z_2eservice
+<86>Dec 26 16:08:07 ws1 sshd[5596]: pam_systemd(sshd:session): pdpl-setup: Systemd-user PID 5604
+<87>Dec 26 16:08:07 ws1 sshd[5596]: pam_env(sshd:session): deprecated reading of user environment enabled
+<38>Dec 26 16:08:08 ws1 sshd[5655]: Received disconnect from 10.0.2.2 port 38138:11: disconnected by user
+<38>Dec 26 16:08:08 ws1 sshd[5655]: Disconnected from user lab 10.0.2.2 port 38138
+<86>Dec 26 16:08:08 ws1 sshd[5596]: pam_unix(sshd:session): session closed for user lab
+<30>Dec 26 16:08:08 ws1 systemd[1]: session-152.scope: Deactivated successfully.
+<38>Dec 26 16:08:08 ws1 systemd-logind[325]: Removed session 152.
+<13>Dec 26 16:08:09 ws1 lab8-agent: auditd=active rsyslog=active
