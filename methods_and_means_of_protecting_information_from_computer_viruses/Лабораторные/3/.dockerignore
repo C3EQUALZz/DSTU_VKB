@@ -1,0 +1,8 @@
+.local
+screenshots
+out
+build
+*.docx
+*.pdf
+.git
+.DS_Store
