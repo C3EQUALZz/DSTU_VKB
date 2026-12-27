@@ -1,0 +1,6 @@
+.local
+.git
+screenshots
+*.docx
+*.pdf
+README.md
