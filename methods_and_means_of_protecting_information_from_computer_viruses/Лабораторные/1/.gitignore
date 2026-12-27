@@ -1,0 +1,17 @@
+.local/
+packages/
+.env
+.env.*
+__pycache__/
+~$*
+*.pass
+*.iso
+*.img
+*.pvm/
+*.hdd/
+id_lab*
+# Only the three templates belong in Git, even after an accidental run here.
+/scripts/vm/*
+!/scripts/vm/seed.sh
+!/scripts/vm/attach.sh
+!/scripts/vm/dns.sh

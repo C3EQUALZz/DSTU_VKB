@@ -1,0 +1,20 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+case "$1" in
+  server) ip=10.211.55.201 ;;
+  client) ip=10.211.55.202 ;;
+  *) exit 2 ;;
+esac
+shift
+opts=(-F /dev/null -i .local/vm/id_lab -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=.local/vm/known_hosts -o ConnectTimeout=65 -o ServerAliveInterval=20)
+if [ "${1:-}" = tunnel ] && [ "$ip" = 10.211.55.201 ]; then
+  exec ssh "${opts[@]}" -N -o ExitOnForwardFailure=yes \
+    -L 127.0.0.1:18080:127.0.0.1:8080 -L 127.0.0.1:14444:127.0.0.1:4444 \
+    -L 127.0.0.1:19050:127.0.0.1:9050 "lab@$ip"
+fi
+if [ "${1:-}" = copy ]; then
+  shift
+  exec scp -q "${opts[@]}" "$@" "lab@$ip:"
+fi
+exec ssh "${opts[@]}" "lab@$ip" "$@"
